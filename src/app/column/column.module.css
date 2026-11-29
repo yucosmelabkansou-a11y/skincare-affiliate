@@ -1,0 +1,20 @@
+/* コラム一覧：画面の横幅いっぱいに色を敷き、白いカードが浮いて見えるようにする */
+.backdrop {
+  background: var(--bg-warm);
+}
+
+/* PCはカード2列、スマホは1列 */
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  max-width: 1040px;
+  margin-inline: auto;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}

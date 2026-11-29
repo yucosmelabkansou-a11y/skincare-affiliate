@@ -317,9 +317,16 @@ git push origin main
   - 公式画像を使ったら出典末尾に `※掲載している商品画像は[ブランド公式](URL)より引用しています。` を入れる。
 - **フィード表紙画像**（Instagramの表紙）：`<topic>-cover.jpg` で保存し、
   - frontmatter `hero:` に設定（SNSシェアのOG画像になる）
-  - 記事一覧カードのサムネに自動表示（`src/components/ArticleCard.tsx` が `hero` を全体表示）
+  - 記事下の関連記事・Q&A一覧のカードに表示（`src/components/ArticleCard.tsx` が `hero` を全体表示。コラム一覧は下の「アイキャッチ」を使う）
   - 上記の誘導CTAでクリック画像として使う
   - **本文の冒頭には置かない**（記事H1とタイトルが二重になるため）
+
+## コラム一覧のアイキャッチ（全記事共通の型）
+
+- 一覧（`/column`）のサムネは **`public/images/column/<slug>.png`**（1200×630px・タイトル文字入り）。表示は `src/components/ColumnCard.tsx`。
+- 新しい記事を追加したら、`scripts/column_eyecatch_titles.json` に改行位置を足して `python3 scripts/generate_column_eyecatch.py <slug>` を実行し、画像もコミットする（Mac・Pillowが必要）。タイトルを変えた場合も作り直す。
+- 画像が無い記事は、一覧で `hero`（無ければ無地の枠）が表示される。
+- `hero`（SNSシェア画像・Q&A等の `ArticleCard.tsx`）はこれまでどおりで、アイキャッチとは別。
 
 ## アフィリエイトリンク（重要）
 
