@@ -112,6 +112,8 @@ tags:
 
 **こんな人に**：成分の開発元ブランドで揃えたい人／化粧水のステップで有効成分を取り入れたい人
 
+[Amazon](https://www.amazon.co.jp/dp/B079DP3VTS/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricepowershop%2F0120000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+
 ### ![ライース リペア コンセントレーションD＋／W＋](/images/products/raiz-repair-concentration-dw.jpg) 2. ライース リペア コンセントレーションD＋／W＋（勇心酒造）
 
 | 項目 | 内容 |
@@ -147,6 +149,8 @@ tags:
 ゆん自身、冬は先行ステップをこのセラムに切り替えるほど信頼している1本。肌がゆらぎやすい時期でも攻めすぎず、土台のうるおい力を底上げする感覚があります。
 
 **こんな人に**：乾燥に加えて肌のゆらぎ・荒れやすさが気になる人／先行美容液を1本入れたい人
+
+[Amazon](https://www.amazon.co.jp/dp/B0F6CNLL2N/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricepowershop%2F2300000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
 ### ![イニューリィ グロウセラム](/images/products/ineuly-grow-serum.jpg) 4. イニューリィ グロウセラム（勇心酒造）
 
@@ -202,6 +206,8 @@ tags:
 デパートコスメの質感でライスパワーを取り入れたい人向け。乾燥にハリ不足が重なってきた大人の肌に合うラインです。
 
 **こんな人に**：うるおいとハリを同時にケアしたい人／導入美容液で格上げしたい人
+
+[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4971710643565%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
 ---
 
