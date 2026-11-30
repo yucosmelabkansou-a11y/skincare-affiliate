@@ -9,7 +9,7 @@ export const SITE_NAME = 'yun.skincare_'
 export const SITE_TITLE = '元化粧品研究ゆんの肌診断｜スキンケアの選び方とおすすめ'
 
 export const SITE_DESCRIPTION =
-  'Instagramフォロワー6万人超え。化粧品の処方開発・商品企画を経験したゆんが、肌診断・毛穴診断やスキンケア・ベースメイクの商品比較、成分・処方の解説を掲載。肌悩みやカテゴリーから商品を探せます。'
+  '元化粧品研究・商品企画のゆんが、8問の肌診断と16問の毛穴診断、成分・処方から解説するスキンケアコラムを公開。肌悩みや成分から商品も探せます。'
 
 export const INSTAGRAM_URL = 'https://www.instagram.com/yun.skincare_'
 export const INSTAGRAM_HANDLE = '@yun.skincare_'
