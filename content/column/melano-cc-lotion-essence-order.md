@@ -16,7 +16,7 @@ tags:
   - 商品紹介
 midCta: diagnosis
 endCta: products
-hero: /images/melano-cc-lotion-normal.jpg
+hero: /images/products/melano-cc-lotion-current.jpg
 ---
 
 > 本記事はアフィリエイト広告を掲載しています。
@@ -55,7 +55,7 @@ hero: /images/melano-cc-lotion-normal.jpg
 
 | 商品 | こんな人に | 購入 |
 |---|---|---|
-| ![メラノCC 薬用しみ対策 美白化粧水](/images/melano-cc-lotion-normal.jpg) メラノCC 薬用しみ対策 美白化粧水 | 顔全体の皮脂・毛穴・くすみ印象を軽く整えたい人 | [Amazon](https://amzn.to/3RQ5u4c) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241198900%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
+| ![メラノCC 薬用しみ対策 美白化粧水](/images/products/melano-cc-lotion-current.jpg) メラノCC 薬用しみ対策 美白化粧水 | 顔全体の皮脂・毛穴・くすみ印象を軽く整えたい人 | [Amazon](https://amzn.to/3RQ5u4c) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241198900%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 
 この化粧水の役割は、顔全体のベース作り。
 
