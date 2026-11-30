@@ -27,6 +27,13 @@ const nextConfig: NextConfig = {
         destination: 'https://www.yun-skin-care.com/:path*',
         permanent: true,
       },
+      // 商品一覧はトップから /products へ移動。以前の絞り込みリンクは条件を保ったまま送る
+      ...['cat', 'q'].map((key) => ({
+        source: '/',
+        has: [{ type: 'query' as const, key }],
+        destination: '/products',
+        permanent: true,
+      })),
     ];
   },
 };

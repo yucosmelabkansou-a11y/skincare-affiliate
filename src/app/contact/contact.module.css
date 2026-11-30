@@ -1,0 +1,9 @@
+.body { max-width: 640px; margin-inline: auto; padding: 32px 0 64px; text-align: center; }
+.body > h1 { font-size: 28px; margin-bottom: 24px; }
+.card { margin-bottom: 14px; padding: 24px 22px; border-radius: var(--yd-radius); text-align: left; }
+.card h2 { font-size: 18px; line-height: 1.6; text-wrap: balance; }
+.card p { margin-top: 10px; font-size: 14px; line-height: 1.9; color: var(--yd-ink-soft); }
+.pink { background: var(--yd-pink); }
+.teal { background: var(--yd-teal); }
+.body > a { margin-top: 16px; }
+.note { margin-top: 12px; font-size: 12px; color: var(--yd-muted); }

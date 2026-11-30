@@ -345,66 +345,8 @@ body:has(.yd-surface) {
   text-align: center;
 }
 
-.yd-footer {
-  margin-top: 70px;
-  border-top: 1px solid var(--yd-line);
-  padding-block: 26px 40px;
-  text-align: center;
-}
-.yd-footer-name { font-family: var(--yd-serif); font-size: 14px; letter-spacing: 0.16em; margin: 0 0 6px; }
-.yd-footer p:not(.yd-footer-name) { font-size: 11px; color: var(--yd-muted); margin: 0; }
-
 /* ---------- home hero（診断トップと同じトーン） ---------- */
 .yd-home-hero { padding-bottom: 8px; }
-.yd-home-cards {
-  display: grid;
-  gap: 14px;
-  max-width: 560px;
-  margin: 36px auto 0;
-  text-align: left;
-}
-.yd-example {
-  background: var(--yd-card);
-  border-radius: var(--yd-radius);
-  box-shadow: var(--yd-shadow-sm);
-  padding: 22px 22px 8px;
-}
-.yd-example figcaption { font-size: 10.5px; letter-spacing: 0.14em; color: var(--yd-teal-deep); font-weight: 700; }
-.yd-example-type { margin-top: 2px; font-family: var(--yd-serif); font-size: 19px; font-weight: 600; line-height: 1.6; }
-.yd-example dl { margin: 12px 0 0; }
-.yd-example dl > div { padding-block: 12px; border-top: 1px solid var(--yd-line); }
-.yd-example dt { font-size: 11.5px; color: var(--yd-muted); }
-.yd-example dd { margin: 2px 0 0; font-size: 14px; line-height: 1.7; }
-.yd-example-link {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 48px;
-  border-top: 1px solid var(--yd-line);
-  font-size: 13.5px;
-  font-weight: 700;
-}
-.yd-guide { margin-top: 56px; text-align: left; }
-.yd-guide-title { text-align: center; font-size: clamp(18px, 4.8vw, 22px); letter-spacing: 0.05em; margin-bottom: 20px; }
-.yd-guide ol { display: grid; gap: 12px; }
-.yd-guide li {
-  display: flex;
-  align-items: baseline;
-  gap: 16px;
-  background: var(--yd-card);
-  border-radius: var(--yd-radius);
-  box-shadow: var(--yd-shadow-sm);
-  padding: 18px 20px;
-}
-.yd-guide-num { font-family: var(--yd-serif); font-size: 13px; letter-spacing: 0.18em; color: var(--yd-pink-deep); }
-.yd-guide strong { display: block; font-size: 14.5px; line-height: 1.6; }
-.yd-guide li p { margin-top: 4px; font-size: 12.5px; line-height: 1.8; color: var(--yd-ink-soft); }
-@media (min-width: 900px) {
-  .yd-guide ol { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-  .yd-guide li { flex-direction: column; gap: 6px; }
-}
-
 /* トップは .page-shell の中にあるので、ヒーローは左右の余白の内側まで使う（浮いたカードが切れないように） */
 .home-page .yd-home-hero {
   margin-inline: -20px;
@@ -412,7 +354,21 @@ body:has(.yd-surface) {
   padding-bottom: 56px;
   border-bottom: 1px solid var(--yd-line);
 }
-.home-page .yd-catalog {
+.home-page .yd-wrap { padding-inline: 0; }
+/* About・FAQ・Instagram はトップでは詰めて見せる */
+.home-page .about-section,
+.home-page .faq-section { padding-block: 44px; }
+.home-page .faq-section { border-bottom: 0; }
+.home-page .faq-section summary { padding-block: 16px; font-size: 14px !important; }
+.home-page .section-heading { margin-bottom: 18px; }
+.home-page .section-heading-jp { font-size: clamp(21px, 5.4vw, 28px); }
+.home-page .about-section > p:nth-of-type(1) { font-size: 17px !important; line-height: 1.8; margin-bottom: 12px; }
+.home-page .about-section > p:nth-of-type(2) { font-size: 13.5px !important; margin-bottom: 0; }
+.home-page .about-section > div:last-child { margin-top: 20px; }
+.home-page .about-section article { padding: 14px 8px; }
+.home-page .about-section article p:last-child { display: none; }
+.home-page .yd-sec-head p:not(.yd-sec-eyebrow) { text-wrap: balance; }
+.products-page .yd-catalog {
   max-width: 1020px;
   margin-inline: auto;
 }

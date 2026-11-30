@@ -552,7 +552,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
       {/* 全商品ラインナップへの導線 */}
       <section className="yd-rv px-5 pb-10 text-center">
         <Link
-          href="/"
+          href="/products"
           className="inline-flex items-center gap-3 px-7 py-3 transition-opacity hover:opacity-70"
           style={{
             fontFamily: 'var(--font-jp)',
@@ -589,7 +589,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
             診断をやり直す
           </Link>
           <Link
-            href="/"
+            href="/products"
             className="inline-flex items-center justify-center gap-3 px-9 py-3.5 transition-opacity hover:opacity-70"
             style={{
               fontFamily: 'var(--font-sans)',
@@ -634,41 +634,6 @@ export default async function ResultPage({ params, searchParams }: Props) {
       </section>
 
       <DiagnosisNotice />
-
-      {/* Footer Instagram */}
-      <footer
-        className="px-5 py-12 text-center"
-        style={{ borderTop: '1px solid var(--line-soft)' }}
-      >
-        <p
-          className="mb-3"
-          style={{
-            fontFamily: 'var(--font-jp-alt)',
-            fontSize: 13,
-            lineHeight: 1.9,
-            letterSpacing: '0.06em',
-            color: 'var(--ink-soft)',
-          }}
-        >
-          最新の編集情報は Instagram で配信中
-        </p>
-        <a
-          href="https://www.instagram.com/yun.skincare_"
-          target="_blank"
-          rel="me noopener noreferrer"
-          style={{
-            fontFamily: 'var(--font-sans)',
-            fontWeight: 400,
-            fontSize: 13,
-            letterSpacing: '0.04em',
-            color: 'var(--ink-soft)',
-            textTransform: 'lowercase',
-          }}
-          className="hover:opacity-70 transition-opacity"
-        >
-          @yun.skincare_
-        </a>
-      </footer>
     </div>
   )
 }

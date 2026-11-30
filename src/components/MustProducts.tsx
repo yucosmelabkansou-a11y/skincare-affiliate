@@ -85,7 +85,7 @@ export default function MustProducts({ skinType, concern, themeColor }: Props) {
         </div>
 
         <Link
-          href="/"
+          href="/products"
           className="block mt-4 text-center text-xs text-[#6C757D] hover:text-[#4DB6AC] underline"
         >
           すべての商品を見る →

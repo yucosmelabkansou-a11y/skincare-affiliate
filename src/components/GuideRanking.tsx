@@ -2,7 +2,7 @@
 
 // トップページ ファーストビュー直下の「迷ったらここから」導線。
 // 診断を受けないユーザーにも、悩み別カードから最短で商品一覧（フィルター済み）へ到達してもらう。
-// カードは /?cat=xxx への内部リンク（SEO内部リンク兼用）だが、同一ページ内では
+// カードは /products?cat=xxx への内部リンク（SEO内部リンク兼用）だが、同一ページ内では
 // CustomEvent でその場で ProductList のフィルターを切り替え＆商品一覧までスクロールする。
 // クリックは GA4 の category_card_click で計測する。
 
@@ -26,7 +26,7 @@ export default function GuideRanking() {
     sendGAEvent('event', 'category_card_click', {
       card: card.title,
       category: card.cat,
-      destination: `/?cat=${card.cat}`,
+      destination: `/products?cat=${card.cat}`,
     })
     // 同一ページ（トップ）内では即フィルター切替＋スクロール
     window.dispatchEvent(new CustomEvent('yun:set-filter', { detail: { cat: card.cat } }))
@@ -60,7 +60,7 @@ export default function GuideRanking() {
         {CARDS.map((card) => (
           <Link
             key={card.cat}
-            href={`/?cat=${card.cat}`}
+            href={`/products?cat=${card.cat}`}
             scroll={false}
             onClick={() => handleClick(card)}
             className="flex items-center gap-4 px-5 py-4 transition-opacity hover:opacity-80 active:opacity-70"

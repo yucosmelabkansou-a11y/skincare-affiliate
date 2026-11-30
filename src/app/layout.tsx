@@ -4,6 +4,7 @@ import './globals.css'
 import './editorial.css'
 import './design.css'
 import SiteHeader from '@/components/SiteHeader'
+import SiteFooter from '@/components/SiteFooter'
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from '@/lib/siteConfig'
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID
@@ -88,6 +89,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-[var(--bg-cream)] text-[var(--ink)] font-jp antialiased">
         <SiteHeader />
         <main id="page-content" tabIndex={-1}>{children}</main>
+        <SiteFooter />
       </body>
       {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
     </html>

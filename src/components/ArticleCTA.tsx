@@ -16,7 +16,7 @@ const COPY = {
   products: {
     lead: 'オススメアイテムは全てここにまとめています。',
     label: 'ゆん厳選アイテムを見る',
-    href: '/',
+    href: '/products',
     primary: false,
   },
 } as const

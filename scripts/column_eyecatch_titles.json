@@ -15,5 +15,6 @@
   "sample-skincare-step": { "main": ["化粧水→美容液→", "クリーム。"], "sub": ["順番だけで肌は変わる"] },
   "sensitive-skin-uv-comparison": { "label": "元化粧品研究が解説", "main": ["敏感肌UV", "徹底比較"], "sub": ["ノーファンデ薄肌の最適解", "【2026年版】"] },
   "tvert-nano-emulsion-comparison": { "label": "5/18値上げ", "main": ["トゥヴェール", "ナノエマルジョン", "3種の違い"], "sub": ["セラミド比較で選ぶ1本【2026年】"] },
-  "wrinkle-lotion-sofina-ip-vs-onebykose": { "main": ["シワ改善化粧水", "2選比較"], "sub": ["ソフィーナ iP 深層化粧液と", "ONE BY KOSÉ ザ リンクレス ローション"] }
+  "wrinkle-lotion-sofina-ip-vs-onebykose": { "main": ["シワ改善化粧水", "2選比較"], "sub": ["ソフィーナ iP 深層化粧液と", "ONE BY KOSÉ ザ リンクレス ローション"] },
+  "brightening-serum-by-ingredient": {"main": ["美白美容液の選び方", "（成分別）"], "sub": ["ドラッグストアで買える", "おすすめも紹介！"]}
 }

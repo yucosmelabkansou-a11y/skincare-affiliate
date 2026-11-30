@@ -124,11 +124,6 @@ export default function DiagnosisStartPage() {
           ※本診断は医療的な診断ではなく、セルフケアの参考情報です。具体的な皮膚の症状・治療が必要な場合は皮膚科専門医にご相談ください。
         </p>
       </section>
-
-      <footer className="yd-footer yd-wrap">
-        <p className="yd-footer-name">YUN SKIN CARE</p>
-        <p>yun-skin-care.com 肌診断</p>
-      </footer>
     </div>
   )
 }

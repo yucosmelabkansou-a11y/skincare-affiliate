@@ -1,0 +1,53 @@
+.columns { display: grid; gap: 18px; }
+.column {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--yd-card);
+  border-radius: var(--yd-radius);
+  box-shadow: var(--yd-shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.thumb { position: relative; display: block; aspect-ratio: 1200 / 630; background: var(--yd-pink); }
+.thumb img { object-fit: cover; }
+.columnText { display: block; padding: 14px 18px 18px; }
+.columnText time { display: block; font-size: 12px; color: var(--yd-muted); font-variant-numeric: tabular-nums; }
+.columnText h3 {
+  margin-top: 4px;
+  font-size: 15px;
+  /* editorial.css の h1〜h4 { font-weight: 400 !important } より優先させる */
+  font-weight: 700 !important;
+  line-height: 1.7;
+  color: var(--yd-ink);
+  overflow-wrap: anywhere;
+}
+.more { margin-top: 24px; text-align: center; }
+.more a { display: inline-flex; align-items: center; gap: 8px; }
+
+.entries { display: grid; gap: 16px; }
+.entry {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 26px 24px 22px;
+  border-radius: var(--yd-radius);
+  box-shadow: var(--yd-shadow-sm);
+  color: var(--yd-ink);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.pink { background: var(--yd-pink); }
+.teal { background: var(--yd-teal); }
+.mix { background: var(--yd-card); }
+.entryEyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.22em; color: var(--yd-ink-soft); }
+.entry h3 { margin-top: 6px; font-size: 22px; letter-spacing: 0.04em; line-height: 1.5; }
+.entry p { margin-top: 8px; font-size: 13px; line-height: 1.9; color: var(--yd-ink-soft); }
+.entryCta { margin-top: auto; padding-top: 18px; font-size: 13.5px; font-weight: 700; }
+
+@media (min-width: 720px) {
+  .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+  .entries { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+}
+@media (hover: hover) {
+  .column:hover, .entry:hover { transform: translateY(-3px); box-shadow: var(--yd-shadow); }
+}

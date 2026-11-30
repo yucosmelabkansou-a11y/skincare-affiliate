@@ -49,40 +49,6 @@ export default function PoreDiagnosisPage() {
       </nav>
 
       <PoreDiagnosisClient />
-
-      <footer
-        className="px-5 py-10 text-center"
-        style={{ borderTop: '1px solid var(--line-soft)' }}
-      >
-        <p
-          className="mb-3"
-          style={{
-            fontFamily: 'var(--font-jp-alt)',
-            fontSize: 11.5,
-            lineHeight: 1.9,
-            letterSpacing: '0.06em',
-            color: 'var(--ink-soft)',
-          }}
-        >
-          最新の編集情報は Instagram で配信中
-        </p>
-        <a
-          href="https://www.instagram.com/yun.skincare_"
-          target="_blank"
-          rel="me noopener noreferrer"
-          style={{
-            fontFamily: 'var(--font-sans)',
-            fontWeight: 300,
-            fontSize: 11,
-            letterSpacing: '0.32em',
-            color: 'var(--ink-soft)',
-            textTransform: 'lowercase',
-          }}
-          className="hover:opacity-70 transition-opacity"
-        >
-          @yun.skincare_
-        </a>
-      </footer>
     </div>
   )
 }

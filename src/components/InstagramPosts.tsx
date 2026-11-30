@@ -21,8 +21,8 @@ export default function InstagramPosts() {
             <Image
               src={post.image}
               alt={post.title}
-              width={640}
-              height={640}
+              width={1080}
+              height={1350}
               sizes="(max-width: 767px) 30vw, (max-width: 1023px) 29vw, 304px"
               className={styles.image}
             />

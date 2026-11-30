@@ -39,9 +39,9 @@ const REVIEW_POINTS: { tag: string; title: string; body: string }[] = [
 
 // 7. 関連カテゴリへの内部リンク（トップページのフィルターに deep link）
 const RELATED_LINKS: { href: string; label: string; sub: string }[] = [
-  { href: '/?cat=sunscreen', label: '敏感肌向け日焼け止め', sub: '紫外線対策はやさしい処方で' },
-  { href: '/?cat=toner', label: 'セラミド化粧水', sub: 'うるおいでバリアをサポート' },
-  { href: '/?cat=cleansing', label: '低刺激クレンジング', sub: 'こすらず・落としすぎない1本' },
+  { href: '/products?cat=sunscreen', label: '敏感肌向け日焼け止め', sub: '紫外線対策はやさしい処方で' },
+  { href: '/products?cat=toner', label: 'セラミド化粧水', sub: 'うるおいでバリアをサポート' },
+  { href: '/products?cat=cleansing', label: '低刺激クレンジング', sub: 'こすらず・落としすぎない1本' },
 ]
 
 // 8. 敏感肌向け Q&A（9. の FAQ 構造化データもこの内容から生成）
@@ -401,38 +401,6 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
       </section>
 
       <DiagnosisNotice />
-
-      {/* Footer Instagram */}
-      <footer className="px-5 py-12 text-center" style={{ borderTop: '1px solid var(--line-soft)' }}>
-        <p
-          className="mb-3"
-          style={{
-            fontFamily: 'var(--font-jp-alt)',
-            fontSize: 13,
-            lineHeight: 1.9,
-            letterSpacing: '0.06em',
-            color: 'var(--ink-soft)',
-          }}
-        >
-          最新の編集情報は Instagram で配信中
-        </p>
-        <a
-          href="https://www.instagram.com/yun.skincare_"
-          target="_blank"
-          rel="me noopener noreferrer"
-          style={{
-            fontFamily: 'var(--font-sans)',
-            fontWeight: 400,
-            fontSize: 13,
-            letterSpacing: '0.04em',
-            color: 'var(--ink-soft)',
-            textTransform: 'lowercase',
-          }}
-          className="hover:opacity-70 transition-opacity"
-        >
-          @yun.skincare_
-        </a>
-      </footer>
     </div>
   )
 }

@@ -1,6 +1,6 @@
 .section {
   border-top: 1px solid var(--line);
-  padding-block: 56px 64px;
+  padding-block: 44px 52px;
 }
 .heading {
   width: 100%;
@@ -36,10 +36,11 @@
 .profile:hover, .post:hover .title { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 960px; margin-inline: auto; }
 .post { display: block; min-width: 0; color: var(--ink-soft); }
-.image { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+/* 表紙の文字が切れないよう、画像は切り抜かず元の比率で全体を表示する */
+.image { display: block; width: 100%; height: auto; border-radius: 6px; }
 .title { display: block; font-size: 12px; line-height: 1.5; margin-top: 8px; }
 @media (min-width: 768px) {
-  .section { padding-block: 80px 96px; }
+  .section { padding-block: 56px 64px; }
   .grid { gap: 24px; }
   .title { font-size: 14px; margin-top: 12px; }
 }
