@@ -147,6 +147,16 @@ const WHY_COPY_OVERRIDES: Record<string, string> = {
   '239': '有効成分ライスパワーNo.11＋配合の医薬部外品。シワや乾燥が気になる部分のお手入れに。',
 }
 
+// 公式の全成分に記載がないのに products.csv の記述に一致する成分名。product.id をキーにする。
+// 自動生成コピーに出さないだけで、点数と順位は変えない。商品データを直したら該当行は削除する。
+// 2026-11-30 にトゥヴェール公式の全成分を確認。
+const WHY_COPY_HIDDEN_INGREDIENTS: Record<string, string[]> = {
+  // トゥヴェール ナノエマルジョン プラス
+  '57': ['パンテノール'],
+  // トゥヴェール ナノエマルジョン
+  '231': ['ヒアルロン酸'],
+}
+
 /**
  * 「なぜあなたに？」一行コピーを生成。
  * 商品専用の固定コピー（WHY_COPY_OVERRIDES）があれば最優先。
@@ -160,15 +170,19 @@ export function buildWhyForYouCopy(pick: MatchedPick, skinType: SkinType): strin
   const benefit = SKIN_TYPE_BENEFIT[skinType]
   const ingredientSet = new Set(resultTypes[skinType].recommendedIngredients)
 
+  // 同じ語が悩みタグと推奨成分の両方で一致すると2回入るので重複を除き、非表示の成分も外す
+  const hidden = WHY_COPY_HIDDEN_INGREDIENTS[pick.product.id] ?? []
+  const reasons = Array.from(new Set(pick.reasons)).filter((r) => !hidden.includes(r))
+
   // reasons には「悩みタグ」と「推奨成分」が混ざっているので分離する
-  const matchedIngredients = pick.reasons.filter((r) => ingredientSet.has(r)).slice(0, 2)
+  const matchedIngredients = reasons.filter((r) => ingredientSet.has(r)).slice(0, 2)
 
   if (matchedIngredients.length > 0) {
     return `${matchedIngredients.join('・')}配合。${benefit}`
   }
 
   // 成分マッチが無ければ悩みタグを使う
-  const concern = pick.reasons.find((r) => !ingredientSet.has(r))
+  const concern = reasons.find((r) => !ingredientSet.has(r))
   if (concern) {
     return `${concern}が気になる方へ。${benefit}`
   }
