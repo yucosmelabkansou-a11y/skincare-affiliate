@@ -157,6 +157,20 @@ const WHY_COPY_HIDDEN_INGREDIENTS: Record<string, string[]> = {
   '231': ['ヒアルロン酸'],
 }
 
+// 「○○配合」と表示してよい key_ingredients の表記。成分名と違う表記だけをここに列挙する。
+// 部分一致はしない（例:「酢酸レチノール」はレチノールとして扱わない）。
+const INGREDIENT_LABEL_ALIASES: Record<string, string[]> = {
+  'セラミド': ['ヒト型セラミド', 'ヒト型セラミド3'],
+  'ヒアルロン酸': ['スーパーヒアルロン酸'],
+  'グリチルリチン酸': ['グリチルリチン酸2K', 'グリチルリチン酸ジカリウム'],
+}
+
+// key_ingredients の1項目と完全一致するかを判定する。review の文章やタグは根拠にしない。
+function hasLabeledIngredient(product: Product, ingredient: string): boolean {
+  const accepted = [ingredient, ...(INGREDIENT_LABEL_ALIASES[ingredient] ?? [])]
+  return product.key_ingredients.some((item) => accepted.includes(item))
+}
+
 /**
  * 「なぜあなたに？」一行コピーを生成。
  * 商品専用の固定コピー（WHY_COPY_OVERRIDES）があれば最優先。
@@ -175,7 +189,10 @@ export function buildWhyForYouCopy(pick: MatchedPick, skinType: SkinType): strin
   const reasons = Array.from(new Set(pick.reasons)).filter((r) => !hidden.includes(r))
 
   // reasons には「悩みタグ」と「推奨成分」が混ざっているので分離する
-  const matchedIngredients = reasons.filter((r) => ingredientSet.has(r)).slice(0, 2)
+  // 「配合」と書くのは key_ingredients に完全一致する成分だけ（点数と順位の計算は別）
+  const matchedIngredients = reasons
+    .filter((r) => ingredientSet.has(r) && hasLabeledIngredient(pick.product, r))
+    .slice(0, 2)
 
   if (matchedIngredients.length > 0) {
     return `${matchedIngredients.join('・')}配合。${benefit}`
