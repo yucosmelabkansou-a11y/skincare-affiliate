@@ -1,6 +1,7 @@
 // 診断結果ページの「あなた専用ピックアップ」セクション
 // 3商品カードを表示。各カードは画像・ブランド・商品名・"なぜあなたに" コピー・Amazon/楽天 リンク
 
+import Image from 'next/image'
 import type { SkinType } from '@/lib/diagnosis'
 import { selectMatchedProducts, buildWhyForYouCopy, type MatchedPick } from '@/lib/diagnosis-matcher'
 import { getProducts } from '@/lib/parseCSV'
@@ -65,7 +66,7 @@ export default function DiagnosisProductMatch({ skinType, variant = 'full', head
   if (variant === 'top3') {
     if (picks.length === 0) return null
     return (
-      <section className="px-5 pt-2 pb-12">
+      <section className="yd-rv px-5 pt-2 pb-12">
         <SectionLabel
           en={heading?.en ?? 'Best 3 for You'}
           jp={heading?.jp ?? 'この肌タイプにおすすめTOP3'}
@@ -368,7 +369,7 @@ function MatchCard({
         </span>
       )}
 
-      <div className={`flex gap-4 ${compact ? 'p-4 pt-8' : 'p-5 pt-9'}`}>
+      <div className={`match-body flex gap-4 ${compact ? 'p-4 pt-8' : 'p-5 pt-9'}`}>
         {/* 商品画像 */}
         <div
           className="flex-shrink-0 relative"
@@ -380,14 +381,19 @@ function MatchCard({
             overflow: 'hidden',
           }}
         >
-          {getProductImageSrc(product) && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
+          {getProductImageSrc(product) ? (
+            <Image
               src={getProductImageSrc(product)}
               alt={product.name}
-              className="absolute inset-0 w-full h-full object-cover"
-              loading="lazy"
+              fill
+              sizes="180px"
+              className="object-cover"
             />
+          ) : (
+            <span className="yd-pimg yd-g-sand" style={{ position: 'absolute', inset: 0, aspectRatio: 'auto', height: '100%' }}>
+              <span className="yd-pbottle" aria-hidden="true" />
+              <span className="yd-photo-note">写真準備中</span>
+            </span>
           )}
         </div>
 
@@ -484,25 +490,26 @@ function MatchCard({
         </div>
       )}
 
-      {/* Amazon・楽天 ボタン（スマホで押しやすい大きめサイズ） */}
-      <BuyButtons product={product} placement={placement} skinType={skinType} />
-
-      {/* 編集者厳選マーク（debug 用に minimal、本番でも残す） */}
+      {/* 編集者厳選マーク。購入ボタンに重ならないよう、ボタンの上に置く */}
       {isOverride && (
-        <div
-          className="absolute bottom-1 right-2"
+        <p
+          className="px-5 pb-2 text-right"
           style={{
             fontFamily: 'var(--font-serif)',
             fontStyle: 'normal',
-            fontSize: 13,
+            fontSize: 11,
             letterSpacing: '0.04em',
             color: 'var(--ink-mute)',
-            opacity: 0.5,
+            opacity: 0.6,
           }}
         >
           editor&apos;s pick
-        </div>
+        </p>
       )}
+
+      {/* Amazon・楽天 ボタン（スマホで押しやすい大きめサイズ） */}
+      <BuyButtons product={product} placement={placement} skinType={skinType} />
+
     </article>
   )
 }
@@ -530,7 +537,7 @@ function BuyButtons({
 
   return (
     <div
-      className="flex border-t"
+      className="match-buy flex border-t"
       style={{ borderColor: 'var(--line-soft)' }}
     >
       {product.amazon_url && (

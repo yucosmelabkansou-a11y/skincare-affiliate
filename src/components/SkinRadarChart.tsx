@@ -8,7 +8,6 @@ type Props = {
 }
 
 const AXIS_LABELS_JP = ['水分量', '油分量', 'バリア機能', 'ハリ・弾力', 'バランス'] as const
-const AXIS_LABELS_EN = ['Hydration', 'Sebum', 'Barrier', 'Firmness', 'Balance'] as const
 
 export default function SkinRadarChart({
   values,
@@ -151,37 +150,18 @@ export default function SkinRadarChart({
         })}
       </svg>
 
-      {/* 凡例（小さく英文） */}
-      <div
-        className="radar-legend mt-3 grid gap-2 text-center"
-        style={{ width: '100%', maxWidth: 360 }}
-      >
-        {AXIS_LABELS_EN.map((en, i) => (
-          <div key={en} className="flex flex-col items-center">
-            <span
-              style={{
-                fontFamily: 'var(--font-serif)',
-                fontStyle: 'normal',
-                fontWeight: 400,
-                fontSize: 13,
-                letterSpacing: '0.04em',
-                color: goldDeepText,
-                textTransform: 'uppercase',
-              }}
-            >
-              {en}
+      {/* 5項目のバー（画面に入ると伸びる） */}
+      <div className="yd-bars yd-rv" style={{ '--bar-delay': '0.6s' } as React.CSSProperties}>
+        {AXIS_LABELS_JP.map((label, i) => (
+          <div key={label} className="yd-bar-row">
+            <span className="yd-bar-label">{label}</span>
+            <span className="yd-bar-track" aria-hidden="true">
+              <span
+                className="yd-bar-fill"
+                style={{ '--w': `${Math.max(0, Math.min(100, values[i]))}%`, '--i': i } as React.CSSProperties}
+              />
             </span>
-            <span
-              className="mt-0.5"
-              style={{
-                fontFamily: 'var(--font-serif)',
-                fontWeight: 400,
-                fontSize: 13,
-                color: inkSoft,
-              }}
-            >
-              {Math.round(values[i])}
-            </span>
+            <span className="yd-bar-value">{Math.round(values[i])}</span>
           </div>
         ))}
       </div>

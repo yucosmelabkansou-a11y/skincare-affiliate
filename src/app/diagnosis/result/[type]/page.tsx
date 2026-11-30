@@ -16,6 +16,8 @@ import SensitiveResult from '@/components/SensitiveResult'
 import DiagnosisNotice from '@/components/DiagnosisNotice'
 import DiagnosisTendency from '@/components/DiagnosisTendency'
 import RelatedReads from '@/components/RelatedReads'
+import DesignFonts from '@/components/design/DesignFonts'
+import ScrollReveal from '@/components/design/ScrollReveal'
 import ShareButtons from './ShareButtons'
 
 // 静的パラメータ生成（SSG）
@@ -176,9 +178,11 @@ export default async function ResultPage({ params, searchParams }: Props) {
 
   return (
     <div
-      className="result-page page-shell min-h-screen"
+      className="result-page page-shell min-h-screen yd-surface yd-type"
       style={{ background: 'var(--bg-cream)' }}
     >
+      <DesignFonts />
+      <ScrollReveal />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -203,15 +207,13 @@ export default async function ResultPage({ params, searchParams }: Props) {
 
       {/* 結果ヒーロー */}
       <section className="px-5 pt-10 pb-8 text-center">
-        <SectionLabel en="Diagnosis Result" jp="あなたの診断結果" />
+        <div className="yd-load">
+          <SectionLabel en="Diagnosis Result" jp="あなたの診断結果" />
+        </div>
 
         <div
-          className="mx-auto mt-6 px-7 py-9"
-          style={{
-            background: '#fff',
-            border: '1px solid var(--line-soft)',
-            maxWidth: 460,
-          }}
+          className="yd-panel yd-load mx-auto mt-6 px-7 py-9"
+          style={{ maxWidth: 460, '--d': 1 } as React.CSSProperties}
         >
           <p
             style={{
@@ -228,10 +230,8 @@ export default async function ResultPage({ params, searchParams }: Props) {
             {result.tagEn}
           </p>
           <h1
+            className="yd-title"
             style={{
-              fontFamily: 'var(--font-jp)',
-              fontWeight: 500,
-              fontSize: 'clamp(20px, 5.6vw, 26px)',
               letterSpacing: '0.04em',
               color: 'var(--ink)',
               marginBottom: 18,
@@ -247,9 +247,8 @@ export default async function ResultPage({ params, searchParams }: Props) {
               fontSize: 13,
               letterSpacing: '0.04em',
               color: 'var(--gold-deep)',
-              border: '1px solid var(--gold)',
-              background: 'var(--bg-warm)',
-              borderRadius: 8,
+              background: 'var(--yd-pink)',
+              borderRadius: 999,
             }}
           >
             {result.badge}
@@ -310,17 +309,10 @@ export default async function ResultPage({ params, searchParams }: Props) {
 
 
       {/* 五角形レーダーチャート */}
-      <section className="px-5 pb-12">
+      <section className="yd-load px-5 pb-12" style={{ '--d': 3 } as React.CSSProperties}>
         <SectionLabel en="Skin Profile" jp="あなたの肌マップ" />
-        <div
-          className="mx-auto mt-2 px-5 py-8"
-          style={{
-            background: '#fff',
-            border: '1px solid var(--line-soft)',
-            maxWidth: 460,
-          }}
-        >
-          <SkinRadarChart values={radarValues} themeColor="#9B8179" size={260} />
+        <div className="yd-panel mx-auto mt-2 px-5 py-8" style={{ maxWidth: 460 }}>
+          <SkinRadarChart values={radarValues} themeColor="#c08d85" size={260} />
           <p
             className="mx-auto mt-6 text-center"
             style={{
@@ -339,15 +331,8 @@ export default async function ResultPage({ params, searchParams }: Props) {
       </section>
 
       {/* ゆんコメント */}
-      <section className="px-5 pb-10">
-        <div
-          className="mx-auto px-6 py-5"
-          style={{
-            background: 'var(--bg-warm)',
-            border: '1px solid var(--line-soft)',
-            maxWidth: 460,
-          }}
-        >
+      <section className="yd-rv px-5 pb-10">
+        <div className="yd-panel mx-auto px-6 py-5" style={{ maxWidth: 460 }}>
           <p
             style={{
               fontFamily: 'var(--font-serif)',
@@ -378,15 +363,11 @@ export default async function ResultPage({ params, searchParams }: Props) {
       </section>
 
       {/* 今日からできる Tips */}
-      <section className="px-5 pb-12">
+      <section className="yd-rv px-5 pb-12">
         <SectionLabel en="Today's Tips" jp="今日からできる3つのこと" />
         <div className="space-y-3 max-w-md mx-auto">
           {tips.map((t, i) => (
-            <div
-              key={i}
-              className="px-5 py-4"
-              style={{ background: '#fff', border: '1px solid var(--line-soft)' }}
-            >
+            <div key={i} className="yd-panel px-5 py-4">
               <div className="flex items-baseline gap-3 mb-2">
                 <span
                   style={{
@@ -431,20 +412,13 @@ export default async function ResultPage({ params, searchParams }: Props) {
       </section>
 
       {/* おすすめ成分（最初の2つだけに絞る）*/}
-      <section className="px-5 pb-12">
+      <section className="yd-rv px-5 pb-12">
         <SectionLabel en="Recommended Ingredients" jp="まず取り入れたい成分" />
         <div className="grid grid-cols-2 gap-3 max-w-md mx-auto">
           {result.recommendedIngredients.slice(0, 2).map((ing) => {
             const info = INGREDIENT_INFO[ing]
             return (
-              <article
-                key={ing}
-                className="px-4 py-4"
-                style={{
-                  background: '#fff',
-                  border: '1px solid var(--line-soft)',
-                }}
-              >
+              <article key={ing} className="yd-panel px-4 py-4">
                 <p
                   style={{
                     fontFamily: 'var(--font-jp)',
@@ -522,7 +496,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
       <DiagnosisProductMatch skinType={type as SkinType} variant="top3" />
 
       {/* 特徴 */}
-      <section className="px-5 pb-12">
+      <section className="yd-rv px-5 pb-12">
         <SectionLabel en="Your Skin Traits" jp="あなたの肌の特徴" />
         <ul className="space-y-2 max-w-md mx-auto">
           {result.features.map((feature, i) => (
@@ -547,7 +521,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
       </section>
 
       {/* NGケア */}
-      <section className="px-5 pb-12">
+      <section className="yd-rv px-5 pb-12">
         <SectionLabel en="Avoid This" jp="避けたいNGケア" />
         <ul className="space-y-2 max-w-md mx-auto">
           {result.ngList.map((ng, i) => (
@@ -576,7 +550,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
       <RelatedReads tags={[result.name, ...result.recommendedIngredients]} />
 
       {/* 全商品ラインナップへの導線 */}
-      <section className="px-5 pb-10 text-center">
+      <section className="yd-rv px-5 pb-10 text-center">
         <Link
           href="/"
           className="inline-flex items-center gap-3 px-7 py-3 transition-opacity hover:opacity-70"

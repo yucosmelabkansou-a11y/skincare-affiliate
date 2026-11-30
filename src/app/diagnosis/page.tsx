@@ -1,6 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SITE_URL } from '@/lib/siteConfig'
+import CoverCollage from '@/components/design/CoverCollage'
+import DesignFonts from '@/components/design/DesignFonts'
+import ScrollReveal from '@/components/design/ScrollReveal'
+import DiagnosisPrivacyNote from '@/components/DiagnosisPrivacyNote'
 
 export const metadata: Metadata = {
   title: '肌診断｜元化粧品研究・商品企画監修・あなたの肌タイプを2分で判定',
@@ -19,399 +23,121 @@ export const metadata: Metadata = {
   },
 }
 
+const CREDITS = [
+  '元化粧品研究・商品企画',
+  '29年間、毎日ノーファンデ',
+  'Instagramフォロワー6万人超え',
+]
+
+const step = (d: number) => ({ '--d': d }) as React.CSSProperties
+
 export default function DiagnosisStartPage() {
   return (
-    <div
-      className="diagnosis-start page-shell"
-      style={{ background: 'var(--bg-cream)' }}
-    >
-      {/* 背景グラデ */}
-      <div
-        className="absolute inset-0 -z-10"
-        style={{
-          background: 'var(--bg-warm)',
-        }}
-        aria-hidden
-      />
+    <div className="yd-surface yd-type">
+      <DesignFonts />
+      <ScrollReveal />
 
       {/* パンくず */}
       <nav
-        className="px-5 pt-5 text-[10px]"
-        style={{ color: 'var(--ink-mute)', letterSpacing: '0.04em' }}
+        className="yd-wrap pt-4 text-[11px]"
+        style={{ color: 'var(--yd-muted)', letterSpacing: '0.04em' }}
         aria-label="パンくず"
       >
         <Link href="/" className="hover:opacity-70 transition-opacity">ホーム</Link>
         <span className="mx-2">/</span>
-        <span style={{ color: 'var(--ink)' }}>肌診断</span>
+        <span style={{ color: 'var(--yd-ink)' }}>肌診断</span>
       </nav>
 
-      {/* Hero */}
-      <section className="px-6 pt-12 pb-12 text-center">
-        <div
-          className="flex flex-col items-center gap-1.5 mb-6"
-          style={{
-            fontFamily: 'var(--font-sans)',
-            fontWeight: 400,
-            letterSpacing: '0.04em',
-            fontSize: 13,
-            color: 'var(--gold-deep)',
-            textTransform: 'uppercase',
-          }}
-        >
-          <div className="flex items-center justify-center gap-3 whitespace-nowrap">
-            <span className="block w-7 h-px" style={{ background: 'var(--gold)' }} aria-hidden />
-            <span>Skin Type Diagnosis</span>
-            <span className="block w-7 h-px" style={{ background: 'var(--gold)' }} aria-hidden />
-          </div>
-          <span className="whitespace-nowrap">8 questions · about 2 min</span>
-        </div>
-
-        <h1
-          className="leading-[1.7] mx-auto"
-          style={{
-            fontFamily: 'var(--font-jp)',
-            fontWeight: 500,
-            fontSize: 'clamp(20px, 5.6vw, 28px)',
-            letterSpacing: '0.04em',
-            color: 'var(--ink)',
-            wordBreak: 'keep-all',
-          }}
-        >
+      {/* ============ 表紙 ============ */}
+      <header className="yd-hero yd-wrap">
+        <p className="yd-hero-eyebrow yd-load" style={step(0)}>元化粧品研究・商品企画が作った肌診断</p>
+        <h1 className="yd-title yd-load" style={step(1)}>
           まずは自分の肌を、
           <br />
-          知ることから。
+          <span className="yd-accent">知ること</span>から。
         </h1>
-
-        <p
-          className="mt-5"
-          style={{
-            fontFamily: 'var(--font-serif)',
-            fontStyle: 'normal',
-            fontWeight: 400,
-            fontSize: 'clamp(13px, 3.6vw, 16px)',
-            letterSpacing: '0.04em',
-            color: 'var(--gold-deep)',
-            textTransform: 'uppercase',
-          }}
-        >
-          — by Yun —
+        <p className="yd-hero-lead yd-load" style={step(2)}>
+          8つの質問に答えるだけで、今の肌の状態と、あなたに合うアイテムの方向性がわかります。元化粧品OEMの研究開発・企画の視点で作りました。
         </p>
 
-        {/* Yun の信頼バッジ3つ */}
-        <ul
-          className="mx-auto mt-8 flex flex-col gap-2 text-left"
-          style={{ maxWidth: '24ch' }}
-        >
-          {[
-            '元化粧品研究・商品企画',
-            '29年間、毎日ノーファンデ',
-            'Instagramフォロワー6万人超え',
-          ].map((label) => (
-            <li
-              key={label}
-              className="flex items-center gap-2.5"
-              style={{
-                fontFamily: 'var(--font-jp)',
-                fontWeight: 500,
-                fontSize: 13,
-                lineHeight: 1.7,
-                letterSpacing: '0.04em',
-                color: 'var(--ink)',
-              }}
-            >
-              <span
-                className="flex items-center justify-center flex-shrink-0"
-                style={{
-                  width: 18,
-                  height: 18,
-                  borderRadius: 8,
-                  border: '1px solid var(--gold)',
-                  color: 'var(--gold-deep)',
-                  background: 'var(--bg-warm)',
-                }}
-                aria-hidden
-              >
-                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M5 12l5 5 9-11" />
-                </svg>
-              </span>
-              {label}
-            </li>
-          ))}
-        </ul>
+        <CoverCollage />
 
-        <p
-          className="mx-auto mt-7"
-          style={{
-            fontFamily: 'var(--font-jp-alt)',
-            fontWeight: 400,
-            fontSize: 13,
-            lineHeight: 2,
-            letterSpacing: '0.04em',
-            color: 'var(--ink-soft)',
-            maxWidth: '30ch',
-          }}
-        >
-          ゆんが知識や経験、フォロワーさんの声をもとに監修しています。
-        </p>
+        <div className="yd-cta-area yd-load" style={step(4)}>
+          <Link className="yd-cta" href="/diagnosis/quiz">
+            診断をはじめる <span className="yd-cta-arrow" aria-hidden="true">→</span>
+          </Link>
+          <p className="yd-cta-meta">全8問・約1分／登録不要</p>
+          <p className="yd-lock-note">
+            <LockIcon />
+            回答はこの端末の中だけに保存されます
+          </p>
+          <DiagnosisPrivacyNote className="yd-privacy-full" />
 
-        <p
-          className="mx-auto mt-9"
-          style={{
-            fontFamily: 'var(--font-jp-alt)',
-            fontWeight: 400,
-            fontSize: '13px',
-            lineHeight: 2.1,
-            letterSpacing: '0.04em',
-            color: 'var(--ink-soft)',
-            maxWidth: '32ch',
-          }}
-        >
-          たった<strong style={{ color: 'var(--ink)' }}>8問</strong>の診断に答えるだけで、あなたの肌の <strong style={{ color: 'var(--ink)' }}>水分・油分・バリア</strong> などを見える化し、今日からすぐに取り入れられるスキンケアをご提案します。
-        </p>
+          <div className="yd-sub-link">
+            <Link className="yd-ghost-btn" href="/pore-diagnosis">毛穴タイプ診断はこちら →</Link>
+          </div>
 
-        {/* 毛穴診断カード */}
-        <div className="mt-8 mx-auto max-w-xs px-2">
-          <Link
-            href="/pore-diagnosis"
-            className="flex items-center gap-4 px-5 py-4 transition-all hover:opacity-80"
-            style={{
-              background: 'var(--bg-warm)',
-              border: '1px solid oklch(0.87 0.03 75)',
-              borderRadius: 8,
-              textDecoration: 'none',
-            }}
-          >
+          {/* 監修クレジット */}
+          <ul className="yd-credits">
+            {CREDITS.map((label) => <li key={label}>{label}</li>)}
+          </ul>
+          <p className="yd-credits-note">ゆんが知識や経験、フォロワーさんの声をもとに監修しています。</p>
+        </div>
+      </header>
 
-            <div style={{ flex: 1 }}>
-              <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--gold-deep)', textTransform: 'uppercase' as const, marginBottom: 2 }}>
-                Pore Type · 16 questions
-              </p>
-              <p style={{ fontFamily: 'var(--font-jp)', fontSize: 13, fontWeight: 600, color: 'var(--ink)', letterSpacing: '0.06em' }}>
-                毛穴タイプ診断はこちら →
-              </p>
+      {/* ============ 診断でわかること ============ */}
+      <section className="yd-block yd-wrap" aria-labelledby="about-title">
+        <div className="yd-sec-head yd-rv">
+          <p className="yd-sec-eyebrow">ABOUT</p>
+          <h2 id="about-title" className="yd-title">診断でわかること</h2>
+          <p>なんとなく選ぶのをやめるために。まずは「今の自分の肌」を言葉にするところから始めます。</p>
+        </div>
+        <div className="yd-about-grid">
+          <article className="yd-about-card yd-rv" style={step(0)}>
+            <div className="yd-swatch yd-swatch-pink" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#a06a62" strokeWidth="1.8" strokeLinecap="round"><path d="M12 3c3.5 4.2 6 7.6 6 10.5a6 6 0 1 1-12 0C6 10.6 8.5 7.2 12 3z" /></svg>
             </div>
-          </Link>
-        </div>
-
-        {/* CTA */}
-        <div className="mt-12 flex flex-col gap-3 px-2 max-w-sm mx-auto">
-          <Link
-            href="/diagnosis/quiz"
-            className="inline-flex items-center justify-center gap-3 px-9 py-4 transition-all hover:bg-[var(--gold)] hover:text-white"
-            style={{
-              fontFamily: 'var(--font-jp)',
-              fontWeight: 500,
-              fontSize: '14px',
-              letterSpacing: '0.04em',
-              border: '1px solid var(--gold)',
-              color: 'var(--ink)',
-              background: '#fff',
-              boxShadow: 'none',
-            }}
-          >
-            診断をはじめる
-            <Arrow />
-          </Link>
-          <Link
-            href="/"
-            className="inline-flex items-center justify-center gap-3 px-9 py-3.5 transition-opacity hover:opacity-70"
-            style={{
-              fontFamily: 'var(--font-sans)',
-              fontWeight: 400,
-              fontSize: 13,
-              letterSpacing: '0.04em',
-              color: 'var(--ink-mute)',
-              textTransform: 'uppercase',
-            }}
-          >
-            ← Back to Products
-          </Link>
-        </div>
-      </section>
-
-      {/* 診断でわかること */}
-      <section className="px-5 pb-14">
-        <div className="flex flex-col items-center gap-2 mb-10">
-          <span
-            style={{
-              fontFamily: 'var(--font-serif)',
-              fontStyle: 'normal',
-              fontWeight: 400,
-              fontSize: 13,
-              letterSpacing: '0.04em',
-              color: 'var(--gold-deep)',
-              textTransform: 'uppercase',
-            }}
-          >
-            What You Get
-          </span>
-          <span
-            className="block"
-            style={{ width: 1, height: 30, background: 'var(--gold)' }}
-            aria-hidden
-          />
-          <span
-            style={{
-              fontFamily: 'var(--font-jp)',
-              fontSize: 13,
-              letterSpacing: '0.04em',
-              color: 'var(--ink-soft)',
-            }}
-          >
-            診断でわかること
-          </span>
-        </div>
-
-        <div className="space-y-3 max-w-md mx-auto">
-          {[
-            { icon: <PentagonIcon />, jp: '肌タイプを6種から判定', en: 'Type · 6 patterns' },
-            { icon: <RadarIcon />, jp: 'グラフで肌に何が足りないかわかる', en: 'See What Your Skin Needs' },
-            { icon: <LeafIcon />, jp: '今日から取り入れる成分提案', en: "Today's Ingredients" },
-            { icon: <SunIcon />, jp: '肌タイプ別の朝晩ケアTips', en: 'Daily Routine Tips' },
-          ].map((item) => (
-            <div
-              key={item.jp}
-              className="flex items-center gap-4 px-5 py-4"
-              style={{
-                background: '#fff',
-                border: '1px solid var(--line-soft)',
-              }}
-            >
-              <span
-                className="flex items-center justify-center flex-shrink-0"
-                style={{
-                  width: 36,
-                  height: 36,
-                  borderRadius: 8,
-                  border: '1px solid var(--gold)',
-                  color: 'var(--gold-deep)',
-                  background:
-                    'var(--bg-warm)',
-                }}
-                aria-hidden
-              >
-                {item.icon}
-              </span>
-              <div className="flex-1 min-w-0">
-                <p
-                  style={{
-                    fontFamily: 'var(--font-jp)',
-                    fontWeight: 500,
-                    fontSize: '13px',
-                    letterSpacing: '0.04em',
-                    color: 'var(--ink)',
-                    lineHeight: 1.5,
-                  }}
-                >
-                  {item.jp}
-                </p>
-                <p
-                  className="mt-0.5"
-                  style={{
-                    fontFamily: 'var(--font-serif)',
-                    fontStyle: 'normal',
-                    fontWeight: 400,
-                    fontSize: 13,
-                    letterSpacing: '0.04em',
-                    color: 'var(--gold-deep)',
-                  }}
-                >
-                  {item.en}
-                </p>
-              </div>
+            <p className="yd-about-num">01</p>
+            <h3 className="yd-title">肌タイプ</h3>
+            <p>乾燥肌・脂性肌・混合肌・敏感寄りなど、水分と皮脂のバランスから見た、あなたの肌の土台がわかります。</p>
+          </article>
+          <article className="yd-about-card yd-rv" style={step(1)}>
+            <div className="yd-swatch yd-swatch-teal" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#4f7a7e" strokeWidth="1.8" strokeLinecap="round"><path d="M4 14a8 8 0 1 1 16 0" /><path d="M12 14l4-4" /><circle cx="12" cy="14" r="1.4" fill="#4f7a7e" /></svg>
             </div>
-          ))}
+            <p className="yd-about-num">02</p>
+            <h3 className="yd-title">今の肌状態</h3>
+            <p>つっぱり感、テカリ、ゆらぎやすさなど、季節や生活で変わる「今」のコンディションを整理します。</p>
+          </article>
+          <article className="yd-about-card yd-rv" style={step(2)}>
+            <div className="yd-swatch yd-swatch-mix" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6d6257" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3h6M10 3v5.5L4.8 18a2.4 2.4 0 0 0 2.1 3.5h10.2a2.4 2.4 0 0 0 2.1-3.5L14 8.5V3" /><path d="M7.5 15h9" /></svg>
+            </div>
+            <p className="yd-about-num">03</p>
+            <h3 className="yd-title">合うアイテムの方向性</h3>
+            <p>保湿の重さ、注目したい成分、避けたい使用感など、次に選ぶアイテムの「方向性」が見えてきます。</p>
+          </article>
         </div>
 
         {/* 注意書き */}
-        <div
-          className="text-center mx-auto mt-10"
-          style={{
-            fontFamily: 'var(--font-jp-alt)',
-            fontSize: 13,
-            lineHeight: 1.9,
-            letterSpacing: '0.06em',
-            color: 'var(--ink-mute)',
-            maxWidth: '34ch',
-          }}
-        >
-          <p>※おすすめ商品の自動マッチングは順次公開予定。まずは肌タイプを知ることから。</p>
-          <p className="mt-2">※本診断は医療的な診断ではなく、セルフケアの参考情報です。具体的な皮膚の症状・治療が必要な場合は皮膚科専門医にご相談ください。</p>
-        </div>
+        <p className="yd-notes yd-rv">
+          ※本診断は医療的な診断ではなく、セルフケアの参考情報です。具体的な皮膚の症状・治療が必要な場合は皮膚科専門医にご相談ください。
+        </p>
       </section>
+
+      <footer className="yd-footer yd-wrap">
+        <p className="yd-footer-name">YUN SKIN CARE</p>
+        <p>yun-skin-care.com 肌診断</p>
+      </footer>
     </div>
   )
 }
 
-const iconProps = {
-  width: 16,
-  height: 16,
-  viewBox: '0 0 24 24',
-  fill: 'none',
-  stroke: 'currentColor',
-  strokeWidth: 1,
-  strokeLinecap: 'round' as const,
-  strokeLinejoin: 'round' as const,
-}
-
-function Arrow() {
+function LockIcon() {
   return (
-    <span
-      className="inline-block w-5 h-px relative"
-      style={{ background: 'currentColor' }}
-      aria-hidden
-    >
-      <span
-        className="absolute -top-[3px] right-0 w-[7px] h-[7px]"
-        style={{
-          borderRight: '1px solid currentColor',
-          borderTop: '1px solid currentColor',
-          transform: 'rotate(45deg)',
-        }}
-      />
-    </span>
-  )
-}
-
-function PentagonIcon() {
-  return (
-    <svg {...iconProps}>
-      <path d="M12 3l8 6-3 9H7l-3-9 8-6z" />
-    </svg>
-  )
-}
-
-function RadarIcon() {
-  return (
-    <svg {...iconProps}>
-      <path d="M12 2l9 7-3 11H6L3 9l9-7z" />
-      <path d="M12 8l4 3-2 5h-4l-2-5 4-3z" />
-    </svg>
-  )
-}
-
-function LeafIcon() {
-  return (
-    <svg {...iconProps}>
-      <path d="M19 4c-9 0-13 6-13 12 0 1 0 2 .3 3 1-.2 2-.3 2.7-.3 6 0 10-5 10-14.7z" />
-      <path d="M6 19c2-5 5-8 10-11" />
-    </svg>
-  )
-}
-
-function SunIcon() {
-  return (
-    <svg {...iconProps}>
-      <circle cx="12" cy="12" r="4" />
-      <path d="M12 3v2" />
-      <path d="M12 19v2" />
-      <path d="M3 12h2" />
-      <path d="M19 12h2" />
-      <path d="M5 5l1.5 1.5" />
-      <path d="M17.5 17.5L19 19" />
-      <path d="M19 5l-1.5 1.5" />
-      <path d="M6.5 17.5L5 19" />
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+      <rect x="4" y="10" width="16" height="10" rx="2" />
+      <path d="M8 10V7a4 4 0 0 1 8 0v3" />
     </svg>
   )
 }

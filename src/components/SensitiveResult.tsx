@@ -13,6 +13,8 @@ import SectionLabel from './SectionLabel'
 import DiagnosisNotice from './DiagnosisNotice'
 import DiagnosisTendency from './DiagnosisTendency'
 import ShareButtons from '@/app/diagnosis/result/[type]/ShareButtons'
+import DesignFonts from './design/DesignFonts'
+import ScrollReveal from './design/ScrollReveal'
 
 const result = resultTypes.sensitive
 
@@ -98,7 +100,9 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
   }
 
   return (
-    <div className="result-page sensitive-page page-shell min-h-screen" style={{ background: 'var(--bg-cream)' }}>
+    <div className="result-page sensitive-page page-shell min-h-screen yd-surface yd-type" style={{ background: 'var(--bg-cream)' }}>
+      <DesignFonts />
+      <ScrollReveal />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
@@ -117,7 +121,7 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
       </nav>
 
       {/* 1. 診断結果タイトル + 2. 特徴を短く説明 */}
-      <section className="px-5 pt-8 pb-6 text-center">
+      <section className="yd-load px-5 pt-8 pb-6 text-center">
         <p
           style={{
             fontFamily: 'var(--font-serif)',
@@ -133,10 +137,8 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
           {result.tagEn}
         </p>
         <h1
+          className="yd-title"
           style={{
-            fontFamily: 'var(--font-jp)',
-            fontWeight: 500,
-            fontSize: 'clamp(22px, 6vw, 28px)',
             letterSpacing: '0.04em',
             color: 'var(--ink)',
             marginBottom: 14,
@@ -152,9 +154,8 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
             fontSize: 13,
             letterSpacing: '0.04em',
             color: 'var(--gold-deep)',
-            border: '1px solid var(--gold)',
-            background: 'var(--bg-warm)',
-            borderRadius: 8,
+            background: 'var(--yd-pink)',
+            borderRadius: 999,
           }}
         >
           {result.badge}
@@ -179,15 +180,11 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
       </section>
 
       {/* 3. まず見直したい3つ */}
-      <section className="px-5 pt-4 pb-12">
+      <section className="yd-load px-5 pt-4 pb-12" style={{ '--d': 2 } as React.CSSProperties}>
         <SectionLabel en="Check First" jp="まず見直したい3つ" />
         <div className="space-y-3 max-w-md mx-auto">
           {REVIEW_POINTS.map((p, i) => (
-            <div
-              key={p.tag}
-              className="px-5 py-4"
-              style={{ background: '#fff', border: '1px solid var(--line-soft)', borderRadius: 4 }}
-            >
+            <div key={p.tag} className="yd-panel yd-rv px-5 py-4" style={{ '--d': i } as React.CSSProperties}>
               <div className="flex items-center gap-3 mb-2">
                 <span
                   style={{
@@ -260,7 +257,7 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
       />
 
       {/* 7. 関連カテゴリへの内部リンク */}
-      <section className="px-5 pb-12">
+      <section className="yd-rv px-5 pb-12">
         <SectionLabel en="Browse More" jp="あわせて見たいカテゴリ" />
         <div className="space-y-3 max-w-md mx-auto">
           {RELATED_LINKS.map((l) => (
@@ -309,7 +306,7 @@ export default function SensitiveResult({ secondary }: { secondary?: SecondaryTe
       </section>
 
       {/* 8. Q&A 3つ（9. FAQ 構造化データは上部の faqJsonLd で付与） */}
-      <section className="px-5 pb-12">
+      <section className="yd-rv px-5 pb-12">
         <SectionLabel en="FAQ" jp="敏感肌のQ&A" />
         <div className="max-w-md mx-auto" style={{ borderTop: '1px solid var(--line-soft)' }}>
           {FAQ.map((f, i) => (

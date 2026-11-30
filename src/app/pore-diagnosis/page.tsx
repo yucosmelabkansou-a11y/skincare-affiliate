@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function PoreDiagnosisPage() {
   return (
     <div
-      className="pore-shell min-h-screen relative"
+      className="pore-shell yd-surface min-h-screen relative"
       style={{ background: 'var(--bg-cream)' }}
     >
       {/* 背景グラデ */}

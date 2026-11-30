@@ -22,10 +22,25 @@ const RESTORED_IMAGES: Record<string, string> = {
   'https://www.yun-skin-care.com/写真入れ/美容液/IMG_1185.jpg': '/images/IMG_1185.jpg',
 }
 
+// 表示するのは、Yun の写真（IMG_番号）と public/images/pore-diagnosis/ の商品画像だけ
+// （2026-11-30 の運用変更。各画像の出どころは docs/product-image-sources.md）。
+const ALLOWED_IMAGE = /^\/images\/(IMG_\d+\.jpe?g|pore-diagnosis\/[\w-]+\.(jpe?g|png|webp))$/
+
+// 同じ商品（products.csv の id 227）の Yun の写真があるものは、そちらを使う
+const SAME_PRODUCT_PHOTO: Record<string, string> = {
+  '/images/pore-diagnosis/melano-cc-premium-essence.jpg': '/images/IMG_2787.jpg',
+}
+
 export default function PoreProductImage({ src, alt }: { src: string; alt: string }) {
+  const restored = RESTORED_IMAGES[src] ?? src
+  const photo = SAME_PRODUCT_PHOTO[restored] ?? restored
+  if (!ALLOWED_IMAGE.test(photo)) {
+    return <span style={{ fontSize: 10, color: 'var(--ink-mute)', letterSpacing: '0.08em' }}>写真準備中</span>
+  }
+
   return (
     <Image
-      src={RESTORED_IMAGES[src] ?? src}
+      src={photo}
       alt={alt}
       width={240}
       height={240}

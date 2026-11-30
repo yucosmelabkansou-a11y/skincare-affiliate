@@ -8,6 +8,8 @@ import ReadShortcuts from '@/components/ReadShortcuts'
 import JournalSection from '@/components/JournalSection'
 import FaqSection from '@/components/FaqSection'
 import InstagramPosts from '@/components/InstagramPosts'
+import DesignFonts from '@/components/design/DesignFonts'
+import ScrollReveal from '@/components/design/ScrollReveal'
 import { SITE_URL, SITE_DESCRIPTION } from '@/lib/siteConfig'
 
 function parseYenPrice(priceStr: string): number | null {
@@ -87,7 +89,9 @@ export default function Home() {
   }
 
   return (
-    <div className="home-page page-shell">
+    <div className="home-page page-shell yd-surface">
+      <DesignFonts />
+      <ScrollReveal />
       {/* JSON-LD 構造化データ */}
       <script
         type="application/ld+json"

@@ -3,6 +3,9 @@
 import { useState } from 'react'
 import PoreProductImage from '@/components/PoreProductImage'
 import DiagnosisNotice from '@/components/DiagnosisNotice'
+import DesignFonts from '@/components/design/DesignFonts'
+import ScrollReveal from '@/components/design/ScrollReveal'
+import QuizCard, { useQuizTransition } from '@/components/design/QuizCard'
 import ShareButtons from '@/app/diagnosis/result/[type]/ShareButtons'
 import Link from 'next/link'
 
@@ -184,6 +187,9 @@ const QUESTIONS: Question[] = [
 type Screen = 'start' | 'question' | 'result' | 'crater'
 type Scores = Record<string, number>
 
+const ANSWERS = ['はい', 'いいえ']
+const step = (d: number) => ({ '--d': d }) as React.CSSProperties
+
 // ===== メインコンポーネント =====
 export default function PoreDiagnosisClient() {
   const [screen, setScreen] = useState<Screen>('start')
@@ -192,15 +198,28 @@ export default function PoreDiagnosisClient() {
   const [mainType, setMainType] = useState('')
   const [secondType, setSecondType] = useState('')
 
+  const [progressQ, setProgressQ] = useState(0)
+  const [picked, setPicked] = useState<number | undefined>(undefined)
+  const transition = useQuizTransition()
+
   const totalQ = QUESTIONS.length
 
-  function startDiagnosis() {
-    setScores({})
+  function resetFlow() {
+    transition.cancel()
+    setPicked(undefined)
+    setProgressQ(0)
     setCurrentQ(0)
+    setScores({})
+  }
+
+  function startDiagnosis() {
+    resetFlow()
     setScreen('question')
   }
 
   function answer(isYes: boolean) {
+    if (transition.isBusy()) return
+    setPicked(isYes ? 0 : 1)
     const newScores = { ...scores }
     if (isYes) {
       const q = QUESTIONS[currentQ]
@@ -208,14 +227,20 @@ export default function PoreDiagnosisClient() {
         newScores[type] = (newScores[type] ?? 0) + (pt as number)
       }
     }
-    setScores(newScores)
 
-    const next = currentQ + 1
-    if (next < totalQ) {
-      setCurrentQ(next)
-    } else {
-      finalize(newScores)
-    }
+    transition.pick(() => {
+      setScores(newScores)
+      const next = currentQ + 1
+      if (next < totalQ) {
+        setProgressQ(next)
+        transition.fade(() => {
+          setCurrentQ(next)
+          setPicked(undefined)
+        })
+      } else {
+        finalize(newScores)
+      }
+    })
   }
 
   function finalize(s: Scores) {
@@ -233,36 +258,35 @@ export default function PoreDiagnosisClient() {
   }
 
   function reset() {
+    resetFlow()
     setScreen('start')
-    setCurrentQ(0)
-    setScores({})
     setMainType('')
     setSecondType('')
   }
 
-  const pct = Math.round((currentQ / totalQ) * 100)
-
   // ----- START -----
   if (screen === 'start') return (
-    <div className="pore-page page-shell">
-      <div style={{ paddingTop: 24 }}>
-        <Link href="/diagnosis" style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, color: 'var(--ink-mute)', textDecoration: 'none', letterSpacing: '0.06em' }}>
-          <span>肌質タイプ診断はこちら →</span>
-        </Link>
+    <div className="yd-type yd-wrap yd-quiz-page">
+      <DesignFonts />
+      <div className="yd-quiz-bar">
+        <Link href="/diagnosis">肌質タイプ診断はこちら →</Link>
       </div>
-      <div style={{ textAlign: 'center', padding: '48px 16px 40px' }}>
-
-        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--gold-deep)', textTransform: 'uppercase', marginBottom: 12 }}>Pore Type Diagnosis</p>
-        <h1 style={{ fontFamily: 'var(--font-jp)', fontSize: 'clamp(20px, 5.5vw, 26px)', fontWeight: 700, color: 'var(--ink)', letterSpacing: '0.05em', marginBottom: 12, lineHeight: 1.5 }}>
-          あなたの毛穴タイプを<br />診断しましょう
+      <div className="yd-hero yd-pore-hero">
+        <p className="yd-hero-eyebrow yd-load" style={step(0)}>毛穴タイプ診断</p>
+        <h1 className="yd-title yd-load" style={step(1)}>
+          <span className="yd-phrase">あなたの<span className="yd-accent">毛穴タイプ</span>を</span>
+          <br />
+          診断しましょう
         </h1>
-        <p style={{ fontFamily: 'var(--font-jp-alt)', color: 'var(--ink-soft)', fontSize: 13, maxWidth: 360, margin: '0 auto 28px', lineHeight: 1.9, letterSpacing: '0.06em' }}>
+        <p className="yd-hero-lead yd-load" style={step(2)}>
           16の質問に答えるだけで、毛穴の悩みの原因とタイプを特定。あなたに合ったスキンケアをご提案します。
         </p>
-        <button onClick={startDiagnosis} style={{ background: 'var(--ink)', color: '#fff', fontFamily: 'var(--font-jp)', fontWeight: 600, fontSize: 15, letterSpacing: '0.04em', padding: '15px 48px', borderRadius: 8, border: 'none', cursor: 'pointer', boxShadow: 'none' }}>
-          診断スタート →
-        </button>
-        <p style={{ marginTop: 10, fontSize: 13, color: 'var(--ink-mute)' }}>所要時間：約2〜3分</p>
+        <div className="yd-cta-area yd-load" style={step(3)}>
+          <button type="button" className="yd-cta" onClick={startDiagnosis}>
+            診断スタート <span className="yd-cta-arrow" aria-hidden="true">→</span>
+          </button>
+          <p className="yd-cta-meta">所要時間：約2〜3分</p>
+        </div>
       </div>
     </div>
   )
@@ -271,45 +295,28 @@ export default function PoreDiagnosisClient() {
   if (screen === 'question') {
     const q = QUESTIONS[currentQ]
     return (
-      <div className="pore-page page-shell">
-        {/* プログレスバー */}
-        <div style={{ marginBottom: 24 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13, color: 'var(--ink-mute)', marginBottom: 8, letterSpacing: '0.04em' }}>
-            <span>質問 {currentQ + 1} / {totalQ}</span>
-            <span>{pct}%</span>
-          </div>
-          <div style={{ background: 'var(--line-soft)', borderRadius: 10, height: 5, overflow: 'hidden' }}>
-            <div style={{ height: '100%', background: 'var(--bg-warm)', borderRadius: 10, width: `${pct}%`, transition: 'width 0.4s ease' }} />
-          </div>
-        </div>
-        {/* 質問カード */}
-        <div style={{ background: '#fff', borderRadius: 8, padding: '28px 24px', boxShadow: 'none' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--gold-deep)', textTransform: 'uppercase', marginBottom: 10 }}>{q.category}</p>
-          <p style={{ fontFamily: 'var(--font-jp)', fontSize: 'clamp(14px, 3.8vw, 16px)', fontWeight: 600, color: 'var(--ink)', lineHeight: 1.7, marginBottom: q.hint ? 8 : 24 }}>{q.text}</p>
-          {q.hint && <p style={{ fontSize: 13, color: 'var(--ink-mute)', marginBottom: 20 }}>{q.hint}</p>}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-            {[
-              { label: 'はい', emoji: '😊', yes: true },
-              { label: 'いいえ', emoji: '🙅', yes: false },
-            ].map(({ label, yes }) => (
-              <button key={label} onClick={() => answer(yes)} style={{ padding: '14px 8px', borderRadius: 8, border: '1.5px solid var(--line)', background: '#fff', fontFamily: 'var(--font-jp)', fontSize: 14, fontWeight: 600, cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, color: 'var(--ink)', transition: 'all .15s' }}
-                onMouseEnter={e => { (e.currentTarget as HTMLElement).style.borderColor = yes ? 'var(--gold)' : '#9aafbe'; (e.currentTarget as HTMLElement).style.background = yes ? 'oklch(0.97 0.02 80)' : '#f0f4f8' }}
-                onMouseLeave={e => { (e.currentTarget as HTMLElement).style.borderColor = 'var(--line)'; (e.currentTarget as HTMLElement).style.background = '#fff' }}
-              >
-
-                <span>{label}</span>
-              </button>
-            ))}
-          </div>
-        </div>
+      <div className="yd-type yd-wrap yd-quiz-page">
+        <DesignFonts />
+        <QuizCard
+          number={progressQ + 1}
+          total={totalQ}
+          stepLabel={q.category}
+          question={q.text}
+          sub={q.hint}
+          options={ANSWERS}
+          selected={picked}
+          phase={transition.phase}
+          onSelect={(index) => answer(index === 0)}
+        />
       </div>
     )
   }
 
   // ----- CRATER -----
   if (screen === 'crater') return (
-    <div className="pore-page page-shell">
-      <div style={{ background: 'var(--bg-warm)', borderRadius: 8, padding: '28px 24px', textAlign: 'center', marginBottom: 20 }}>
+    <div className="pore-page page-shell yd-type">
+      <DesignFonts />
+      <div className="yd-load yd-panel" style={{ padding: '28px 24px', textAlign: 'center', marginBottom: 20 }}>
 
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--gold-deep)', textTransform: 'uppercase', marginBottom: 8 }}>Diagnosis Result</p>
         <h2 style={{ fontFamily: 'var(--font-jp)', fontSize: 'clamp(18px, 5vw, 22px)', fontWeight: 700, color: 'var(--ink)', marginBottom: 8 }}>肌の凹みやニキビ跡が気になる方へ</h2>
@@ -333,17 +340,19 @@ export default function PoreDiagnosisClient() {
   const maxScore = Math.max(1, ...Object.entries(scores).filter(([k]) => k !== 'crater').map(([, v]) => v))
 
   return (
-    <div className="pore-page page-shell">
+    <div className="pore-page page-shell yd-type">
+      <DesignFonts />
+      <ScrollReveal />
       {/* ヘッダー */}
-      <div style={{ textAlign: 'center', padding: '32px 16px 24px' }}>
+      <div className="yd-load" style={{ textAlign: 'center', padding: '32px 16px 24px', ...step(0) }}>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--gold-deep)', textTransform: 'uppercase', marginBottom: 8 }}>Diagnosis Result</p>
-        <h2 style={{ fontFamily: 'var(--font-jp)', fontSize: 'clamp(18px, 5vw, 22px)', fontWeight: 700, color: 'var(--ink)' }}>
+        <h2 className="yd-title" style={{ color: 'var(--yd-ink)' }}>
           あなたは「{data.label}」タイプです
         </h2>
       </div>
 
       {/* タイプカード */}
-      <div style={{ background: 'var(--bg-warm)', border: '1.5px solid oklch(0.88 0.03 75)', borderRadius: 8, padding: '24px 20px', marginBottom: 16, textAlign: 'center' }}>
+      <div className="yd-load yd-panel" style={{ padding: '24px 20px', marginBottom: 16, textAlign: 'center', ...step(1) }}>
 
         <p style={{ fontFamily: 'var(--font-jp)', fontSize: 'clamp(20px, 5.5vw, 24px)', fontWeight: 800, color: 'var(--gold-deep)', marginBottom: 8, letterSpacing: '0.04em' }}>{data.label}（{data.alias}）</p>
         <p style={{ fontFamily: 'var(--font-jp-alt)', fontSize: 13, color: 'var(--ink-soft)', lineHeight: 1.9 }}>{data.desc}</p>
@@ -351,28 +360,30 @@ export default function PoreDiagnosisClient() {
 
       {/* 併発タイプ */}
       {secondType && TYPES[secondType] && (
-        <div style={{ background: 'var(--bg-ivory)', border: '1px solid var(--line-soft)', borderRadius: 8, padding: '14px 18px', marginBottom: 16 }}>
+        <div className="yd-load yd-panel" style={{ padding: '14px 18px', marginBottom: 16, ...step(2) }}>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--ink-mute)', textTransform: 'uppercase', marginBottom: 4 }}>併発傾向あり</p>
           <p style={{ fontFamily: 'var(--font-jp)', fontSize: 14, fontWeight: 700, color: 'var(--ink-soft)' }}>{TYPES[secondType].label}（{TYPES[secondType].alias}）</p>
         </div>
       )}
 
       {/* スコアバー */}
-      <div style={{ background: '#fff', borderRadius: 8, padding: '18px 18px', marginBottom: 16, boxShadow: 'none' }}>
-        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--ink-mute)', textTransform: 'uppercase', marginBottom: 14 }}>毛穴タイプ スコア</p>
-        {(['open_pores', 'clogged_pores', 'black_pores', 'sagging_pores', 'dry_pores', 'melanin_pores', 'vellus_hair_pores'] as const).map(t => (
-          <div key={t} style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
-            <span style={{ fontFamily: 'var(--font-jp)', fontSize: 13, color: 'var(--ink-soft)', minWidth: 88 }}>{TYPES[t].label}</span>
-            <div style={{ flex: 1, height: 7, background: 'var(--line-soft)', borderRadius: 10, overflow: 'hidden' }}>
-              <div style={{ height: '100%', width: `${((scores[t] ?? 0) / maxScore) * 100}%`, background: 'var(--bg-warm)', borderRadius: 10, transition: 'width 0.8s ease' }} />
+      <div className="yd-load yd-panel" style={{ padding: '18px 18px 20px', marginBottom: 16, ...step(3) }}>
+        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 13, letterSpacing: '0.04em', color: 'var(--ink-mute)' }}>毛穴タイプ スコア</p>
+        <div className="yd-bars yd-rv" style={{ marginTop: 14, '--bar-delay': '0.55s' } as React.CSSProperties}>
+          {(['open_pores', 'clogged_pores', 'black_pores', 'sagging_pores', 'dry_pores', 'melanin_pores', 'vellus_hair_pores'] as const).map((t, i) => (
+            <div key={t} className="yd-bar-row">
+              <span className="yd-bar-label">{TYPES[t].label}</span>
+              <span className="yd-bar-track" aria-hidden="true">
+                <span className="yd-bar-fill" style={{ '--w': `${((scores[t] ?? 0) / maxScore) * 100}%`, '--i': i } as React.CSSProperties} />
+              </span>
+              <span className="yd-bar-value">{scores[t] ?? 0}</span>
             </div>
-            <span style={{ fontFamily: 'var(--font-sans)', fontSize: 13, color: 'var(--ink-mute)', minWidth: 20, textAlign: 'right' }}>{scores[t] ?? 0}</span>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
 
       {/* アドバイス */}
-      <div style={{ background: '#fff', borderRadius: 8, padding: '20px 20px', marginBottom: 16, boxShadow: 'none' }}>
+      <div className="yd-rv yd-panel" style={{ padding: '20px 20px', marginBottom: 16 }}>
         <p style={{ fontFamily: 'var(--font-jp)', fontSize: 14, fontWeight: 700, color: 'var(--ink)', marginBottom: 14 }}>あなたへのケアアドバイス</p>
         <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10 }}>
           {data.advice.map((a, i) => (
@@ -385,12 +396,12 @@ export default function PoreDiagnosisClient() {
       </div>
 
       {/* 商品セクション */}
-      <div style={{ marginBottom: 24 }}>
+      <div className="yd-rv" style={{ marginBottom: 24 }}>
         <p style={{ fontFamily: 'var(--font-jp)', fontSize: 15, fontWeight: 700, color: 'var(--ink)', textAlign: 'center', marginBottom: 4 }}>あなたの毛穴タイプに<br />おすすめのアイテム</p>
         <p style={{ fontFamily: 'var(--font-jp-alt)', fontSize: 13, color: 'var(--ink-mute)', textAlign: 'center', marginBottom: 18 }}>肌研究を重ねたYunが厳選したスキンケア</p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {products.map((p, i) => (
-            <div key={i} style={{ background: '#fff', borderRadius: 8, overflow: 'hidden', boxShadow: 'none', display: 'flex', alignItems: 'stretch' }}>
+            <div key={i} className="yd-panel" style={{ overflow: 'hidden', display: 'flex', alignItems: 'stretch' }}>
               <div style={{ width: 100, minHeight: 100, flexShrink: 0, background: 'var(--bg-warm)', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
                 {p.image
                   ? <PoreProductImage src={p.image} alt={p.name} />
