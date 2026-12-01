@@ -1386,3 +1386,13 @@ html:has(.global-site) {
     padding: 1mm 0;
   }
 }
+
+.global-site .global-notice {
+  display: grid;
+  align-content: center;
+  min-height: 96svh;
+  max-width: 46rem;
+  padding-block: 3rem;
+}
+.global-notice .wordmark { margin: 0 0 3rem; }
+.global-notice .lede { margin: 1.5rem 0; }
