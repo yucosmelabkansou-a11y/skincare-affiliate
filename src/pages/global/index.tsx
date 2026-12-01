@@ -38,7 +38,7 @@ export default function Finder() {
           {skin && concern ? <div className="open-box">
             <p className="step-label">{available ? 'Routine open' : 'In preparation'}</p>
             <h2>{skin} × {concern}</h2>
-            {available ? <><p>See the four steps, from d program lotion to Skin Aqua morning UV, with my notes on who each product suits.</p>
+            {available ? <><p>Explore the four routine steps and see which reviewed products are available for US delivery.</p>
               <Link href={routinePath} className="btn btn-solid">Open this routine →</Link></> :
               <p>I haven’t published picks for this combination yet.</p>}
           </div> : <div className="results-empty"><p className="big">{skin || concern ? 'Almost there' : 'Your routine will appear here'}</p><p>{skin ? 'Choose a main concern.' : concern ? 'Choose a skin type.' : 'Choose a skin type and a concern.'}</p></div>}

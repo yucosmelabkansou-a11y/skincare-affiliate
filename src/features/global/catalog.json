@@ -24,9 +24,10 @@
       "jpSource": "https://www.seims.co.jp/shop/g/g4514254231470/",
       "usPrice": 33.03,
       "usChecked": "2026-11-24",
-      "inStock": true,
+      "inStock": false,
       "listing": "https://www.yesstyle.com/en/info.html/pid.1137443709",
-      "affiliate": null
+      "affiliate": null,
+      "stockChecked": "2026-12-01"
     },
     {
       "id": "transino-melano-signal-essence-30g",
@@ -54,7 +55,8 @@
       "usChecked": "2026-11-24",
       "inStock": true,
       "listing": "https://www.yesstyle.com/en/transino-melano-signal-essence-30g/info.html/pid.1120138491",
-      "affiliate": null
+      "affiliate": null,
+      "stockChecked": "2026-12-01"
     },
     {
       "id": "aqualabel-special-gel-cream-ex-brightening-90g",
@@ -82,7 +84,8 @@
       "usChecked": "2026-11-24",
       "inStock": true,
       "listing": "https://www.yesstyle.com/en/shiseido-aqualabel-special-gel-cream-ex-brightening/info.html/pid.1128077635",
-      "affiliate": "https://www.yesstyle.com/en/info.html/pid.1128077635?rco=YUNJP29&utm_term=YUNJP29&utm_medium=Influencer&utm_source=dynamic&mcg=influencer"
+      "affiliate": "https://www.yesstyle.com/en/info.html/pid.1128077635?rco=YUNJP29&utm_term=YUNJP29&utm_medium=Influencer&utm_source=dynamic&mcg=influencer",
+      "stockChecked": "2026-12-01"
     },
     {
       "id": "skin-aqua-hyaluron-serum-uv",
@@ -108,9 +111,10 @@
       "jpSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4987241196401",
       "usPrice": 13.41,
       "usChecked": "2026-11-24",
-      "inStock": true,
+      "inStock": false,
       "listing": "https://www.yesstyle.com/en/rohto-mentholatum-skin-aqua-hyaluronic-serum-uv-spf-50-pa-70g/info.html/pid.1133240544",
-      "affiliate": null
+      "affiliate": null,
+      "stockChecked": "2026-12-01"
     }
   ],
   "serumLabel": {

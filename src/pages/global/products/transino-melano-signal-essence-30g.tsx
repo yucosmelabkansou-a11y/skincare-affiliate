@@ -62,7 +62,7 @@ export default function TransinoReview() {
       <section className="block" aria-label="Product review"><div className="review-hero">
         <div className="review-photo">
           <div className="review-picture"><ProductPhoto product={serum} note="Reviewed in hand · Japanese 30 g tube" /></div>
-          <p className="review-note">Photographed by Yun. Silver tube, blue cap. {serum.edition} · {serum.size}.</p>
+          <p className="review-note">Silver tube, blue cap. {serum.edition} · {serum.size}.</p>
           <div className="barcode"><Image src={'/global/assets/' + serumLabel.jan + '.svg'} width={203} height={58} unoptimized alt="" />
             <p><b>{serumLabel.jan}</b></p><p>Japanese barcode (JAN) on the 30 g carton</p></div>
         </div>

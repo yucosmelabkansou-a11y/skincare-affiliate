@@ -6,7 +6,7 @@ import { canRecommend, checkedDate, reviewPath, type Product, type Step } from '
 export function ProductPhoto({product, note}: { product: Product; note: string }) {
   const photo = product.photo
   return <>
-    <Image src={'/global/assets/' + photo.file} alt={'Yun’s photo of ' + product.name + ', ' + product.size}
+    <Image src={'/global/assets/' + photo.file} alt={product.name + ', ' + product.size}
       width={photo.width} height={photo.height} loading="eager" unoptimized />
     <span className="v-note">{note}</span>
     {product.editionMatched && <span className="stamp">Edition checked</span>}
@@ -20,7 +20,7 @@ export function PriceInfo({product}: { product: Product }) {
     <div><strong className="price">US&#36;{product.usPrice.toFixed(2)}</strong><small>YesStyle, US delivery</small>
       <time dateTime={product.usChecked}>Checked {checkedDate(product.usChecked)}</time></div>
     <div><span className="stock">{product.inStock ? '● In stock' : 'Out of stock'}</span><small>YesStyle, US delivery</small>
-      <time dateTime={product.usChecked}>Checked {checkedDate(product.usChecked)}</time></div>
+      <time dateTime={product.stockChecked}>Checked {checkedDate(product.stockChecked)}</time></div>
   </div>
 }
 
@@ -57,11 +57,12 @@ export function Shop({product, showReview = false}: {product: Product; showRevie
 export function ProductCard({product, step, position}: {product: Product | undefined; step: Step; position: number}) {
   const number = String(position).padStart(2, '0')
   if (!product || !canRecommend(product)) return <article className="card" id={step.id}>
-    <div className="card-body"><h2>{step.name}</h2><p>No in-stock pick for this combination yet.</p></div>
+    <div className="card-body"><h2>{step.name}</h2><p>No in-stock pick for this combination yet.</p>
+      {product && <p className="source">US availability checked <time dateTime={product.stockChecked}>{checkedDate(product.stockChecked)}</time></p>}</div>
   </article>
   return <article className="card" id={step.id} aria-labelledby={step.id + '-title'}>
     <div className="card-grid">
-      <div className="card-photo"><span className="photo-credit">Photographed by Yun</span>
+      <div className="card-photo">
         <ProductPhoto product={product} note={'Step ' + number + ' — ' + step.name + ' · ' + step.note} />
       </div>
       <div className="card-body">
