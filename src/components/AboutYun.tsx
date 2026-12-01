@@ -1,7 +1,9 @@
 // About Yun — 3ピラー（信頼の証）
 // HTMLモックの「About Yun / ゆんについて」セクションを移植
 
+import Image from 'next/image'
 import SectionLabel from './SectionLabel'
+import styles from './AboutYun.module.css'
 
 export default function AboutYun() {
   return (
@@ -15,6 +17,11 @@ export default function AboutYun() {
         ゆんについて
       </h2>
       <SectionLabel en="About Yun" jp="ゆんについて" />
+
+      {/* プロフィール写真（アーチ形の枠はトップページモックの形） */}
+      <div className={styles.portrait}>
+        <Image src="/images/yun-profile.jpg" alt="ゆんのプロフィール写真" width={544} height={672} sizes="136px" />
+      </div>
 
       {/* statement copy */}
       <p

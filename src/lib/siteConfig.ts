@@ -14,12 +14,9 @@ export const SITE_DESCRIPTION =
 export const INSTAGRAM_URL = 'https://www.instagram.com/yun.skincare_'
 export const INSTAGRAM_HANDLE = '@yun.skincare_'
 
-// フッターのリンク集と構造化データで使う公式アカウント
+// フッターのアイコンと構造化データで使う公式アカウント（日本向けのみ）
 export const SNS_LINKS = [
-  { label: 'Instagram', sub: '@yun.skincare_', href: INSTAGRAM_URL },
-  { label: 'YouTube', sub: '日本語チャンネル', href: 'https://www.youtube.com/@yun.skincare' },
-  { label: 'YouTube（英語）', sub: 'Yun | Japanese Skincare', href: 'https://www.youtube.com/@yun.skincare1' },
-  { label: 'Threads', sub: '@yun.skincare_', href: 'https://www.threads.com/@yun.skincare_' },
-  { label: 'note', sub: '日本語の記事', href: 'https://note.com/yun_skincare_' },
-  { label: 'Substack（英語）', sub: 'Yun Japanese skincare', href: 'https://substack.com/@yunskincare1jp' },
+  { id: 'instagram', label: 'Instagram', href: INSTAGRAM_URL },
+  { id: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@yun.skincare' },
+  { id: 'note', label: 'note', href: 'https://note.com/yun_skincare_' },
 ] as const

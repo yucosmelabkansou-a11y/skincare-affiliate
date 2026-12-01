@@ -5,6 +5,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { SNS_LINKS } from '@/lib/siteConfig'
+import SnsIcon from './icons/SnsIcon'
 import styles from './SiteFooter.module.css'
 
 const PAGES = [
@@ -43,9 +44,8 @@ export default function SiteFooter() {
           <ul className={styles.sns}>
             {SNS_LINKS.map((sns) => (
               <li key={sns.href}>
-                <a href={sns.href} target="_blank" rel="me noopener noreferrer">
-                  <span>{sns.label} <span aria-hidden="true">↗</span></span>
-                  <small>{sns.sub}</small>
+                <a href={sns.href} target="_blank" rel="me noopener noreferrer" aria-label={sns.label} title={sns.label}>
+                  <SnsIcon id={sns.id} />
                 </a>
               </li>
             ))}

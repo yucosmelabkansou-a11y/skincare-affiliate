@@ -1,13 +1,12 @@
 // トップの肌診断の直後に置く、目的別の入口3枚。何の入口かがイラストで分かるようにする。
 import Link from 'next/link'
-import { INSTAGRAM_URL } from '@/lib/siteConfig'
 import styles from './Home.module.css'
 
 const ENTRIES = [
   { href: '/pore-diagnosis', tone: 'illusPink', icon: <PoreIllustration />, title: '毛穴タイプ診断', text: '毛穴の目立ち方からタイプを判定し、タイプに合ったケアの進め方と商品をご案内します。', cta: '診断してみる' },
   // 商品は、下の「商品をさがす」で探し方（悩み／カテゴリ）を選んでから一覧へ進む
   { href: '#search', tone: 'illusTeal', icon: <ItemsIllustration />, title: '商品を探す', text: '悩みからでも、カテゴリからでも。ゆんが紹介してきた商品をまとめて探せます。', cta: '商品を探す' },
-  { href: INSTAGRAM_URL, tone: 'illusCream', icon: <LiveIllustration />, title: 'インスタライブ', text: '新商品や愛用品の紹介ライブを、Instagramで配信しています。', cta: 'Instagramへ', external: true },
+  { href: '/column', tone: 'illusCream', icon: <ColumnIllustration />, title: 'コラム', text: '成分や処方の解説と、肌悩みに合わせた選び方を記事で読めます。', cta: 'コラム一覧へ' },
 ]
 
 export default function HomeEntries() {
@@ -16,28 +15,19 @@ export default function HomeEntries() {
       <div className="yd-sec-head yd-rv">
         <p className="yd-sec-eyebrow">GUIDE</p>
         <h2 id="home-entry-heading" className="yd-title">目的に合わせて選ぶ</h2>
-        <p>診断したい、商品を探したい、ライブで見たい。目的に合った入り口からどうぞ。</p>
+        <p>診断したい、商品を探したい、コラムを読みたい。目的に合った入り口からどうぞ。</p>
       </div>
       <ul className={styles.entries}>
-        {ENTRIES.map((entry, index) => {
-          const body = (
-            <>
+        {ENTRIES.map((entry, index) => (
+          <li key={entry.href} className="yd-rv" style={{ '--d': index } as React.CSSProperties}>
+            <Link href={entry.href} className={styles.entry}>
               <span className={`${styles.illus} ${styles[entry.tone]}`}>{entry.icon}</span>
               <h3 className="yd-title">{entry.title}</h3>
               <p>{entry.text}</p>
-              <span className={styles.entryCta}>{entry.cta} <span aria-hidden="true">{entry.external ? '↗' : '→'}</span></span>
-            </>
-          )
-          return (
-            <li key={entry.href} className="yd-rv" style={{ '--d': index } as React.CSSProperties}>
-              {entry.external ? (
-                <a href={entry.href} className={styles.entry} target="_blank" rel="noopener noreferrer">{body}</a>
-              ) : (
-                <Link href={entry.href} className={styles.entry}>{body}</Link>
-              )}
-            </li>
-          )
-        })}
+              <span className={styles.entryCta}>{entry.cta} <span aria-hidden="true">→</span></span>
+            </Link>
+          </li>
+        ))}
       </ul>
     </section>
   )
@@ -80,15 +70,14 @@ function ItemsIllustration() {
   )
 }
 
-// ライブ配信中のスマートフォン
-function LiveIllustration() {
+// 開いた読みもの
+function ColumnIllustration() {
   return (
     <svg {...illustration} stroke="#a98f56">
-      <rect x="22" y="8" width="28" height="52" rx="7" />
-      <path d="M31 54h10" />
-      <rect x="27" y="15" width="18" height="9" rx="4.5" fill="#c08d85" stroke="none" />
-      <text x="36" y="22" textAnchor="middle" fontSize="6.5" fontWeight="700" fill="#ffffff" stroke="none" letterSpacing="0.08em">LIVE</text>
-      <path d="M32 32.5v11l9.5-5.5-9.5-5.5Z" fill="#a98f56" stroke="none" />
+      <path d="M36 19c-6-5-15-6-25-4v39c10-2 19-1 25 4 6-5 15-6 25-4V15c-10-2-19-1-25 4Z" />
+      <path d="M36 19v39" />
+      <path d="M18 26c4-.5 8 0 11 1.500M18 34c4-.5 8 0 11 1.500M18 42c4-.5 8 0 11 1.500" />
+      <path d="M43 27.500c3-1.500 7-2 11-1.500M43 35.500c3-1.500 7-2 11-1.500" stroke="#c08d85" />
     </svg>
   )
 }

@@ -15,27 +15,20 @@
 .label { margin-bottom: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: var(--ink-mute); }
 .pages { display: flex; flex-wrap: wrap; column-gap: 20px; }
 .pages a { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; color: var(--ink-soft); }
-.sns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.sns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
 .sns a {
   display: flex;
-  flex-direction: column;
+  align-items: center;
   justify-content: center;
-  height: 100%;
-  min-height: 56px;
-  padding: 9px 12px;
+  width: 48px;
+  height: 48px;
   background: #fff;
-  border-radius: 12px;
-  font-size: 13px;
-  line-height: 1.5;
+  border-radius: 50%;
   color: var(--ink);
-  overflow-wrap: anywhere;
 }
-.sns small { font-size: 11px; color: var(--ink-mute); }
 .notes p { font-size: 12px; line-height: 1.8; color: var(--ink-mute); max-width: 56em; }
 .notes p + p { margin-top: 10px; }
-@media (min-width: 720px) {
-  .sns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-}
 @media (hover: hover) {
-  .pages a:hover, .sns a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .pages a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .sns a:hover { background: var(--bg-warm); }
 }
