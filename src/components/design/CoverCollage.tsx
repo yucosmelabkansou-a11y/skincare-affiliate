@@ -14,7 +14,7 @@ const PRODUCT_CARDS = [
   { slot: 'yd-fc-d', id: '203', lines: ['キュレル', '潤浸保湿フェイスクリーム'] },
 ] as const
 
-export default function CoverCollage() {
+export default function CoverCollage({ arch }: { arch?: React.ReactNode }) {
   const products = getProducts().filter((product) => product.is_published)
   // 注目成分は、乾燥肌の結果ページで「まず取り入れたい成分」に出る2つをそのまま使う
   const ingredients = resultTypes.dry.recommendedIngredients.slice(0, 2).join('・')
@@ -41,7 +41,7 @@ export default function CoverCollage() {
     <div className="yd-collage yd-load" style={{ '--d': 3 } as React.CSSProperties} aria-hidden="true">
       <div className="yd-arch-ring" />
       <div className="yd-arch">
-        <Image src={ARCH_PHOTO} alt="" fill sizes="218px" loading="eager" fetchPriority="high" />
+        {arch ?? <Image src={ARCH_PHOTO} alt="" fill sizes="218px" loading="eager" fetchPriority="high" />}
       </div>
 
       {cardA}

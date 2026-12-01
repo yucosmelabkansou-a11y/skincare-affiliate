@@ -21,7 +21,9 @@ const STEP_GRADIENT: Record<StepId, [string, string]> = {
   cleansing: ['yd-g-sky', 'yd-g-sky'],
   toner: ['yd-g-teal', 'yd-g-sky'],
   serum: ['yd-g-sand', 'yd-g-rose'],
+  emulsion: ['yd-g-pink', 'yd-g-teal'],
   cream: ['yd-g-pink', 'yd-g-teal'],
+  eyecream: ['yd-g-pink', 'yd-g-teal'],
   base: ['yd-g-lemon', 'yd-g-lemon'],
 }
 

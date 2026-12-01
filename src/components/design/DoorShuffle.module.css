@@ -1,0 +1,78 @@
+/* アーチの中身。寸法と動きはトップページモック（メディア型）の値 */
+.door { position: absolute; inset: 0; }
+.slide {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 26px 18px 78px;
+  text-align: center;
+  opacity: 0;
+  transform: scale(1.05);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  pointer-events: none;
+}
+.active { opacity: 1; transform: scale(1); }
+.pink { background: linear-gradient(170deg, #f6e3de, #eedcda 55%, #e7d0c4); }
+.teal { background: linear-gradient(170deg, #e2f0ee, #d9ebed 55%, #c4dcd4); }
+.cream { background: linear-gradient(170deg, #f4ecdc, #eadfc6 55%, #e4d2ae); }
+.rose { background: linear-gradient(170deg, #f3e7e4, #ecd9d2 55%, #e0c6b6); }
+.tag {
+  font-size: 10.5px;
+  line-height: 1.8;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  color: var(--yd-ink-soft);
+  background: rgba(255, 255, 255, 0.65);
+  padding: 3px 11px;
+  border-radius: 999px;
+}
+.name { font-weight: 700; font-size: 14.5px; line-height: 1.55; color: var(--yd-ink); }
+.note { font-size: 11.5px; line-height: 1.4; color: var(--yd-muted); }
+.seam, .knob { position: absolute; z-index: 2; pointer-events: none; }
+.seam { top: 0; bottom: 0; left: 50%; width: 1px; background: rgba(255, 255, 255, 0.45); }
+/* 長い商品名に重ならないよう、モックより少し右に寄せる */
+.knob { right: 13px; top: 55%; width: 9px; height: 9px; border-radius: 50%; background: var(--yd-pink-deep); opacity: 0.8; }
+.dots {
+  position: absolute;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 7px;
+  z-index: 3;
+}
+.dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(90, 74, 62, 0.25);
+  transition: width 0.4s ease, background 0.4s ease;
+}
+.dots span.dotActive { width: 20px; background: var(--yd-pink-deep); }
+.badge {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 10px;
+  line-height: 1.8;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  color: var(--yd-ink-soft);
+  background: color-mix(in srgb, var(--yd-card) 85%, transparent);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide, .dots span { transition: none; }
+}

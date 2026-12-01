@@ -6,7 +6,6 @@ import { useRef } from 'react'
 const links = [
   ['/diagnosis', '肌診断'],
   ['/products', '商品を探す'],
-  ['/products#guide-ranking-heading', '肌悩みから探す'],
   ['/column', 'コラム'],
   ['/qa', 'Q&A'],
   ['/contact', 'お問い合わせ'],

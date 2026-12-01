@@ -1,11 +1,11 @@
 import EditorialHero from '@/components/EditorialHero'
 import HomeColumns from '@/components/HomeColumns'
 import HomeEntries from '@/components/HomeEntries'
+import HomeSearch from '@/components/HomeSearch'
 import AboutYun from '@/components/AboutYun'
 import FaqSection from '@/components/FaqSection'
 import InstagramPosts from '@/components/InstagramPosts'
 import LegacyHashRedirect from '@/components/LegacyHashRedirect'
-import DesignFonts from '@/components/design/DesignFonts'
 import ScrollReveal from '@/components/design/ScrollReveal'
 import { SITE_URL, SITE_DESCRIPTION, SNS_LINKS } from '@/lib/siteConfig'
 
@@ -39,8 +39,7 @@ export default function Home() {
   }
 
   return (
-    <div className="home-page page-shell yd-surface">
-      <DesignFonts />
+    <div className="home-page page-shell yd-surface yd-type">
       <ScrollReveal />
       <LegacyHashRedirect />
       {/* JSON-LD 構造化データ */}
@@ -56,8 +55,10 @@ export default function Home() {
       {/* ヒーロー：肌診断への入口を主役にする */}
       <EditorialHero />
 
-      <HomeColumns />
+      {/* 肌診断の直後に、目的別の入口を置く */}
       <HomeEntries />
+      <HomeColumns />
+      <HomeSearch />
 
       <AboutYun />
       <FaqSection />

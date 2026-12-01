@@ -1,7 +1,6 @@
 // お問い合わせ。メールアドレスは載せず、InstagramのDMで受け付ける。
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import DesignFonts from '@/components/design/DesignFonts'
 import { SITE_URL, INSTAGRAM_URL, INSTAGRAM_HANDLE } from '@/lib/siteConfig'
 import styles from './contact.module.css'
 
@@ -22,7 +21,6 @@ const CARDS = [
 export default function ContactPage() {
   return (
     <div className="page-shell yd-surface">
-      <DesignFonts />
       <nav className="px-5 pt-5 text-[12px]" style={{ color: 'var(--ink-mute)' }} aria-label="パンくず">
         <Link href="/" className="hover:opacity-70">ホーム</Link>
         <span className="mx-2">/</span>

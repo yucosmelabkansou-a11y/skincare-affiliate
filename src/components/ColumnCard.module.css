@@ -40,6 +40,8 @@
 
 .title {
   margin-top: 4px;
+  /* ほかのカードタイトルと同じ書体にそろえる（共通指定の !important より優先させる） */
+  font-family: var(--yd-sans) !important;
   font-size: 14px;
   /* editorial.css の h1〜h4 { font-weight: 400 !important } より優先させる */
   font-weight: 700 !important;

@@ -5,7 +5,6 @@ import { getProducts } from '@/lib/parseCSV'
 import { getProductImageSrc } from '@/lib/productImage'
 import ProductList from '@/components/ProductList'
 import GuideRanking from '@/components/GuideRanking'
-import DesignFonts from '@/components/design/DesignFonts'
 import ScrollReveal from '@/components/design/ScrollReveal'
 import { SITE_URL } from '@/lib/siteConfig'
 
@@ -75,7 +74,6 @@ export default function ProductsPage() {
 
   return (
     <div className="products-page page-shell yd-surface">
-      <DesignFonts />
       <ScrollReveal />
       <script
         type="application/ld+json"

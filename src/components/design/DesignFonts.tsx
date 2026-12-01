@@ -1,6 +1,6 @@
 'use client'
 
-// モックと同じ Google Fonts の2書体を、このデザインのページだけで読み込む。
+// モックと同じ Google Fonts の2書体を読み込む。
 // next/font の自前配信は使わない：和文は数百ファイルに分割され、Vercel のリクエストが増えるため
 // （2026-06 に削減した経緯あり）。描画を止めないよう、表示後に読み込んで差し替える。
 import { useEffect } from 'react'

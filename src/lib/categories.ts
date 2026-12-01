@@ -3,14 +3,16 @@ import type { Product } from '@/types/product'
 import { priceValue } from './price'
 
 // ---------- ステップ（カテゴリ）：1つだけ選ぶ ----------
-export type StepId = 'all' | 'cleansing' | 'toner' | 'serum' | 'cream' | 'base'
+export type StepId = 'all' | 'cleansing' | 'toner' | 'serum' | 'emulsion' | 'cream' | 'eyecream' | 'base'
 
 export const STEPS: { id: StepId; label: string }[] = [
   { id: 'all', label: 'すべて' },
   { id: 'cleansing', label: 'クレンジング・洗顔' },
   { id: 'toner', label: '化粧水' },
   { id: 'serum', label: '美容液' },
-  { id: 'cream', label: '乳液・クリーム' },
+  { id: 'emulsion', label: '乳液' },
+  { id: 'cream', label: 'クリーム' },
+  { id: 'eyecream', label: 'アイクリーム' },
   { id: 'base', label: 'UV・ベースメイク' },
 ]
 
@@ -18,7 +20,7 @@ const CATEGORY_STEP: Record<string, StepId> = {
   洗顔: 'cleansing', 洗顔料: 'cleansing', クレンジング: 'cleansing',
   化粧水: 'toner',
   美容液: 'serum', 導入美容液: 'serum',
-  乳液: 'cream', クリーム: 'cream', アイクリーム: 'cream',
+  乳液: 'emulsion', クリーム: 'cream', アイクリーム: 'eyecream',
   日焼け止め: 'base', 化粧下地: 'base', BBクリーム: 'base', CCクリーム: 'base',
 }
 
@@ -115,7 +117,7 @@ const LEGACY_CAT: Record<string, Partial<Criteria>> = {
   cleansing: { step: 'cleansing' }, facewash: { step: 'cleansing' },
   toner: { step: 'toner' },
   serum: { step: 'serum' },
-  emulsion: { step: 'cream' }, cream: { step: 'cream' },
+  emulsion: { step: 'emulsion' }, cream: { step: 'cream' }, eyecream: { step: 'eyecream' },
   base: { step: 'base' }, sunscreen: { step: 'base' },
   moisture: { concerns: ['moisture'] },
   pores: { concerns: ['pores'] },

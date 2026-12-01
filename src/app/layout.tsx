@@ -5,6 +5,7 @@ import './editorial.css'
 import './design.css'
 import SiteHeader from '@/components/SiteHeader'
 import SiteFooter from '@/components/SiteFooter'
+import DesignFonts from '@/components/design/DesignFonts'
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from '@/lib/siteConfig'
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID
@@ -87,6 +88,8 @@ export default function RootLayout({
   return (
     <html lang="ja">
       <body className="min-h-screen bg-[var(--bg-cream)] text-[var(--ink)] font-jp antialiased">
+        {/* ロゴの明朝は全ページで使うので、書体の読み込みはここで行う */}
+        <DesignFonts />
         <SiteHeader />
         <main id="page-content" tabIndex={-1}>{children}</main>
         <SiteFooter />

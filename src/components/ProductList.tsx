@@ -97,13 +97,21 @@ export default function ProductList({ products }: Props) {
     }
   }
 
-  // 診断結果ページなどからのリンクでは、初期フィルターを反映した一覧へ移動。
+  // トップや診断結果ページなどからのリンクでは、指定の条件を反映した一覧へ移動。
+  // サイト内の移動では、最初の描画の時点でアドレスがまだ移動元のままなので、描画後に読み直して反映する。
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    const linked = criteriaFromLink(params.get('cat'), params.get('q'))
-    if (!linked) return
-    saveCriteria(linked)
-    scrollToSearch()
+    const timer = setTimeout(() => {
+      const params = new URLSearchParams(window.location.search)
+      const linked = criteriaFromLink(params.get('cat'), params.get('q'))
+      if (!linked) return
+      setCriteria(linked)
+      setShown((current) => ({ criteria: linked, generation: current.generation }))
+      setInputValue(linked.query)
+      setShowMore(linked.concerns.length > 0 || linked.prices.length > 0)
+      saveCriteria(linked)
+      scrollToSearch()
+    }, 0)
+    return () => clearTimeout(timer)
   }, [])
 
   // 同一ページ内（トップの「迷ったらここから」カードなど）からのフィルター切替
