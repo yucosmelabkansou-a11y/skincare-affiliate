@@ -1,0 +1,1388 @@
+@font-face {
+  font-family: "Yun DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/global/assets/fonts/dm-sans.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Yun Newsreader";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/global/assets/fonts/newsreader.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Yun Newsreader";
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/global/assets/fonts/newsreader-italic.woff2") format("woff2");
+}
+
+.global-site {
+  --bg: #F4F4F2;
+  --bg-raise: #FFFFFF;
+  --bg-soft: #ECEAE4;
+  --ink: #1B2430;
+  --ink-2: #46536A;
+  --ink-3: #5C697A;
+  --line: #D8D2C4;
+  --line-2: #C9C2B0;
+  --accent: #B33A26;
+  --accent-ink: #93301E;
+  --accent-soft: #F6E3DC;
+  --teal: #14666B;
+  --buy: #2E6B4F;
+  --buy-bg: #E0EEE5;
+  --gold: #9A7B1A;
+  --dark: #141C26;
+  --dark-text: #EDF1F5;
+  --shadow: 0 14px 34px rgba(27,36,48,.09);
+  --radius: 14px;
+}
+
+.global-site * {
+  box-sizing: border-box;
+}
+
+.global-site {
+  min-height: 100vh;
+  color-scheme: light;
+  margin: 0;
+  font-family: "Yun DM Sans",system-ui,sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  font-feature-settings: normal;
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image: linear-gradient(rgb(244 244 242 / 91%),rgb(244 244 242 / 91%)),url("/global/assets/paper-grain.png");
+  -webkit-font-smoothing: antialiased;
+}
+
+.global-site img {
+  display: block;
+  max-width: 100%;
+}
+
+.global-site a {
+  color: var(--teal);
+}
+
+.global-site button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.global-site button,.global-site [role="button"],.global-site summary {
+  min-height: 2.75rem;
+}
+
+.global-site .wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.global-site .serif {
+  font-family: "Yun Newsreader",Georgia,serif;
+}
+
+/* header */
+
+.global-site .site-head {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.global-site .site-head .wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.global-site .wordmark {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.1;
+}
+
+.global-site .wordmark small {
+  display: block;
+  font-family: "Yun DM Sans",system-ui,sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.global-site .page-tabs {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+
+.global-site .page-tabs a {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  font-weight: 600;
+  font-size: 14.5px;
+  padding: 10px 13px;
+  border-radius: 999px;
+  min-height: 44px;
+}
+
+.global-site .page-tabs a:hover {
+  background: var(--bg-soft);
+  color: var(--ink);
+}
+
+.global-site .page-tabs a[aria-current="page"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.global-site .lang-switch {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--bg-raise);
+}
+
+.global-site .lang-switch a {
+  border: 0;
+  background: transparent;
+  padding: 8px 13px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-3);
+  min-height: 44px;
+}
+
+.global-site .lang-switch a[aria-current] {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+/* entrance + ruler */
+
+@keyframes yun-global-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes yun-global-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.global-site .rise {
+  animation: yun-global-rise .7s cubic-bezier(.2,.7,.2,1) both;
+}
+
+.global-site .rise-2 {
+  animation: yun-global-rise .7s .12s cubic-bezier(.2,.7,.2,1) both;
+}
+
+.global-site .ruler {
+  height: 14px;
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  margin: 18px 0 0;
+  overflow: hidden;
+}
+
+.global-site .ruler i {
+  flex: 1;
+  border-left: 1px solid var(--line-2);
+  height: 6px;
+}
+
+.global-site .ruler i:nth-child(5n) {
+  height: 12px;
+  border-color: var(--ink-3);
+}
+
+.global-site .ruler-line {
+  height: 2px;
+  background: var(--accent);
+  transform-origin: left;
+  animation: yun-global-grow 1s .2s cubic-bezier(.2,.7,.2,1) both;
+  margin-top: 2px;
+}
+
+/* stamp */
+
+.global-site .stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 11.5px;
+  letter-spacing: .14em;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transform: rotate(-3deg);
+  background: color-mix(in srgb, var(--bg-raise) 82%, transparent);
+  text-transform: uppercase;
+}
+
+.global-site .stamp::before {
+  content: "✓";
+  font-size: 13px;
+}
+
+/* hero / finder */
+
+.global-site .hero {
+  padding: 48px 0 8px;
+}
+
+.global-site .hero h1 {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-weight: 500;
+  font-size: clamp(40px,5.6vw,62px);
+  line-height: 1.06;
+  letter-spacing: -.01em;
+  margin: 0 0 16px;
+  max-width: 12em;
+}
+
+.global-site .hero h1 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.global-site .lede {
+  font-size: 18px;
+  color: var(--ink-2);
+  margin: 0;
+  max-width: 38em;
+}
+
+.global-site .lede b {
+  color: var(--ink);
+}
+
+.global-site section.block {
+  padding: 44px 0;
+}
+
+.global-site .sec-head {
+  max-width: 720px;
+  margin-bottom: 26px;
+}
+
+.global-site .sec-head h2 {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-weight: 500;
+  font-size: clamp(27px,3.4vw,36px);
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+
+.global-site .sec-head p {
+  color: var(--ink-2);
+  margin: 0;
+}
+
+.global-site .rule {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
+}
+
+.global-site .finder-shell {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.global-site .finder-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 380px;
+}
+
+.global-site .finder-form {
+  padding: 28px;
+  border-right: 1px solid var(--line);
+}
+
+.global-site .step-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+}
+
+.global-site .step-q {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-size: 21px;
+  font-weight: 600;
+  margin: 0 0 14px;
+  line-height: 1.25;
+}
+
+.global-site .opt-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 28px;
+}
+
+.global-site .opt {
+  border: 1.5px solid var(--line);
+  background: var(--bg-raise);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 10px 17px;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 46px;
+}
+
+.global-site .opt:hover {
+  border-color: var(--ink-3);
+}
+
+.global-site .opt[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.global-site .finder-note {
+  font-size: 13.5px;
+  color: var(--ink-3);
+  margin: 0;
+}
+
+.global-site .finder-results {
+  padding: 28px;
+  background: var(--bg-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.global-site .results-empty {
+  margin: auto;
+  text-align: center;
+  color: var(--ink-3);
+  max-width: 320px;
+}
+
+.global-site .results-empty .big {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-size: 21px;
+  color: var(--ink-2);
+  margin: 0 0 6px;
+}
+
+.global-site .results-empty p {
+  margin: 0;
+}
+
+.global-site .open-box {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.global-site .open-box h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.global-site .open-box p {
+  margin: 0 0 14px;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.global-site .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15.5px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  min-height: 48px;
+}
+
+.global-site .btn-solid {
+  background: var(--accent);
+  color: #FFF7F2;
+  border-color: var(--accent);
+}
+
+.global-site .btn-solid:hover {
+  background: var(--accent-ink);
+}
+
+.global-site .btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.global-site .btn-ghost:hover {
+  border-color: var(--ink-3);
+}
+
+.global-site .code-chip {
+  font-weight: 700;
+  background: var(--dark);
+  color: var(--dark-text);
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 13.5px;
+  letter-spacing: .04em;
+  border: 0;
+  min-height: 40px;
+}
+
+.global-site .code-chip.copied {
+  background: var(--buy);
+}
+
+/* routine step nav */
+
+.global-site .stepnav {
+  position: sticky;
+  top: var(--global-header-height, 65px);
+  z-index: 30;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.global-site .stepnav .wrap {
+  position: relative;
+  padding-top: 8px;
+  padding-bottom: 10px;
+}
+
+.global-site .stepnav-track {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: -1px;
+  height: 3px;
+  background: var(--line);
+}
+
+.global-site .stepnav-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 25%;
+  transition: transform .35s ease;
+}
+
+.global-site .stepnav-row {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.global-site .stepnav-row a {
+  border: 0;
+  background: transparent;
+  color: var(--ink-3);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 9px 12px;
+  border-radius: 999px;
+  min-height: 44px;
+}
+
+.global-site .stepnav-row a .n {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-style: italic;
+  margin-right: 5px;
+}
+
+.global-site .stepnav-row a[aria-current="step"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* product cards */
+
+.global-site .routine-head {
+  padding: 44px 0 6px;
+}
+
+.global-site .routine-head h1 {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-weight: 500;
+  font-size: clamp(34px,4.8vw,52px);
+  line-height: 1.1;
+  margin: 0 0 12px;
+}
+
+.global-site .routine-head h1 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.global-site .howto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 44px;
+  margin: 8px 0 6px;
+}
+
+.global-site .howto p {
+  color: var(--ink-2);
+  margin: 0 0 12px;
+}
+
+.global-site .howto b {
+  color: var(--ink);
+}
+
+.global-site .card {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  margin: 26px 0;
+  scroll-margin-top: 150px;
+}
+
+.global-site .card-grid {
+  display: grid;
+  grid-template-columns: minmax(210px, 32%) minmax(0, 1fr);
+}
+
+.global-site .card-photo {
+  position: relative;
+  background: #fff;
+  border-right: 1px solid var(--line);
+  display: flex;
+}
+
+.global-site .card-photo .stamp {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+}
+
+.global-site .photo-credit {
+  position: absolute;
+  left: 14px;
+  top: 12px;
+  max-width: calc(100% - 28px);
+  line-height: 1.35;
+  background: var(--dark);
+  color: var(--dark-text);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  padding: 6px 10px;
+  border-radius: 7px;
+}
+
+.global-site .card-body {
+  padding: 26px 28px 24px;
+}
+
+.global-site .card-top {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.global-site .step-tag {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.global-site .card-body h2 {
+  font-family: "Yun Newsreader",Georgia,serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 2px 0 2px;
+}
+
+.global-site .verdict-badge {
+  margin-left: auto;
+  font-weight: 800;
+  font-size: 12.5px;
+  letter-spacing: .08em;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: var(--buy-bg);
+  color: var(--buy);
+  white-space: nowrap;
+}
+
+.global-site .card-body .why {
+  color: var(--ink-2);
+  margin: 8px 0 0;
+}
+
+.global-site .card-body .why b {
+  color: var(--ink);
+}
+
+.global-site .meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 22px;
+  margin: 18px 0 0;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line);
+}
+
+.global-site .meta-grid h3 {
+  margin: 0 0 4px;
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.global-site .meta-grid p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.global-site .meta-grid p b {
+  color: var(--ink);
+}
+
+.global-site .price-row {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.global-site .price-row div {
+  min-width: 130px;
+}
+
+.global-site .price {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.global-site .stock {
+  font-weight: 700;
+  color: var(--buy);
+}
+
+.global-site .shop-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.global-site .disclosure {
+  font-size: 12.5px;
+  color: var(--ink-3);
+  margin: 10px 0 0;
+}
+
+.global-site .source {
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+/* review page */
+
+.global-site .review-hero {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.global-site .review-photo {
+  position: relative;
+}
+
+.global-site .review-photo img {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  background: #fff;
+}
+
+.global-site .review-photo .stamp {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+}
+
+.global-site .fit-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.global-site .fit-list li {
+  display: flex;
+  gap: 10px;
+  color: var(--ink-2);
+}
+
+.global-site .fit-list li::before {
+  content: "—";
+  color: var(--accent);
+  font-weight: 800;
+  flex: none;
+}
+
+.global-site .callout {
+  background: var(--accent-soft);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+
+.global-site .callout h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.global-site .callout p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.global-site details.acc {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-raise);
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+.global-site details.acc summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 17px 20px;
+  font-weight: 700;
+  font-size: 16.5px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.global-site details.acc summary::-webkit-details-marker {
+  display: none;
+}
+
+.global-site details.acc summary .chev {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.global-site details.acc .acc-body {
+  padding: 0 20px 20px;
+  color: var(--ink-2);
+}
+
+.global-site details.acc .acc-body p {
+  margin: 0 0 10px;
+}
+
+.global-site .ing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 22px;
+  font-size: 14.5px;
+}
+
+.global-site .ing-grid span {
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.global-site .ing-grid b {
+  color: var(--ink);
+}
+
+.global-site .barcode {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  color: #111;
+}
+
+.global-site .order-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.global-site .order-row span {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 11px;
+  color: var(--ink);
+}
+
+.global-site .order-row i {
+  color: var(--ink-3);
+  font-style: normal;
+}
+
+.global-site .vs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+.global-site .vs-table th,.global-site .vs-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 9px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.global-site .vs-table th {
+  color: var(--ink-3);
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.global-site footer.site-foot {
+  border-top: 1px solid var(--line);
+  padding: 32px 0 44px;
+  margin-top: 16px;
+}
+
+.global-site footer.site-foot p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-3);
+  max-width: 56em;
+}
+
+@media (max-width:900px) {
+  .global-site .site-head {
+    position: static;
+  }
+  .global-site .stepnav {
+    top: var(--global-header-height, 65px);
+  }
+  .global-site .finder-grid,.global-site .howto,.global-site .card-grid,.global-site .review-hero,.global-site .ing-grid {
+    grid-template-columns: 1fr;
+  }
+  .global-site .finder-form {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .global-site .card-photo {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .global-site .meta-grid {
+    grid-template-columns: 1fr;
+  }
+  .global-site .page-tabs {
+    margin-left: 0;
+    order: 3;
+    width: 100%;
+  }
+}
+
+/* Navigation and readable source links */
+
+body:has(.global-site) {
+  margin: 0;
+}
+
+html:has(.global-site) {
+  scroll-behavior: smooth;
+}
+
+.global-site [hidden] {
+  display: none !important;
+}
+
+.global-site a {
+  text-underline-offset: .2em;
+}
+
+.global-site .page-tabs a,.global-site .lang-switch a,.global-site .stepnav-row a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.global-site .lang-switch a {
+  white-space: nowrap;
+}
+
+.global-site :is(a,button,summary):focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.global-site .lang-switch:focus-within {
+  overflow: visible;
+}
+
+.global-site .lang-switch a:focus-visible {
+  border-radius: 999px;
+  z-index: 1;
+}
+
+.global-site .finder-hint {
+  color: var(--ink-3);
+  font-size: 13.5px;
+  margin: 16px 2px 0;
+}
+
+.global-site .finder-hint b {
+  color: var(--ink-2);
+}
+
+.global-site .finder-results {
+  justify-content: center;
+}
+
+.global-site .card-photo {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  min-width: 0;
+}
+
+.global-site .card-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  max-height: 580px;
+  object-fit: contain;
+  align-self: center;
+}
+
+.global-site .v-note {
+  writing-mode: vertical-rl;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  padding: 16px 8px;
+  background: var(--bg);
+  border-inline-start: 1px solid var(--line);
+  line-height: 1.4;
+}
+
+.global-site .card-body {
+  min-width: 0;
+}
+
+.global-site .card-links {
+  margin: .75rem 0 0;
+}
+
+.global-site .card-links a,.global-site .source a,.global-site .acc-body a {
+  text-decoration: underline;
+}
+
+.global-site .price-row {
+  row-gap: 6px;
+}
+
+.global-site .price-row small,.global-site .price-row time {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.global-site .stock {
+  white-space: nowrap;
+}
+
+.global-site .review-picture {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: stretch;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.global-site .review-picture img {
+  height: 100%;
+  object-fit: contain;
+  max-height: 510px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.global-site .review-picture .stamp {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: auto;
+}
+
+.global-site .review-note {
+  font-size: 14px;
+  color: var(--ink-2);
+  margin: 12px 0;
+}
+
+.global-site .shop-block {
+  padding: 18px 0;
+}
+
+.global-site .barcode img {
+  display: block;
+  width: min(100%,203px);
+  height: auto;
+  margin: auto;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.global-site .barcode p {
+  margin: .35rem 0 0;
+}
+
+.global-site .ingredients-title {
+  margin: 1.1rem 0 .4rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.global-site .ing-grid {
+  padding: 0;
+  list-style: none;
+}
+
+.global-site .ing-grid li {
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--line);
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+
+.global-site .acc summary .chev:empty::after {
+  content: "+";
+}
+
+.global-site .acc[open] summary .chev:empty::after {
+  content: "−";
+}
+
+.global-site .code-chip:active,.global-site .opt:active {
+  transform: translateY(1px);
+}
+
+@media screen and (max-width:900px) {
+  .global-site .card-photo {
+    min-height: 0;
+  }
+  .global-site .card-photo img {
+    height: clamp(230px, 48vw, 380px);
+    min-height: 0;
+  }
+  .global-site .review-photo {
+    max-width: 480px;
+  }
+  .global-site .site-head .wrap {
+    gap: 6px 10px;
+  }
+  .global-site .lang-switch {
+    margin-left: auto;
+  }
+  .global-site .stepnav {
+    top: 0;
+  }
+  .global-site .card {
+    scroll-margin-top: 80px;
+  }
+}
+
+@media screen and (max-width:540px) {
+  .global-site .wrap {
+    padding-inline: 14px;
+  }
+  .global-site .hero {
+    padding-top: 32px;
+  }
+  .global-site .hero h1 {
+    font-size: clamp(36px,9.5vw,48px);
+  }
+  .global-site .finder-form,.global-site .finder-results,.global-site .card-body {
+    padding: 20px;
+  }
+  .global-site .finder-results {
+    min-height: 150px;
+  }
+  .global-site .page-tabs {
+    gap: 0;
+  }
+  .global-site .page-tabs a {
+    padding: 8px 10px;
+    font-size: 13.5px;
+  }
+  .global-site .stepnav-row {
+    gap: 0;
+  }
+  .global-site .stepnav-row a {
+    flex-direction: column;
+    padding: 4px 1px;
+    font-size: clamp(11.5px,3vw,14px);
+    line-height: 1.18;
+  }
+  .global-site .stepnav-row a .n {
+    margin: 0;
+  }
+  .global-site .stepnav-track {
+    left: 14px;
+    right: 14px;
+  }
+  .global-site .verdict-badge {
+    margin-left: 0;
+    white-space: normal;
+  }
+  .global-site .lang-switch a {
+    font-size: 12.5px;
+    padding-inline: 10px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html:has(.global-site) {
+    scroll-behavior: auto;
+  }
+  .global-site .rise,.global-site .rise-2,.global-site .ruler-line {
+    animation: none;
+  }
+  .global-site .stepnav-fill,.global-site .acc summary .chev {
+    transition: none;
+  }
+}
+
+@media print {
+  .global-site {
+    font-size: 10pt;
+    line-height: 1.32;
+    background: white;
+    color: #141414;
+    min-height: 0;
+  }
+  .global-site .site-head,.global-site .stepnav,.global-site .photo-credit,.global-site .screen-only {
+    display: none !important;
+  }
+  .global-site .wrap {
+    max-width: none;
+    padding: 0;
+  }
+  .global-site .block,.global-site .routine-head,.global-site .hero {
+    padding: 4mm 0;
+  }
+  .global-site .rise,.global-site .rise-2,.global-site .ruler-line {
+    animation: none;
+  }
+  .global-site .hero h1,.global-site .routine-head h1 {
+    font-size: 24pt;
+  }
+  .global-site .lede,.global-site .sec-head h2 {
+    font-size: 12pt;
+  }
+  .global-site .card {
+    margin: 4mm 0;
+    border-radius: 2mm;
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    overflow: visible;
+  }
+  .global-site .card-grid {
+    display: grid;
+    grid-template-columns: 28mm minmax(0,1fr);
+  }
+  .global-site .card-body {
+    padding: 3mm;
+  }
+  .global-site .card-body h2 {
+    font-size: 15pt;
+  }
+  .global-site .card-photo {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3mm;
+  }
+  .global-site .card-photo img {
+    height: 30mm;
+    max-height: 30mm;
+    min-height: 0;
+    object-fit: contain;
+  }
+  .global-site .card-photo .stamp {
+    position: static;
+    font-size: 6pt;
+    padding: 2px;
+    letter-spacing: 0;
+  }
+  .global-site .v-note {
+    display: none;
+  }
+  .global-site .verdict-badge,.global-site .disclosure,.global-site .source,.global-site .price-row small,.global-site .price-row time {
+    font-size: 8pt;
+  }
+  .global-site .verdict-badge {
+    padding: 1mm 2mm;
+  }
+  .global-site .meta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2mm;
+    margin-top: 2mm;
+    padding-top: 2mm;
+  }
+  .global-site .meta-grid p,.global-site .price {
+    font-size: 10pt;
+  }
+  .global-site .price-row {
+    gap: 2mm;
+  }
+  .global-site .price-row div {
+    min-width: 0;
+  }
+  .global-site .btn {
+    font-size: 9pt;
+    min-height: 0;
+    padding: 1mm 2mm;
+    color: #151515;
+  }
+  .global-site .shop-row,.global-site .shop-block {
+    margin: 2mm 0;
+    padding: 1mm 0;
+  }
+  .global-site .code-chip {
+    color: #151515;
+    background: white;
+    min-height: 0;
+    padding: 1mm 2mm;
+    font-size: 9pt;
+  }
+  .global-site .review-hero {
+    grid-template-columns: 35mm minmax(0,1fr);
+    gap: 5mm;
+  }
+  .global-site .review-photo img {
+    box-shadow: none;
+  }
+  .global-site .review-photo .stamp {
+    font-size: 6pt;
+  }
+  .global-site .review-photo .barcode img {
+    max-height: 20mm;
+  }
+  .global-site .review-picture {
+    display: block;
+    box-shadow: none;
+  }
+  .global-site .acc {
+    overflow: visible;
+    break-inside: auto;
+  }
+  .global-site .acc::details-content {
+    display: block;
+    content-visibility: visible;
+  }
+  .global-site .acc .acc-body {
+    display: block !important;
+    padding: 2mm 3mm;
+  }
+  .global-site .acc summary {
+    padding: 2mm 3mm;
+    min-height: 0;
+    font-size: 12pt;
+    break-after: avoid;
+  }
+  .global-site .acc summary .chev {
+    display: none;
+  }
+  .global-site .ing-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0 3mm;
+    font-size: 9pt;
+  }
+  .global-site .ing-grid :is(li,span) {
+    padding: 1mm 0;
+  }
+}

@@ -215,3 +215,19 @@ h1:where(:not(.yd-title)), h2:where(:not(.yd-title)), h3:where(:not(.yd-title)),
 }
 .home-page .section-heading-jp,
 .home-page h2:where(:not(.yd-title, .sr-only)) { font-size: clamp(21px, 5.4vw, 28px); letter-spacing: .05em; line-height: 1.4; }
+
+/* Keep both editions reachable from the header at every viewport size. */
+.edition-switch { display: flex; align-items: center; gap: 4px; margin-left: auto; font-size: 12px; white-space: nowrap; }
+.edition-switch a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; text-underline-offset: 3px; }
+.edition-switch + .header-contact { margin-left: 0; }
+@media (max-width: 390px) {
+  .header-inner { padding-inline: 12px; }
+  .edition-switch { font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .site-logo { font-size: 20px; }
+  .edition-switch + .header-contact { display: none; }
+}
+@media (min-width: 1024px) {
+  .edition-switch { margin-left: 0; }
+}

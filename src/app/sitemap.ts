@@ -27,6 +27,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
+    ...['/global', '/global/routines/dry-skin/dark-spots', '/global/products/transino-melano-signal-essence-30g'].map((path) => ({
+      url: SITE_URL + path,
+      changeFrequency: 'monthly' as const,
+    })),
     ...allSkinTypes.map((type) => ({
       url: `${SITE_URL}/diagnosis/result/${type}`,
       lastModified: now,
