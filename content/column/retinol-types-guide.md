@@ -102,10 +102,10 @@ tags:
 
 | 種類 | 製品名 | 容量 | 価格（税込） | 特徴 | 購入 |
 |---|---|---|---|---|---|
-| レチノール誘導体（酢酸レチノール） | アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア） | 90g | 1,958円 | レチノールオイルinカプセル配合のオールインワン。化粧水・乳液・美容液・クリーム・マスクの1品5機能で、乾燥による小ジワを目立たなくする効能評価試験済み。 | [Amazon](https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
+| レチノール誘導体（酢酸レチノール） | アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア） | 90g | 1,958円 | レチノールオイルinカプセル配合のオールインワン。化粧水・乳液・美容液・クリーム・マスクの1品5機能で、乾燥による小ジワを目立たなくする効能評価試験済み。 | [Amazon](https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
 | 純粋レチノール（医薬部外品・シワ改善有効成分） | エリクシール レチノパワー リンクルクリーム ba | S 15g／L 22g | 6,600円／8,800円 | 日本で唯一、医薬部外品のシワ改善有効成分として認められた純粋レチノール配合の部分用クリーム。販売名は「クリーム ba」。 | [Amazon（L 22g）](https://www.amazon.co.jp/dp/B0FJXTTPPZ/ref=nosim?tag=yyy0410mmm-22) ／ [Amazon（S 15g）](https://www.amazon.co.jp/dp/B0FJXSZTSY/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（15g・22g）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F406683%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| 純粋レチノール（美容液） | キールズ DS RTN リニューイング セラム | 10mL／30mL／50mL | 3,520円／9,900円／13,970円 | ピュアレチノールをマイクロドーズ製法で少しずつ届ける設計の美容液。10mLのお試しサイズがあるのも始めやすいポイント。 | [Amazon（30mL）](https://www.amazon.co.jp/dp/B09J1RCWQ2/ref=nosim?tag=yyy0410mmm-22) ／ [Amazon（10mL）](https://www.amazon.co.jp/dp/B0DVFGT2G2/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
-| 純粋レチノール＋グラナクティブレチノイド | トゥヴェール レチノショット 0.1 | 30g | 3,980円 | ピュアレチノールに、グラナクティブレチノイドを含む5種のレチノール類を組み合わせたクリーム。濃度0.1は経験者向けの位置づけ。 | [Amazon](https://www.amazon.co.jp/dp/B09RQVN1VL/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
+| 純粋レチノール（美容液） | キールズ DS RTN リニューイング セラム | 10mL／30mL／50mL | 3,520円／9,900円／13,970円 | ピュアレチノールをマイクロドーズ製法で少しずつ届ける設計の美容液。10mLのお試しサイズがあるのも始めやすいポイント。 | [Amazon（30mL）](https://www.amazon.co.jp/dp/B09J1RCWQ2/ref=nosim?tag=yyy0410mmm-22) ／ [Amazon（10mL）](https://www.amazon.co.jp/dp/B0DVFGT2G2/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| 純粋レチノール＋グラナクティブレチノイド | トゥヴェール レチノショット 0.1 | 30g | 3,980円 | ピュアレチノールに、グラナクティブレチノイドを含む5種のレチノール類を組み合わせたクリーム。濃度0.1は経験者向けの位置づけ。 | [Amazon](https://www.amazon.co.jp/dp/B09RQVN1VL/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
 | グラナクティブレチノイド 2％ | DRIP TUNE アドバンスド 発酵セラム | 30mL | 3,938円 | スギ薬局のプライベートブランド。グラナクティブレチノイド2％と玄米麹発酵液（アスペルギルス培養物）を組み合わせた美容液。全国のスギ薬局店舗で販売。 | [スギ薬局 公式オンラインストア](https://sugi-drug.com/products/4573583379123) |
 
 元開発者からのワンポイント！「レチノール配合」の見分け方
@@ -121,7 +121,13 @@ tags:
 2026年9月のリニューアルで中身が大きく変わった1品です。「1000円台でこれは贅沢すぎる！もうオールインワンっていうのをやめたら？と思うくらい、中身が変わっていました」と紹介しました。誘導体なので、レチノールデビューにも置きやすい位置づけです。
 
 🛒 アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア）90g 1,958円  
-[Amazon](https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[Amazon](https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+
+[![アクアレーベル スペシャルジェルクリーム EX ゴールデンリペア(90g)【アクアレーベル(AQUALABEL)】](https://hbb.afl.rakuten.co.jp/hgb/37b19720.08bc207d.37b19721.21e05540/?me_id=1261122&item_id=11421134&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Frakuten24%2Fcabinet%2F653%2F4909978282653.jpg%3F_ex%3D240x240&s=240x240&t=picttext)](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+
+[アクアレーベル スペシャルジェルクリーム EX ゴールデンリペア(90g)【アクアレーベル(AQUALABEL)】](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)  
+価格：1,958円（税込、送料別）(2026/12/3時点)  
+[楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ### エリクシール レチノパワー リンクルクリーム ba
 
@@ -141,17 +147,29 @@ tags:
 マイクロドーズ設計で、レチノールが少量ずつ届く美容液です。レチノールが初めての人でも、顔全体に使いやすい1本。みずみずしく伸びるテクスチャーです。
 
 🛒 キールズ DS RTN リニューイング セラム 30mL 9,900円  
-[Amazon](https://www.amazon.co.jp/dp/B09J1RCWQ2/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[Amazon](https://www.amazon.co.jp/dp/B09J1RCWQ2/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 🛒 キールズ DS RTN リニューイング セラム 10mL 3,520円  
 [Amazon](https://www.amazon.co.jp/dp/B0DVFGT2G2/ref=nosim?tag=yyy0410mmm-22)
+
+[![キールズ DS RTN リニューイング セラム(10mL・30mL・50mL)【キールズ(Kiehl's)】](https://hbb.afl.rakuten.co.jp/hgb/37b19720.08bc207d.37b19721.21e05540/?me_id=1399777&item_id=10000083&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkiehls%2Fcabinet%2F12823851%2F12823857%2F14044454%2Fimgrc0152748985.jpg%3F_ex%3D240x240&s=240x240&t=picttext)](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+
+[キールズ DS RTN リニューイング セラム(10mL・30mL・50mL)【キールズ(Kiehl's)】](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)  
+価格：3,520円～（税込、送料別）(2026/12/3時点)  
+[楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0124kie%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ### トゥヴェール レチノショット 0.1
 
 5種のレチノール類を組み合わせていて、コスパも高い1品。経験者や、肌が強めの人が、攻めのケアをしたいときに向いています。伸びが良くなめらかな使い心地ですが、刺激感はやや強めです。
 
 🛒 トゥヴェール レチノショット 0.1 30g 3,980円  
-[Amazon](https://www.amazon.co.jp/dp/B09RQVN1VL/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[Amazon](https://www.amazon.co.jp/dp/B09RQVN1VL/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+
+[![トゥヴェール レチノショット 0.1(30g)](https://hbb.afl.rakuten.co.jp/hgb/37b19720.08bc207d.37b19721.21e05540/?me_id=1218824&item_id=10000308&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftvert%2Fcabinet%2Fgoods%2Fcart%2Fretinoshot_topr3.jpg%3F_ex%3D240x240&s=240x240&t=picttext)](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+
+[トゥヴェール レチノショット 0.1(30g)](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)  
+価格：3,980円（税込、送料別）(2026/12/3時点)  
+[楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ### DRIP TUNE アドバンスド 発酵セラム
 
@@ -159,6 +177,12 @@ tags:
 
 🛒 DRIP TUNE アドバンスド 発酵セラム 30mL 3,938円  
 [スギ薬局 公式オンラインストア](https://sugi-drug.com/products/4573583379123)（全国のスギ薬局店舗でも販売）
+
+[![DRIP TUNE アドバンスド 発酵セラム(30mL)](/images/products/drip-tune-advanced-fermented-serum.jpg)](https://sugi-drug.com/products/4573583379123)
+
+[DRIP TUNE アドバンスド 発酵セラム(30mL)](https://sugi-drug.com/products/4573583379123)  
+価格：3,938円（税込、送料別）(2026/12/3時点)  
+[スギ薬局公式ストアで購入](https://sugi-drug.com/products/4573583379123)
 
 ## 4. 始める前に知っておきたい「A反応」と使い方の基本
 
@@ -228,5 +252,7 @@ tags:
 
 - [ドリップチューン｜スギ薬局グループ プライベートブランドサイト](https://privatebrand.sugi-net.jp/products/driptune/lineup/)
 - [ドリップチューン アドバンスド発酵セラム｜スギ薬局 Beauty Store](https://sugi-drug.com/products/4573583379123)
+
+※DRIP TUNEの商品画像は[ドリップチューン｜スギ薬局グループ プライベートブランドサイト](https://privatebrand.sugi-net.jp/products/driptune/lineup/)より引用しています。
 
 価格・販売状況は2026年12月3日時点です。変更される場合があります。
