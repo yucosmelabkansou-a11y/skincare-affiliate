@@ -42,6 +42,13 @@ const mdComponents: Components = {
     // eslint-disable-next-line @next/next/no-img-element
     return <img {...props} src={src} alt={alt || ''} />
   },
+  // 目次リンク用：「1. 〜」で始まるH2に #sec-1 のようなidを付ける
+  h2: ({ node, children, ...props }) => {
+    void node
+    const text = Array.isArray(children) ? children.filter((c) => typeof c === 'string').join('') : typeof children === 'string' ? children : ''
+    const m = text.match(/^(\d+)\.\s/)
+    return <h2 {...props} id={m ? `sec-${m[1]}` : undefined} style={m ? { scrollMarginTop: 16 } : undefined}>{children}</h2>
+  },
   table: ({ node, ...props }) => (
     <div className="table-wrapper">
       <table {...props} />
