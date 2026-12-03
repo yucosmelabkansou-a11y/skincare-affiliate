@@ -16,6 +16,11 @@ const mdComponents: Components = {
   },
   img: ({ node, src, alt, ...props }) => {
     void node
+    // 購入カード用の商品画像（URL末尾に #card）。リンク内サムネの小サイズ指定を上書きして大きめに表示する
+    if (typeof src === 'string' && src.endsWith('#card')) {
+      // eslint-disable-next-line @next/next/no-img-element
+      return <img {...props} src={src.slice(0, -'#card'.length)} alt={alt || ''} className="product-card-img" loading="lazy" decoding="async" />
+    }
     const [source, crop] = typeof src === 'string' ? src.split('#square=') : []
     const values = crop?.split(',').map(Number)
     if (source && values?.length === 5 && values.every(Number.isFinite)) {

@@ -249,6 +249,16 @@ body {
   border: 1px solid var(--line-soft);
   border-radius: 6px;
 }
+/* 購入カードの商品画像（コラムのレチノール記事など）：リンク内サムネより大きく表示 */
+.prose-yun a > img.product-card-img {
+  display: block !important;
+  width: 180px !important;
+  height: 180px !important;
+  margin: 0.6em 0 0.4em !important;
+  padding: 6px;
+  object-fit: contain;
+  border-radius: 8px;
+}
 /* Square product photos crop the supplied original without changing its pixels. */
 .prose-yun .square-product-photo {
   display: block;
