@@ -22,11 +22,6 @@ export default function SiteHeader() {
           <nav className="desktop-nav" aria-label="メインナビゲーション">
             {links.filter(([href]) => href !== '/contact').map(([href, label]) => <Link key={href} href={href}>{label}</Link>)}
           </nav>
-          <nav className="edition-switch" aria-label="言語切り替え">
-            <span lang="ja">日本語</span>
-            <span aria-hidden="true">/</span>
-            <Link href="/global" hrefLang="en" lang="en">Global</Link>
-          </nav>
           <Link className="header-contact" href="/contact" aria-label="お問い合わせ（お仕事のご相談）">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2" />
