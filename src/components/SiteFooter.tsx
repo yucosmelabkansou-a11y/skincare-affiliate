@@ -16,6 +16,7 @@ const PAGES = [
   ['/products', '商品を探す'],
   ['/#about', 'ゆんについて'],
   ['/contact', 'お問い合わせ'],
+  ['/privacy', 'プライバシーポリシー'],
 ] as const
 
 export default function SiteFooter() {
