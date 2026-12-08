@@ -81,13 +81,13 @@ tags:
 |---|---|---|---|---|---|
 | アゼライン酸誘導体 2%（プレ化粧水） | トゥヴェール バランシングGAローション モイスト | 100mL | 2,100円 | アゼライン酸誘導体2%にグリシルグリシン6%を組み合わせた毛穴ケア特化型のプレ化粧水。洗顔後すぐのステップで使います。 | [Amazon](https://www.amazon.co.jp/dp/B0FJXD8J5D/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F352%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
 | アゼライン酸誘導体溶液 10%＋グリシルグリシン 5% | コスメドン AZAGG-15 アザジージー15 | 30mL | 2,180円 | アゼライン酸誘導体溶液とグリシルグリシンのW処方。繰り返す毛穴トラブルに向き合った美容液で、5mLのお試しサイズもあります。 | [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbisket%2Fcd-okaz-005%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| アゼライン酸誘導体（シートマスク） | ルルルン ハイドラ AZ マスク | 28枚入 | 2,640円 | アゼライン酸誘導体（アゼロイルジグリシンK）配合の化粧水フェイスマスク。毎日使う化粧水の代わりに取り入れられます。7枚入（880円）もあります。 | [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flululun-shop%2Fhydraaz-2410%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| アゼライン酸誘導体（美容液） | SISA シルキースキンセラム | 30mL | 3,300円 | アゼライン酸誘導体（アゼロイルジグリシンK）にビタミンC誘導体を組み合わせた美容液。 | [SISA公式オンラインストア](https://www.sisa.skin/products/silky_skin_serum) |
-| アゼライン酸 10% | コスデバハ AZ アゼライン酸10美容液 | 30mL | 2,290円※ | 私の投稿で「アゼライン酸美容液といえばコスデバハ」と紹介してきた定番。ナイアシンアミドやパンテノールも配合した美容液です。 | [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000002%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| アゼライン酸 15% | アヌア アゼライン酸15 インテンスカーミングセラム | 30mL | 2,580円 | アゼライン酸15%に、CICA系の整肌成分やグリチルリチン酸2Kを組み合わせた美容液。@cosmeベストコスメアワード2025 上半期の価格別賞（ミドルプライス部門 美容液）第1位。 | [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00114%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| アゼライン酸 15% | コスデバハ AZ アゼライン酸15％美容液 | 30mL | 2,390円※ | コスデバハの高濃度版。10%で慣れてからステップアップする位置づけの1本です。 | [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000131%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| アゼライン酸 15%（クリーム） | KISO バランシングクリームAZ No.057 | 20g | 2,148円 | 気になる部分にポイント使いするクリームタイプ。私の「プチプラ組み合わせTOP3」で第1位に選んだ組み合わせの主役です。 | [楽天（公式ショップ）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiso%2Fkiso-k57%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-| 高濃度設計（濃度非公開） | ダーマセプトRX AZAセラム | 15g | 4,950円 | ロート製薬のオンライン限定ブランド。Webで肌の状態をチェックして購入する仕組みで、初めての方は3日間のユーステストを行ってから使う設計です。 | [ロート製薬公式の商品ページ](https://jp.rohto.com/dermacept-rx/aza/) |
+| アゼライン酸誘導体（シートマスク） | ルルルン ハイドラ AZ マスク | 28枚入 | 2,640円 | アゼライン酸誘導体（アゼロイルジグリシンK）配合の化粧水フェイスマスク。毎日使う化粧水の代わりに取り入れられます。7枚入（880円）もあります。 | [Amazon](https://www.amazon.co.jp/dp/B0DGXKK8ZQ/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flululun-shop%2Fhydraaz-2410%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| アゼライン酸誘導体（美容液） | SISA シルキースキンセラム | 30mL | 3,300円 | アゼライン酸誘導体（アゼロイルジグリシンK）にビタミンC誘導体を組み合わせた美容液。 | [SISA公式オンラインストア](https://www.sisa.skin/products/silky_skin_serum) ／ [Amazon](https://www.amazon.co.jp/dp/B0DK2WTJ4R/ref=nosim?tag=yyy0410mmm-22) |
+| アゼライン酸 10% | コスデバハ AZ アゼライン酸10美容液 | 30mL | 2,290円※ | 私の投稿で「アゼライン酸美容液といえばコスデバハ」と紹介してきた定番。ナイアシンアミドやパンテノールも配合した美容液です。 | [Amazon](https://www.amazon.co.jp/dp/B07QM5KGDK/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000002%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| アゼライン酸 15% | アヌア アゼライン酸15 インテンスカーミングセラム | 30mL | 2,580円 | アゼライン酸15%に、CICA系の整肌成分やグリチルリチン酸2Kを組み合わせた美容液。@cosmeベストコスメアワード2025 上半期の価格別賞（ミドルプライス部門 美容液）第1位。 | [Amazon](https://www.amazon.co.jp/dp/B0DCGDL4LZ/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00114%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| アゼライン酸 15% | コスデバハ AZ アゼライン酸15％美容液 | 30mL | 2,390円※ | コスデバハの高濃度版。10%で慣れてからステップアップする位置づけの1本です。 | [Amazon](https://www.amazon.co.jp/dp/B0DMNK8KQ2/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000131%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| アゼライン酸 15%（クリーム） | KISO バランシングクリームAZ No.057 | 20g | 2,148円 | 気になる部分にポイント使いするクリームタイプ。私の「プチプラ組み合わせTOP3」で第1位に選んだ組み合わせの主役です。 | [Amazon](https://www.amazon.co.jp/dp/B0CP5757M6/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ショップ）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiso%2Fkiso-k57%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| 高濃度設計（濃度非公開） | ダーマセプトRX AZAセラム | 15g | 4,950円 | ロート製薬のオンライン限定ブランド。Webで肌の状態をチェックして購入する仕組みで、初めての方は3日間のユーステストを行ってから使う設計です。 | [ロート製薬公式の商品ページ](https://jp.rohto.com/dermacept-rx/aza/) ／ [Amazon](https://www.amazon.co.jp/dp/B0C7MDN8LW/ref=nosim?tag=yyy0410mmm-22) |
 
 ※コスデバハの価格は公式ストア（CosDeBAHA公式楽天市場店）の表示価格です。セール等で変動します。
 
@@ -109,31 +109,31 @@ tags:
 コスデバハの2本は、私のアゼライン酸投稿の中心です。10%は「実際に使ってよかった」アイテムとして紹介してきました。15%の方はリールで「10%美容液よりも高い効果が期待できるので、アゼライン酸経験者の方に」と伝えたとおり、ステップアップ用と分けて考えてください。
 
 🛒 コスデバハ AZ アゼライン酸10美容液 30mL 2,290円※  
-[楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000002%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+[Amazon](https://www.amazon.co.jp/dp/B07QM5KGDK/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000002%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 🛒 コスデバハ AZ アゼライン酸15％美容液 30mL 2,390円※  
-[楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000131%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+[Amazon](https://www.amazon.co.jp/dp/B0DMNK8KQ2/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiamkbeauty%2F0000131%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ### KISO バランシングクリームAZ No.057
 
 KISO バランシングクリームAZは、組み合わせTOP3の第1位で「毛穴まわりのざらつきが気になるときは、アゼライン酸15％配合のKISO」と紹介したクリームです。美容液ではなくクリームタイプなので、気になる部分へのポイント使いがしやすい形です。
 
 🛒 KISO バランシングクリームAZ No.057 20g 2,148円  
-[楽天（公式ショップ）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiso%2Fkiso-k57%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+[Amazon](https://www.amazon.co.jp/dp/B0CP5757M6/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ショップ）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiso%2Fkiso-k57%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ### ダーマセプトRX AZAセラム
 
 ダーマセプトRX AZAセラムは、ロート製薬の美容皮膚科学研究から生まれたオンライン限定の美容クリームです。Webで肌の状態チェックに答えるだけで購入できて、専任カウンセラーの相談窓口もある、続けやすさまで設計されているところに注目して紹介しました。
 
 🛒 ダーマセプトRX AZAセラム 15g 4,950円  
-[ロート製薬公式の商品ページ](https://jp.rohto.com/dermacept-rx/aza/)
+[ロート製薬公式の商品ページ](https://jp.rohto.com/dermacept-rx/aza/) ／ [Amazon](https://www.amazon.co.jp/dp/B0C7MDN8LW/ref=nosim?tag=yyy0410mmm-22)
 
 ### ルルルン ハイドラ AZ マスク
 
 ルルルン ハイドラ AZ マスクは、「気になる部分をやさしくケアしたい日に」と紹介したマスクです。さっぱりとした使い心地で、毎日の化粧水マスクとして誘導体を取り入れたい人に向いています。
 
 🛒 ルルルン ハイドラ AZ マスク 28枚入 2,640円／7枚入 880円  
-[楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flululun-shop%2Fhydraaz-2410%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+[Amazon](https://www.amazon.co.jp/dp/B0DGXKK8ZQ/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flululun-shop%2Fhydraaz-2410%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ### そのほかの掲載アイテム
 
@@ -141,10 +141,10 @@ KISO バランシングクリームAZは、組み合わせTOP3の第1位で「�
 [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbisket%2Fcd-okaz-005%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 🛒 SISA シルキースキンセラム 30mL 3,300円  
-[SISA公式オンラインストア](https://www.sisa.skin/products/silky_skin_serum)
+[SISA公式オンラインストア](https://www.sisa.skin/products/silky_skin_serum) ／ [Amazon](https://www.amazon.co.jp/dp/B0DK2WTJ4R/ref=nosim?tag=yyy0410mmm-22)
 
 🛒 アヌア アゼライン酸15 インテンスカーミングセラム 30mL 2,580円  
-[楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00114%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
+[Amazon](https://www.amazon.co.jp/dp/B0DCGDL4LZ/ref=nosim?tag=yyy0410mmm-22) ／ [楽天（公式ストア）](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00114%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
 
 ## 4. 始める前に知っておきたい使い方の基本
 
