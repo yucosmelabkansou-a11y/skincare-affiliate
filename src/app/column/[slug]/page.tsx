@@ -64,6 +64,7 @@ import { getAllSlugs, getArticle, getAllArticles, resolveCta, splitBodyAtMiddleH
 import ArticleCTA from '@/components/ArticleCTA'
 import ArticleAuthor from '@/components/ArticleAuthor'
 import ArticleCard from '@/components/ArticleCard'
+import { eyecatchOf } from '@/lib/eyecatch'
 import { SITE_URL } from '@/lib/siteConfig'
 
 export function generateStaticParams() {
@@ -76,6 +77,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const a = getArticle('column', slug)
   if (!a) return {}
+  // hero があればそれを、無ければコラム一覧と同じアイキャッチを使用
+  // （openGraph をここで上書きすると app/opengraph-image.tsx の画像は引き継がれない）
+  const ogImage = a.hero ?? eyecatchOf(a)
   return {
     title: `${a.title}｜コラム`,
     description: a.description || a.title,
@@ -85,8 +89,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${SITE_URL}/column/${a.slug}`,
       title: a.title,
       description: a.description || a.title,
-      // hero があればそれを、無ければ app/opengraph-image.tsx の自動生成画像を使用
-      images: a.hero ? [a.hero] : undefined,
+      images: ogImage ? [ogImage] : undefined,
       publishedTime: a.publishedAt,
       modifiedTime: a.updatedAt || a.publishedAt,
       authors: ['ゆん（yun.skincare_）'],
@@ -96,7 +99,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: 'summary_large_image',
       title: a.title,
       description: a.description || a.title,
-      images: a.hero ? [a.hero] : undefined,
+      images: ogImage ? [ogImage] : undefined,
     },
   }
 }
