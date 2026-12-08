@@ -17,5 +17,6 @@
   "tvert-nano-emulsion-comparison": { "label": "5/18値上げ", "main": ["トゥヴェール", "ナノエマルジョン", "3種の違い"], "sub": ["セラミド比較で選ぶ1本【2026年】"] },
   "wrinkle-lotion-sofina-ip-vs-onebykose": { "main": ["シワ改善化粧水", "2選比較"], "sub": ["ソフィーナ iP 深層化粧液と", "ONE BY KOSÉ ザ リンクレス ローション"] },
   "brightening-serum-by-ingredient": {"main": ["美白美容液の選び方", "（成分別）"], "sub": ["ドラッグストアで買える", "おすすめも紹介！"]},
-  "retinol-types-guide": { "main": ["レチノールの選び方", "【種類別】"], "sub": ["誘導体・ピュアレチノール・", "レチナールの違いとおすすめ5選"] }
+  "retinol-types-guide": { "main": ["レチノールの選び方", "【種類別】"], "sub": ["誘導体・ピュアレチノール・", "レチナールの違いとおすすめ5選"] },
+  "azelaic-acid-types-guide": { "main": ["アゼライン酸の", "選び方"], "sub": ["誘導体・10%・15%の違いと", "濃度の目安を解説！"] }
 }
