@@ -2,7 +2,7 @@
 title: 【元化粧品研究が解説】敏感肌UV徹底比較｜ノーファンデ薄肌の最適解【2026年版】
 description: イハダ／ミノン／カルテHD／キュレル／ラ ロッシュ ポゼの敏感肌向けUV 5本を、29年ノーファンデ薄肌ゆんの目線で比較。落としやすさ・保湿持続・補正力・肌荒れ時の使いやすさという4軸で、シーン別の使い分けまで解説。
 publishedAt: 2026-05-07
-updatedAt: 2026-05-24
+updatedAt: 2026-12-20
 tags:
   - 日焼け止め
   - UV
@@ -25,6 +25,8 @@ hero: /images/sensitive-uv-cover.jpg
 
 「敏感肌だから日焼け止めは続かない」じゃなくて、シーンに合った1本を選べていないだけ——というのが、元化粧品研究のゆんが、敏感肌で何年もローテーションしてきて行き着いた答えです🌸
 
+**先に結論：** ゆらぎやすい時期の日焼け止めは、SPF・PAの数値だけで決めず、使う場面と、塗るとき・落とすときの負担も合わせて比べます。
+
 ## あなたの悩みに合うのはどれ？
 
 まずは「叶えたいこと」から、気になる1本を見つけてください。それぞれの違いは、このあと成分・使用感・落とし方・使い分けまで、1本ずつ詳しく解説していきます◎
@@ -37,7 +39,7 @@ hero: /images/sensitive-uv-cover.jpg
 | ![キュレル スキンリペアUVセラム](/images/curel-skinrepair-uv.jpg) | ④ キュレル スキンリペアUVセラム | 肌休めのお守り（顔・体兼用） | 60g ¥2,200 | [→ 購入](https://www.amazon.co.jp/dp/B0GBVJ7G3P?tag=yyy0410mmm-22) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301462602%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 | ![ラ ロッシュ ポゼ UVイデア XL ローズ+](/images/lrp-uvidea-rose.jpg) | ⑤ ラ ロッシュ ポゼ UVイデア XL ローズ+ | 生ツヤを仕込む撮影日 | 30mL ¥3,960 | [→ 購入](https://www.amazon.co.jp/dp/B0DSPT68YH?tag=yyy0410mmm-22) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/2c9a00a7.f232a766.2c9a00a9.aade2bc7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00332ropenkit%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 
-迷ったら[2分でできる肌タイプ診断](/diagnosis)から。
+乾燥しやすい部分やべたつきやすい部分が分かると、日焼け止めの使用感を選びやすくなります。 [8問・約2分で肌タイプをチェック](/diagnosis)
 
 この記事では、ゆんが普段愛用している敏感肌UV 5本を、落としやすさ・保湿持続・補正力・肌荒れ時の使いやすさの4つの軸で比較していきます。
 

@@ -2,7 +2,7 @@
 title: 【元化粧品研究者が解説】エリクシール デーケアレボリューション（UV乳液）4種比較
 description: エリクシール デーケアレボリューションのUV乳液4種（ba／ブライトニング ba／トーンアップ ピンク／トーンアップ ベージュ）を、元化粧品研究者のゆんが成分・テクスチャー・仕上がり・使い分けで徹底比較。あなたに合う1本の選び方ガイド付き【2026年最新】。
 publishedAt: 2026-05-29
-updatedAt: 2026-06-06
+updatedAt: 2026-12-20
 tags:
   - 日焼け止め
   - UV
@@ -23,6 +23,8 @@ hero: /images/elixir-cover.jpg
 
 元化粧品研究のゆんが、いつも愛用しているデーケアレボリューションの4種類を「成分・テクスチャー・仕上がり・使い分け」で徹底比較しました🌸 これを読めば、あなたにあったエリクシールのUV乳液がきっと見つかるはずです。
 
+**先に結論：** エリクシールのデーケアレボリューションは、紫外線対策を優先するのか、朝の保湿や下地としての仕上がりも求めるのかで候補が変わります。
+
 ## あなたの悩みに合うのはどれ？
 
 まずは「叶えたいこと」から、気になる1本を見つけてください。それぞれの違いは、このあと美容成分・使用感・使い分けまで、1本ずつ詳しく解説していきます◎
@@ -34,7 +36,7 @@ hero: /images/elixir-cover.jpg
 | ![エリクシール デーケアレボリューション トーンアップ ピンク](/images/elixir-toneup-pink.jpg) | ③ トーンアップ ピンク | 血色・くすみ飛ばし | 35g ¥3,410 | [→ 購入](https://amzn.to/4a3xpnh) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978195939%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 | ![エリクシール デーケアレボリューション トーンアップ ベージュ](/images/elixir-toneup-beige.jpg) | ④ トーンアップ ベージュ（NEW） | シミ・色ムラ・影を1本でカバー | 35g ¥3,740 | [→ 購入](https://amzn.to/4ve0QLv) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978265755%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 
-迷ったら[2分でできる肌タイプ診断](/diagnosis)から。
+朝はしっとりしてほしいけれど、午後のべたつきも気になる方は、まず肌の傾向を確認してみてください。 [8問・約2分で肌タイプをチェック](/diagnosis)
 
 ## 厳選美容成分
 
