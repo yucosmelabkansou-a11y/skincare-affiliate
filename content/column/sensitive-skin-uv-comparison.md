@@ -16,9 +16,9 @@ tags:
   - カルテHD
   - キュレル
   - ラロッシュポゼ
-midCta: diagnosis
-endCta: products
 hero: /images/sensitive-uv-cover.jpg
+midCta: none
+endCta: products
 ---
 
 > 本記事はアフィリエイト広告を掲載しています。
@@ -38,8 +38,6 @@ hero: /images/sensitive-uv-cover.jpg
 | ![カルテHD トーンアップ UV乳液](/images/carte-hd-toneup-uv.jpg) | ③ カルテHD トーンアップ UV乳液 | 朝時短＆コスパ重視 | 35mL ¥1,760 | [→ 購入](https://amzn.to/4vdljQE) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/27dc5d25.20fbf0c3.27dc5d26.b63ce9f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10184099%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 | ![キュレル スキンリペアUVセラム](/images/curel-skinrepair-uv.jpg) | ④ キュレル スキンリペアUVセラム | 肌休めのお守り（顔・体兼用） | 60g ¥2,200 | [→ 購入](https://www.amazon.co.jp/dp/B0GBVJ7G3P?tag=yyy0410mmm-22) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301462602%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 | ![ラ ロッシュ ポゼ UVイデア XL ローズ+](/images/lrp-uvidea-rose.jpg) | ⑤ ラ ロッシュ ポゼ UVイデア XL ローズ+ | 生ツヤを仕込む撮影日 | 30mL ¥3,960 | [→ 購入](https://www.amazon.co.jp/dp/B0DSPT68YH?tag=yyy0410mmm-22) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/2c9a00a7.f232a766.2c9a00a9.aade2bc7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00332ropenkit%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
-
-乾燥しやすい部分やべたつきやすい部分が分かると、日焼け止めの使用感を選びやすくなります。 [8問・約2分で肌タイプをチェック](/diagnosis)
 
 この記事では、ゆんが普段愛用している敏感肌UV 5本を、落としやすさ・保湿持続・補正力・肌荒れ時の使いやすさの4つの軸で比較していきます。
 
@@ -268,8 +266,6 @@ A. 乾燥性敏感肌で「まず1本」なら、ゆんは ③カルテHD トー
 
 「敏感肌だから日焼け止めは続かない」じゃなくて、「敏感肌だからこそ、シーンで使い分ける」——そう発想を変えるだけで、UVケアはもっと続けやすくなります🌸
 
-自分の肌タイプから逆算して1本を選びたい方は、まず[2分でできる肌タイプ診断](/diagnosis)から。
-
 **実際の質感や塗った仕上がりも見てから選びたい方へ**  
 この5本を手に取って比べている様子を、ゆんのInstagramで写真つきで紹介しています。テクスチャーや色みのリアルがいちばん伝わるので、迷ったら保存して、お買い物のときに見返してみてください。
 
@@ -285,3 +281,5 @@ A. 乾燥性敏感肌で「まず1本」なら、ゆんは ③カルテHD トー
 - [カルテHD トーンアップ UV乳液｜コーセーマルホファーマ](https://carte-beauty.com/site/p/phua_2604.aspx)
 - [キュレル 潤浸保湿 スキンリペアUVセラム｜花王](https://www.kao-kirei.com/ja/item/kbb/curel/4901301462602/)
 - [UVイデア XL プロテクション トーンアップ｜ラ ロッシュ ポゼ](https://www.laroche-posay.jp/product/uv/toneup/uvidea-xl-protection-tone-up/LRPJP-UVI-004.html)
+
+乾燥しやすい部分やべたつきやすい部分が分かると、日焼け止めの使用感を選びやすくなります。参考に、[8問・約2分の肌タイプチェック](/diagnosis)も使えます。

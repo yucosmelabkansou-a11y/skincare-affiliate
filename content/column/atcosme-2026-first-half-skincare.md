@@ -14,7 +14,7 @@ tags:
   - 導入美容液
   - 化粧水
   - 乳液
-midCta: diagnosis
+midCta: none
 endCta: products
 ---
 
@@ -40,8 +40,6 @@ endCta: products
 | ![乾燥さん 薬用ナイトケアパック](/images/kansosan-night-pack.jpg) | ④ 乾燥さん 薬用ナイトケアパック | 1,000円台で取り入れやすい薬用夜ケア（医薬部外品） | 70g ¥1,760 | [→ 購入](https://amzn.to/3Qgut09) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/44cf2d74.19a7b4ca.44cf2d75.48f39d55/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbcl-official%2F1175311150-01432%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
 | ![キールズ Rクリーム UFC](/images/kiehls-r-cream-ufc.jpg) | ⑤ キールズ Rクリーム UFC | 美容医療・攻めケア後の守りクリーム | 14mL ¥1,100〜 | [→ 購入](https://amzn.to/43Rm0nb) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/4bbbd1e5.39fda973.4bbbd1e6.3b16108a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0356kie-1%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
 | ![ONE BY KOSÉ ザ リンクレス W](/images/onebykose-linkless-w.jpg) | ⑥ ONE BY KOSÉ ザ リンクレス W | レチノール以外のシワ改善ケア（医薬部外品） | 18g ¥6,380〜 | [→ 購入](https://amzn.to/4w8MxIR) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/3a7a3323.623c5a77.3a7a3324.f3eeec80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2F61327%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
-
-迷ったら、まず[2分でできる肌タイプ診断](/diagnosis)から。今の肌状態に近いアイテムが選びやすくなります。
 
 ## 2026年上半期ベスコスから見えた、今選ばれるスキンケアの共通点
 
@@ -166,8 +164,6 @@ ONE BY KOSÉ ザ リンクレス Wは、ベストアイケア 第1位を受賞�
 
 ベスコス受賞品は多くの人に評価されているアイテムですが、すべての人に同じように合うわけではありません。乾燥しやすいのか、ゆらぎやすいのか、皮脂が出やすいのか、ハリ不足が気になるのかによって、選ぶべきスキンケアは変わります。
 
-「人気だから」だけで選ぶよりも、まずは自分の肌状態を知ってから選ぶことが大切です。自分に合うスキンケアがわからない方は、[肌診断](/diagnosis)で今の肌タイプをチェックしてみてください。
-
 ## まとめ｜2026年上半期は「守りながら整える」スキンケアが選ばれている
 
 @cosmeベスコス2026上半期の受賞品を見ると、今の日本のスキンケアは「攻めるだけ」ではなく、「守りながら整える」方向に進んでいると感じます。
@@ -175,3 +171,5 @@ ONE BY KOSÉ ザ リンクレス Wは、ベストアイケア 第1位を受賞�
 敏感肌・ゆらぎ肌でも使いやすい高保湿ケア、いつものケアに手応えを足す導入美容液、美容医療や攻めのスキンケア後の守りクリーム、そしてレチノール以外のシワ改善ケア。どれも、ただ成分が強いだけではなく、毎日続けやすい使用感まで考えられているのが特徴です。
 
 ベスコス受賞品を選ぶ時は、「人気だから」だけで選ぶのではなく、自分の肌悩みや生活スタイルに合うかどうかを見て選ぶのがおすすめです。この記事が、今の日本のスキンケアトレンドを知りたい方や、自分に合うアイテムを選びたい方の参考になればうれしいです🌸
+
+商品を見比べても、自分の肌タイプがよく分からない方へ。参考に、[8問・約2分の肌タイプチェック](/diagnosis)も使えます。

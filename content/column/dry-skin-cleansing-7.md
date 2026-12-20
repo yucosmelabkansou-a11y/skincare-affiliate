@@ -9,9 +9,9 @@ tags:
   - 敏感肌
   - 毛穴
   - 商品比較
-midCta: diagnosis
-endCta: products
 hero: /images/dry-skin-cleansing-7-cover.jpg
+midCta: none
+endCta: products
 ---
 
 本記事はアフィリエイト広告を掲載しています。
@@ -37,8 +37,6 @@ hero: /images/dry-skin-cleansing-7-cover.jpg
 | ![カルテHDの商品画像](/images/dry-skin-cleansing-7-07.jpg#square=0,0,1280,1280,1280) | ⑦ カルテHD モイスチュア クレンジング オイルジェル | 厚みのあるジェルが好き | 130g・1,320円 | [商品を見る](https://link.amazon/B00wG8l32) | [商品を見る](https://hb.afl.rakuten.co.jp/ichiba/27dc5d25.20fbf0c3.27dc5d26.b63ce9f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10153357%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 
 ※「参考」は元投稿の価格で、販売店・時期によって変わります。その他は公式掲載価格（2026年10月7日確認）。ビフェスタのAmazonリンクは280mL、ミノンのAmazonリンクは120mL本体にサンプルが付いたセットです。使い心地の評価は私個人の感想です。仕様・手順の補足は本文をご覧ください。
-
-落としたあとに毎回つっぱるけれど、自分の肌の傾向がよく分からない方は、クレンジングを替える前に確認してみてください。 [8問・約2分で肌タイプをチェック](/diagnosis)
 
 ## 乾燥が気になるときの選び方
 
@@ -367,3 +365,5 @@ A. 私は落とし残しによる毛穴のつまりが気になるので、小�
 - [資生堂：日焼け止めを落とす際の注意点と製品表示の確認](https://www.shiseido.co.jp/sw/onlinestore/servicegarden/beautytopics/20260822/article02.html)
 
 ※掲載写真・使用感・フォロワーさんの感想は、ゆんのInstagram投稿・撮影写真・本人の補足に基づきます。使用感には個人差があります。
+
+商品を見比べても、自分の肌タイプがよく分からない方へ。参考に、[8問・約2分の肌タイプチェック](/diagnosis)も使えます。

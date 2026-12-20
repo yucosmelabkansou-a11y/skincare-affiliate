@@ -14,9 +14,9 @@ tags:
   - 美白
   - ハリ
   - 乳液
-midCta: diagnosis
-endCta: products
 hero: /images/elixir-cover.jpg
+midCta: none
+endCta: products
 ---
 
 > 本記事はアフィリエイト広告を掲載しています。
@@ -35,8 +35,6 @@ hero: /images/elixir-cover.jpg
 | ![エリクシール デーケアレボリューション ブライトニング ba](/images/elixir-brightening.jpg) | ② ブライトニング ba | 美白×エイジング（医薬部外品） | 35mL ¥3,740 | [→ 購入](https://amzn.to/43AsiqZ) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978207656%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 | ![エリクシール デーケアレボリューション トーンアップ ピンク](/images/elixir-toneup-pink.jpg) | ③ トーンアップ ピンク | 血色・くすみ飛ばし | 35g ¥3,410 | [→ 購入](https://amzn.to/4a3xpnh) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978195939%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
 | ![エリクシール デーケアレボリューション トーンアップ ベージュ](/images/elixir-toneup-beige.jpg) | ④ トーンアップ ベージュ（NEW） | シミ・色ムラ・影を1本でカバー | 35g ¥3,740 | [→ 購入](https://amzn.to/4ve0QLv) | [→ 購入](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978265755%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
-
-朝はしっとりしてほしいけれど、午後のべたつきも気になる方は、まず肌の傾向を確認してみてください。 [8問・約2分で肌タイプをチェック](/diagnosis)
 
 ## 厳選美容成分
 
@@ -220,8 +218,6 @@ A. エイジングケアを軸に「まず1本」なら、ゆんは ① ba を�
 
 ——と、「美容成分の狙い」と「仕上がりの見せ方」の2軸で選べば、自分の1本がきっと見つかります✨ どれを選んでも、日中の美容液ケアまで叶うのがこのシリーズの強みです。
 
-自分の肌タイプから逆算して1本を選びたい方は、まず[2分でできる肌タイプ診断](/diagnosis)から。
-
 **実際の質感やトーンアップの仕上がりも見てから選びたい方へ**  
 4本を実際に手に取って比べている様子を、ゆんのInstagramで写真つきで紹介しています。色みやツヤ感のリアルがいちばん伝わるので、迷ったら保存して、お買い物のときに見返してみてください。
 
@@ -239,3 +235,5 @@ A. エイジングケアを軸に「まず1本」なら、ゆんは ① ba を�
 - [デーケアレボリューション ＋ba｜資生堂オンラインストア](https://www.shiseido.co.jp/sw/onlinestore/products/H63601.html)
 - [デーケアレボリューション ブライトニング ＋ba｜資生堂オンラインストア](https://www.shiseido.co.jp/sw/onlinestore/products/H63801.html)
 - [デーケアレボリューション トーンアップ｜資生堂オンラインストア](https://www.shiseido.co.jp/sw/onlinestore/products/H15301.html)
+
+朝はしっとりしてほしいけれど、午後のべたつきも気になる方は、まず肌の傾向を確認してみてください。参考に、[8問・約2分の肌タイプチェック](/diagnosis)も使えます。

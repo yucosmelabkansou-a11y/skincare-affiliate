@@ -14,9 +14,9 @@ tags:
   - 順番
   - 使い方
   - 商品紹介
-midCta: diagnosis
-endCta: products
 hero: /images/products/melano-cc-lotion-current.jpg
+midCta: none
+endCta: products
 ---
 
 > 本記事はアフィリエイト広告を掲載しています。
@@ -174,8 +174,6 @@ A. 朝に使うこと自体が日焼けの原因になるわけではありま�
 - 乾燥・敏感に傾きやすい人は、少量・夜・部分使いから
 - 朝使う日は日焼け止めまでセット
 
-脂性肌で「まず1本だけ買うなら？」と迷っている方は、[2分でできる肌タイプ診断](/diagnosis)も使ってみてください。診断結果に合わせて、化粧水・乳液・美容液の組み合わせを提案しています。
-
 ---
 
 ※美白とは、メラニンの生成を抑え、シミ・そばかすを防ぐことです。  
@@ -186,3 +184,5 @@ A. 朝に使うこと自体が日焼けの原因になるわけではありま�
 - [メラノCC 薬用しみ対策 美白化粧水｜ロート製薬](https://jp.rohto.com/melanocc/lotion/)
 - [メラノCC 美容液｜ロート製薬](https://jp.rohto.com/melanocc/promotion/essence/)
 - [メラノCC 薬用しみ 集中対策 プレミアム美容液｜ロート製薬オンライン](https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html)
+
+商品を見比べても、自分の肌タイプがよく分からない方へ。参考に、[8問・約2分の肌タイプチェック](/diagnosis)も使えます。
