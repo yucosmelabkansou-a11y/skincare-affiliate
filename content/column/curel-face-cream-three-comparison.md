@@ -1,24 +1,24 @@
 ---
-title: "キュレルの顔用クリーム3種はどれを選ぶ？ 元化粧品研究職が解説"
-description: "キュレルの潤浸保湿、シミ・ソバカス予防ケア、エイジングケアのフェイスクリームを比較。共通のセラミドケアと、有効成分や朝・夜での使い分けを元化粧品研究職の目線で整理します。"
+title: "キュレル フェイスクリーム3種の違い｜乾燥・シミ予防・ハリで選ぶならどれ？"
+description: "キュレルの潤浸保湿、シミ・ソバカス予防ケア、エイジングケアのフェイスクリームを比較。共通のセラミドケアと、有効成分や朝・夜での使い分けから、肌悩みや好みに合う選び方を整理します。"
 publishedAt: "2026-12-24"
 tags: ["キュレル", "フェイスクリーム", "乾燥肌", "敏感肌", "セラミド"]
-hero: /images/curel-face-cream-three-comparison-cover.png
+hero: /images/column/curel-face-cream-three-comparison.png
 midCta: none
 endCta: none
 ---
 
 本記事はアフィリエイト広告を掲載しています。
 
-元化粧品研究職のゆんです。キュレルの顔用クリームは、並べて見ると似ているのに、使ってみると軽さとコクが違います。**最初の1個なら私は水色の潤浸保湿。シミ予防もクリームで済ませたいならシミ・ソバカス予防ケア。乾燥する夜にもう少しコクがほしいならエイジングケア**です。3品とも医薬部外品。どれが上というより、クリームに何を担当させたいかで選びます。
+キュレルの顔用クリームは、並べて見ると似ているのに、使ってみると軽さとコクが違います。**最初の1個なら私は水色の潤浸保湿。シミ予防もクリームで済ませたいならシミ・ソバカス予防ケア。乾燥する夜にもう少しコクがほしいならエイジングケア**です。3品とも医薬部外品。どれが上というより、クリームに何を担当させたいかで選びます。
 
 ## まず結論：キュレルの顔用クリーム3種を比較
 
 | 商品・税込価格（40g） | 美白・肌あれ予防などの違い | 私が使った印象 | 購入先 |
 | --- | --- | --- | --- |
-| ![キュレル 潤浸保湿 フェイスクリーム](/images/curel-face-cream-three-comparison-products.png#square=360,520,350,1080,1350) 潤浸保湿 フェイスクリーム 2,970円 | アラントインで肌あれを防ぐ | ふわっと軽く、ベタつきが残りにくい。朝も夜も | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa002256000016%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/) |
-| ![キュレル シミ・ソバカス予防ケア フェイスクリーム](/images/curel-face-cream-three-comparison-products.png#square=0,510,350,1080,1350) シミ・ソバカス予防ケア フェイスクリーム 3,080円 | カモミラETでシミ・ソバカスを防ぐ | 3つの中ではもっとも軽めで、朝にも使いやすい | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa001256000575%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301238818/) |
-| ![キュレル エイジングケアシリーズ フェイスクリーム（とてもしっとり）](/images/curel-face-cream-three-comparison-products.png#square=720,520,350,1080,1350) エイジングケアシリーズ フェイスクリーム（とてもしっとり） 3,080円 | アラントインで肌あれ予防。乾燥による小じわを目立たなくする（効能評価試験済み） | 3つでいちばんコクがあり、ぴたっと密着する感じ | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitirakuya%2F4901301334534%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301334534/) |
+| ![キュレル 潤浸保湿 フェイスクリーム](/images/products/curel-moisture-official.jpg) 潤浸保湿 フェイスクリーム 2,970円 | アラントインで肌あれを防ぐ | ふわっと軽く、ベタつきが残りにくい。朝も夜も | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa002256000016%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/) |
+| ![キュレル シミ・ソバカス予防ケア フェイスクリーム](/images/products/curel-brightening-official.jpg) シミ・ソバカス予防ケア フェイスクリーム 3,080円 | カモミラETでシミ・ソバカスを防ぐ | 3つの中ではもっとも軽めで、朝にも使いやすい | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa001256000575%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301238818/) |
+| ![キュレル エイジングケアシリーズ フェイスクリーム（とてもしっとり）](/images/products/curel-aging-official.jpg) エイジングケアシリーズ フェイスクリーム（とてもしっとり） 3,080円 | アラントインで肌あれ予防。乾燥による小じわを目立たなくする（効能評価試験済み） | 3つでいちばんコクがあり、ぴたっと密着する感じ | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitirakuya%2F4901301334534%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301334534/) |
 
 価格は2026年12月24日にメーカー掲載情報と元投稿を照合した税込価格です。店舗ごとの販売価格は異なります。
 
@@ -28,9 +28,13 @@ endCta: none
 
 3つとも、うるおい成分のセラミド機能成分（ヘキサデシロキシPGヒドロキシエチルヘキサデカナミド）とユーカリエキスを配合。角層では、細胞のすき間を埋める脂質が水分を保つのに関わります。花王はセラミド機能成分を、角層でその働きを補う保湿成分としています。ユーカリエキスも保湿成分として組み合わせています。水分を保つ角層のしくみに着目し、肌のうるおいを補う3品です。肌の水分を維持する基盤は共通でも、油性成分や保湿成分の組み合わせによって使用感は変わります。買うときは、有効成分の役割と、塗ったあとに残る油分感を見た方が選びやすいです。
 
+![角層の細胞の間を脂質が埋め、水分を保つ。3品共通のセラミド機能成分は角層のうるおいを補う。](/images/column/curel-ceramide-diagram.svg)
+
+*花王公式の商品情報をもとに作成した概念図。各製品の浸透や効果を比較した図ではありません。*
+
 ## ① 潤浸保湿 フェイスクリーム｜迷ったら水色
 
-![キュレル 潤浸保湿 フェイスクリーム](/images/curel-face-cream-three-comparison-products.png#square=360,520,350,1080,1350)
+![キュレル 潤浸保湿 フェイスクリーム](/images/products/curel-moisture-official.jpg)
 
 40g／2,970円（税込・公式掲載価格）・医薬部外品
 
@@ -40,7 +44,7 @@ endCta: none
 
 ## ② シミ・ソバカス予防ケア フェイスクリーム｜朝も軽く使えてシミ予防
 
-![キュレル シミ・ソバカス予防ケア フェイスクリーム](/images/curel-face-cream-three-comparison-products.png#square=0,510,350,1080,1350)
+![キュレル シミ・ソバカス予防ケア フェイスクリーム](/images/products/curel-brightening-official.jpg)
 
 40g／3,080円（税込・公式掲載価格）・医薬部外品
 
@@ -50,7 +54,7 @@ endCta: none
 
 ## ③ エイジングケアシリーズ フェイスクリーム｜乾燥が気になる夜に
 
-![キュレル エイジングケアシリーズ フェイスクリーム（とてもしっとり）](/images/curel-face-cream-three-comparison-products.png#square=720,520,350,1080,1350)
+![キュレル エイジングケアシリーズ フェイスクリーム（とてもしっとり）](/images/products/curel-aging-official.jpg)
 
 40g／3,080円（税込・公式掲載価格）・医薬部外品
 
@@ -77,6 +81,8 @@ A. どちらもアラントインで肌あれを防ぎますが、質感と保�
 - [花王公式｜潤浸保湿 フェイスクリーム](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/)
 - [花王公式｜シミ・ソバカス予防ケア フェイスクリーム](https://www.kao-kirei.com/ja/item/kbb/curel/4901301238818/)
 - [花王公式｜エイジングケアシリーズ フェイスクリーム（とてもしっとり）](https://www.kao-kirei.com/ja/item/kbb/curel/4901301334534/)
+
+※商品画像は[花王公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/)より引用しています。
 
 確認日：2026年12月24日。
 

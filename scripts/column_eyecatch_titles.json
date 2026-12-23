@@ -19,5 +19,7 @@
   "brightening-serum-by-ingredient": {"main": ["美白美容液の選び方", "（成分別）"], "sub": ["ドラッグストアで買える", "おすすめも紹介！"]},
   "retinol-types-guide": { "main": ["レチノールの選び方", "【種類別】"], "sub": ["誘導体・ピュアレチノール・", "レチナールの違いとおすすめ5選"] },
   "azelaic-acid-types-guide": { "main": ["アゼライン酸の", "選び方"], "sub": ["誘導体・10%・15%の違いと", "濃度の目安を解説！"] },
-  "winter-dry-skin-routine": { "main": ["冬の乾燥対策"], "sub": ["朝・夜・日中の", "保湿の組み立て方とNGケア"] }
+  "winter-dry-skin-routine": { "main": ["冬の乾燥対策"], "sub": ["朝・夜・日中の", "保湿の組み立て方とNGケア"] },
+  "curel-face-cream-three-comparison": {"main": ["キュレル", "フェイスクリーム3種の違い"], "sub": ["乾燥・シミ予防・ハリで選ぶならどれ？"]},
+  "ihada-kansosan-night-pack-comparison": {"main": ["イハダと乾燥さんの", "ナイトパック、どっちがいい？"], "sub": ["肌荒れ・シミ予防で選ぶ"]}
 }

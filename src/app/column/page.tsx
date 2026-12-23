@@ -6,7 +6,7 @@ import styles from './column.module.css'
 import { SITE_URL } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
-  title: 'コラム一覧｜スキンケアの基礎・成分・考え方',
+  title: '美容コラム｜スキンケアの選び方と成分の違い',
   description:
     '元化粧品研究・商品企画を経験し、29年間、毎日ノーファンデで過ごしてきたゆんが綴るスキンケアコラム。基礎ケアの順番、注目成分の解説、季節別ケアのコツなど、毎日の美容に役立つ読み物をまとめています。',
   alternates: { canonical: `${SITE_URL}/column` },
@@ -67,9 +67,7 @@ export default function ColumnIndexPage() {
               wordBreak: 'keep-all',
             }}
           >
-            スキンケアの基礎と
-            <br />
-            成分の話
+            美容コラム
           </h1>
 
           <p
@@ -84,9 +82,7 @@ export default function ColumnIndexPage() {
               maxWidth: '32ch',
             }}
           >
-            毎日の小さな積み重ねが、明日の素肌をつくる。
-            <br />
-            元化粧品研究・商品企画のゆんが、本当に役立つスキンケアの基礎をひとつずつ綴ります。
+            スキンケアの選び方や成分の違い、愛用コスメを紹介します。
           </p>
         </section>
 

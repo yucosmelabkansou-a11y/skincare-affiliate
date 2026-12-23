@@ -1,5 +1,5 @@
 ---
-title: イハダ vs 乾燥さん 薬用ナイトパックはどっち？ 元化粧品研究職が解説
+title: "イハダと乾燥さんのナイトパック、どっちがいい？｜肌荒れ・シミ予防で選ぶ"
 description: イハダ 薬用ナイトパックと乾燥さん 薬用ナイトケアパックを比較。肌荒れ防止、美白、保湿成分、処方、使用感と使い方の違いから乾燥肌に合う方を選ぶ。
 publishedAt: 2026-12-23
 tags:
@@ -8,7 +8,7 @@ tags:
   - 乾燥
   - 敏感肌
   - 商品比較
-hero: /images/ihada-kansosan-night-pack-cover.png
+hero: /images/column/ihada-kansosan-night-pack-comparison.png
 midCta: none
 endCta: products
 ---
@@ -23,14 +23,14 @@ endCta: products
 
 | 商品 | 税込価格 | 有効成分と効能 | 保湿設計 | 購入先 |
 |---|---|---|---|---|
-| ![イハダ 薬用ナイトパック](/images/IMG_1424.jpg#square=0,0,800,800,800) イハダ 薬用ナイトパック | 70g 1,980円（参考小売価格） | トラネキサム酸・グリチルリチン酸ジカリウム（肌荒れ防止） | 高精製ワセリン・Wヒアルロン酸・ナイトバリアコンプレックス | [楽天で購入](https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978204761%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11241719%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1) |
-| ![乾燥さん 薬用ナイトケアパック](/images/kansosan-night-pack.jpg#square=0,0,500,500,500) 乾燥さん 薬用ナイトケアパック | 70g 1,760円（公式価格） | ナイアシンアミド（美白）・パンテノール（肌荒れ防止） | ワセリン・アミノ酸・セラミド・ナイトケアカプセル | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/44cf2d74.19a7b4ca.44cf2d75.48f39d55/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbcl-official%2F1175311150-01432%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
+| ![イハダ 薬用ナイトパック](/images/products/ihada-night-official.jpg) イハダ 薬用ナイトパック | 70g 1,980円（参考小売価格） | トラネキサム酸・グリチルリチン酸ジカリウム（肌荒れ防止） | 高精製ワセリン・Wヒアルロン酸・ナイトバリアコンプレックス | [楽天で購入](https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978204761%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11241719%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1) |
+| ![乾燥さん 薬用ナイトケアパック](/images/products/kansosan-night-official.jpg) 乾燥さん 薬用ナイトケアパック | 70g 1,760円（公式価格） | ナイアシンアミド（美白）・パンテノール（肌荒れ防止） | ワセリン・アミノ酸・セラミド・ナイトケアカプセル | [楽天で購入](https://hb.afl.rakuten.co.jp/ichiba/44cf2d74.19a7b4ca.44cf2d75.48f39d55/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbcl-official%2F1175311150-01432%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D) |
 
 価格は2026年12月23日確認。購入時の価格は各店舗でご確認ください。
 
 ## ① イハダ 薬用ナイトパック｜乾燥・肌荒れを防ぐ
 
-![イハダ 薬用ナイトパック](/images/IMG_1424.jpg#square=0,0,800,800,800)
+![イハダ 薬用ナイトパック](/images/products/ihada-night-official.jpg)
 
 > 肌荒れが気になるときの、お守り夜ケア。
 
@@ -48,7 +48,7 @@ endCta: products
 
 ## ② 乾燥さん 薬用ナイトケアパック｜美白と保湿を両方したい
 
-![乾燥さん 薬用ナイトケアパック](/images/kansosan-night-pack.jpg#square=0,0,500,500,500)
+![乾燥さん 薬用ナイトケアパック](/images/products/kansosan-night-official.jpg)
 
 > 乾燥を防ぎながら、シミ予防も取り入れたい夜に。
 
@@ -66,9 +66,13 @@ endCta: products
 
 ※美白とはメラニンの生成を抑え、シミ・そばかすを防ぐこと。乾燥によるくすみ感のケアは保湿によるものです。
 
-## 元化粧品研究職として見る処方の違い
+## 2品の処方の違い：水分を抱える成分と油分
 
 2品とも油分を含み、夜のスキンケアの最後に、水分を逃がしにくくする狙いがあります。違いは、肌荒れ防止に特化した有効成分の組み合わせか、美白も含めた組み合わせか、また保湿成分と油分による使用感の設計です。乾燥が気になるからといって、常にこっくりしたものがよいわけではありません。今の肌悩みと、続けやすい使い心地で選んでください。
+
+![保湿成分が水分を抱え、ワセリンなどの油分が水分の蒸発を抑える。イハダは肌荒れ防止、乾燥さんは肌荒れ防止と美白。](/images/column/night-pack-formulation-diagram.svg)
+
+*資生堂・BCLの公式商品情報をもとに作成した概念図。油分の量や保湿力を比較した図ではありません。*
 
 ## Q. 乳液やクリームの代わりに使える？
 
@@ -95,6 +99,8 @@ A. 両製品の同一条件での保湿力比較試験は確認できていま�
 
 - [資生堂｜イハダ 薬用ナイトパックの商品情報](https://www.shiseido.co.jp/ihada/products/skincare-night-balm.html)
 - [BCL｜乾燥さん 薬用ナイトケアパックの商品情報](https://www.bcl-brand.jp/shop/g/g01432)
+
+※商品画像は[資生堂公式](https://www.shiseido.co.jp/ihada/products/skincare-night-balm.html)・[BCL公式](https://www.bcl-brand.jp/shop/g/g01432)より引用しています。
 
 確認日：2026年12月23日。
 
