@@ -8,13 +8,13 @@ import { SITE_URL } from '@/lib/siteConfig'
 export const metadata: Metadata = {
   title: '美容コラム｜スキンケアの選び方と成分の違い',
   description:
-    '元化粧品研究・商品企画を経験し、29年間、毎日ノーファンデで過ごしてきたゆんが綴るスキンケアコラム。基礎ケアの順番、注目成分の解説、季節別ケアのコツなど、毎日の美容に役立つ読み物をまとめています。',
+    'スキンケアの選び方や成分の違い、乾燥・シミ・毛穴などの肌悩みに合わせた化粧品の比較とレビューを紹介します。',
   alternates: { canonical: `${SITE_URL}/column` },
   openGraph: {
     type: 'website',
     url: `${SITE_URL}/column`,
-    title: 'コラム一覧｜yun.skincare_',
-    description: '元化粧品研究・商品企画ゆんが綴るスキンケアコラム。',
+    title: '美容コラム｜yun.skincare_',
+    description: 'スキンケアの選び方、成分の違い、化粧品の比較とレビュー。',
     // OGP画像は app/opengraph-image.tsx で自動付与
   },
 }

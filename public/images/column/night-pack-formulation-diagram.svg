@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 495" role="img" aria-label="ナイトパック2品のうるおい設計"><rect width="720" height="495" rx="25" fill="#faf5f0"/><g font-family="sans-serif" fill="#382a28"><text x="360" y="54" text-anchor="middle" font-size="35" font-weight="700">ナイトパック2品のうるおい設計</text><rect x="34" y="85" width="652" height="102" rx="18" fill="#e1eaf2"/><text x="58" y="122" font-size="28" font-weight="700">共通点</text><text x="58" y="162" font-size="26">保湿成分で水分を抱え、　油分で蒸発を抑える</text><rect x="34" y="197" width="652" height="102" rx="18" fill="#eae0ef"/><text x="58" y="234" font-size="28" font-weight="700">イハダ</text><text x="58" y="274" font-size="26">Wヒアルロン酸・高精製ワセリン　</text><rect x="34" y="309" width="652" height="102" rx="18" fill="#eee4d9"/><text x="58" y="346" font-size="28" font-weight="700">乾燥さん</text><text x="58" y="386" font-size="26">アミノ酸・セラミド・ワセリン　</text><text x="35" y="465" font-size="23">資生堂・BCL公式の商品情報をもとに作成｜概念図</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 630" role="img" aria-labelledby="title desc">
+<title id="title">ナイトパック2品のうるおい設計</title>
+<desc id="desc">共通のしくみは、保湿成分で水分を保持し、油分で水分蒸発を抑えること。イハダは高精製ワセリンとWヒアルロン酸、乾燥さんはワセリンとアミノ酸、セラミドが特徴です。</desc>
+<rect width="720" height="630" rx="24" fill="#faf5f0"/>
+<g font-family="Hiragino Sans, Yu Gothic, sans-serif" fill="#382a28">
+<text x="360" y="54" font-size="32" font-weight="700" text-anchor="middle">夜のうるおいを守るしくみ</text>
+<rect x="54" y="115" width="612" height="54" rx="14" fill="#d8b991"/>
+<text x="360" y="149" text-anchor="middle" font-size="24" font-weight="700">油分の膜で水分蒸発を抑える</text>
+<g stroke="#8b754f" stroke-width="3" fill="none">
+<path d="M155 116 L155 80 M148 88 L155 80 L162 88"/><path d="M360 116 L360 80 M353 88 L360 80 L367 88"/><path d="M565 116 L565 80 M558 88 L565 80 L572 88"/>
+<path d="M136 99 L174 99 M341 99 L379 99 M546 99 L584 99" stroke="#a35750" stroke-width="5"/>
+</g>
+<rect x="54" y="182" width="612" height="132" rx="14" fill="#ead5ca"/>
+<g fill="#75a2c7"><path d="M116 198 Q96 229 116 240 Q136 229 116 198Z"/><path d="M181 208 Q162 239 181 250 Q200 239 181 208Z"/><path d="M539 198 Q519 229 539 240 Q559 229 539 198Z"/><path d="M603 208 Q584 239 603 250 Q622 239 603 208Z"/></g>
+<text x="360" y="235" text-anchor="middle" font-size="28" font-weight="700">保湿成分</text>
+<text x="360" y="270" text-anchor="middle" font-size="24">角層の水分を保つ</text>
+<rect x="35" y="352" width="318" height="210" rx="18" fill="#e1eaf2"/>
+<rect x="367" y="352" width="318" height="210" rx="18" fill="#eee4d9"/>
+<text x="194" y="391" text-anchor="middle" font-size="28" font-weight="700">イハダ</text>
+<text x="526" y="391" text-anchor="middle" font-size="28" font-weight="700">乾燥さん</text>
+<text x="194" y="431" text-anchor="middle" font-size="23">高精製ワセリン</text><text x="194" y="465" text-anchor="middle" font-size="23">Wヒアルロン酸</text><text x="194" y="526" text-anchor="middle" font-size="21" font-weight="700">肌荒れを防ぐ</text>
+<text x="526" y="431" text-anchor="middle" font-size="23">ワセリン</text><text x="526" y="465" text-anchor="middle" font-size="23">アミノ酸・セラミド</text><text x="526" y="526" text-anchor="middle" font-size="21" font-weight="700">肌荒れ・シミ予防</text>
+<text x="35" y="607" font-size="19" fill="#725c54">資生堂・BCL公式の商品情報をもとにした模式図（保湿力比較ではありません）</text>
+</g></svg>
