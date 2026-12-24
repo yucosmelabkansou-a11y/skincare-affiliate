@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 650" role="img" aria-labelledby="title desc">
+<title id="title">化粧水を選ぶときに見る保湿設計と有効成分</title>
+<desc id="desc">角層細胞の天然保湿因子は水分を抱え、細胞間脂質は水分の蒸散を防ぐ働きがあります。保湿の設計に加え、薬用有効成分は製品ごとに認められた効能から選びます。</desc>
+<rect width="720" height="650" rx="24" fill="#faf5f0"/>
+<g font-family="Hiragino Sans, Yu Gothic, sans-serif" fill="#382a28">
+<text x="360" y="52" text-anchor="middle" font-size="32" font-weight="700">化粧水の保湿設計と選び方</text>
+<text x="360" y="91" text-anchor="middle" font-size="22" fill="#725c54">角層のうるおいを保つしくみ</text>
+<rect x="48" y="119" width="624" height="180" rx="12" fill="#a8bfce"/>
+<g fill="#ead5ca" stroke="#c6a698" stroke-width="2">
+<rect x="57" y="129" width="194" height="50" rx="10"/><rect x="260" y="129" width="194" height="50" rx="10"/><rect x="463" y="129" width="200" height="50" rx="10"/>
+<rect x="57" y="188" width="94" height="50" rx="10"/><rect x="160" y="188" width="200" height="50" rx="10"/><rect x="369" y="188" width="200" height="50" rx="10"/><rect x="578" y="188" width="85" height="50" rx="10"/>
+<rect x="57" y="247" width="194" height="42" rx="10"/><rect x="260" y="247" width="194" height="42" rx="10"/><rect x="463" y="247" width="200" height="42" rx="10"/>
+</g>
+<g fill="#5988a8"><circle cx="206" cy="210" r="7"/><circle cx="225" cy="218" r="7"/><circle cx="248" cy="207" r="7"/><circle cx="302" cy="266" r="7"/><circle cx="322" cy="266" r="7"/></g>
+<text x="151" y="161" text-anchor="middle" font-size="23">角層細胞</text>
+<path d="M220 215 L129 318" stroke="#376483" stroke-width="2.5" fill="none"/><path d="M460 182 L592 318" stroke="#376483" stroke-width="2.5" fill="none"/>
+<rect x="36" y="319" width="314" height="120" rx="16" fill="#e9f0f4"/>
+<text x="193" y="354" text-anchor="middle" font-size="24" font-weight="700" fill="#375d75">角層細胞内</text>
+<text x="193" y="387" text-anchor="middle" font-size="22">NMFなどが水分を</text>
+<text x="193" y="416" text-anchor="middle" font-size="22">抱える</text>
+<rect x="370" y="319" width="314" height="120" rx="16" fill="#e9f0f4"/>
+<text x="527" y="354" text-anchor="middle" font-size="24" font-weight="700" fill="#375d75">細胞間脂質</text>
+<text x="527" y="387" text-anchor="middle" font-size="22">水分を逃がしにくく</text>
+<text x="527" y="416" text-anchor="middle" font-size="22">する働き</text>
+<rect x="36" y="463" width="648" height="131" rx="16" fill="#f3e1dc"/>
+<text x="360" y="500" font-size="25" text-anchor="middle" font-weight="700">保湿に加えて、薬用有効成分も確認</text>
+<text x="360" y="535" font-size="22" text-anchor="middle">シワ改善・シミ予防・肌あれ防止</text>
+<text x="360" y="567" font-size="21" text-anchor="middle">製品ごとに認められた効能を見て選ぶ</text>
+<text x="36" y="630" font-size="19" fill="#725c54">メーカー公式の処方説明をもとに作成（概念図）</text>
+</g></svg>
