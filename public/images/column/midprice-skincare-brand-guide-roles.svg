@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">ライン使いを考えるときは役割の違いを見る</title><desc id="desc">補う目的が異なるケアは組み合わせる候補。同じ目的が重なるケアは必要性を考える。</desc>
+<rect width="1200" height="630" rx="24" fill="#f8f3ed"/>
+<text x="600" y="66" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="35" fill="#55463b">スキンケア、そろえる判断は役割から</text>
+<rect x="44" y="110" width="1112" height="205" rx="22" fill="#fff" stroke="#cdb7a4" stroke-width="2"/>
+<text x="78" y="154" font-size="28" font-family="sans-serif" font-weight="bold" fill="#775c49">違う役割を補い合えるなら</text>
+<g font-family="sans-serif" text-anchor="middle" font-size="27" fill="#4f413a">
+<rect x="82" y="176" width="280" height="88" rx="18" fill="#e8f0f2"/><text x="222" y="210">化粧水</text><text x="222" y="244" font-size="23">うるおいを補う</text>
+<path d="M382 221h35l-12 -10m12 10l-12 10" stroke="#b59783" stroke-width="4" fill="none"/>
+<rect x="444" y="176" width="280" height="88" rx="18" fill="#f3e3e4"/><text x="584" y="210">美容液</text><text x="584" y="244" font-size="23">シミ予防などのケア</text>
+<path d="M742 221h35l-12 -10m12 10l-12 10" stroke="#b59783" stroke-width="4" fill="none"/>
+<rect x="804" y="176" width="270" height="88" rx="18" fill="#ebdec9"/><text x="939" y="210">クリーム</text><text x="939" y="244" font-size="23">保湿・シワ改善など</text>
+<text x="600" y="295" font-size="22" fill="#816954">今必要なケアを組み合わせる</text></g>
+<rect x="44" y="336" width="1112" height="205" rx="22" fill="#fff" stroke="#cdb7a4" stroke-width="2"/>
+<text x="78" y="380" font-size="28" font-family="sans-serif" font-weight="bold" fill="#775c49">同じ目的のケアが重なっているなら</text>
+<g font-family="sans-serif" text-anchor="middle" font-size="27" fill="#4f413a">
+<rect x="82" y="402" width="280" height="88" rx="18" fill="#f3e3e4"/><text x="222" y="436">アイテム A</text><text x="222" y="470" font-size="23">同じ目的の成分</text>
+<rect x="444" y="402" width="280" height="88" rx="18" fill="#f3e3e4"/><text x="584" y="436">アイテム B</text><text x="584" y="470" font-size="23">同じ目的の成分</text>
+<rect x="804" y="402" width="270" height="88" rx="18" fill="#f3e3e4"/><text x="939" y="436">アイテム C</text><text x="939" y="470" font-size="23">同じ目的の成分</text>
+<text x="600" y="522" font-size="22" fill="#816954">すべてそろえる必要があるか、肌悩み・予算で考える</text></g>
+<text x="600" y="590" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#786c61">※役割分担の模式図。併用効果や成分の優劣を示すものではありません。</text>
+</svg>

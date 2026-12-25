@@ -22,5 +22,6 @@
   "winter-dry-skin-routine": { "main": ["冬の乾燥対策"], "sub": ["朝・夜・日中の", "保湿の組み立て方とNGケア"] },
   "curel-face-cream-three-comparison": {"main": ["キュレル", "フェイスクリーム3種の違い"], "sub": ["乾燥・シミ予防・ハリで選ぶならどれ？"]},
   "ihada-kansosan-night-pack-comparison": {"main": ["イハダと乾燥さんの", "ナイトパック、どっちがいい？"], "sub": ["肌荒れ・シミ予防で選ぶ"]},
-  "midprice-drugstore-lotion-10": { "main": ["ミドプラ化粧水10選"], "sub": ["2,000〜4,000円台のドラコス、", "どれを選ぶ？"] }
+  "midprice-drugstore-lotion-10": { "main": ["ミドプラ化粧水10選"], "sub": ["2,000〜4,000円台のドラコス、", "どれを選ぶ？"] },
+  "midprice-skincare-brand-guide": { "main": ["人気ドラコス6ブランド", "ライン使いする？"], "sub": ["単品で選ぶ？"] }
 }
