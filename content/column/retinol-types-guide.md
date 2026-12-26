@@ -182,7 +182,9 @@ endCta: products
 🛒 DRIP TUNE アドバンスド 発酵セラム 30mL 3,938円  
 [スギ薬局 公式オンラインストア](https://sugi-drug.com/products/4573583379123)（全国のスギ薬局店舗でも販売）
 
-[![DRIP TUNE アドバンスド 発酵セラム(30mL)](/images/products/drip-tune-advanced-fermented-serum.jpg#card)](https://sugi-drug.com/products/4573583379123)
+![DRIP TUNE アドバンスド 発酵セラム(30mL)](/images/products/drip-tune-advanced-fermented-serum.jpg#purchase=retinol-types-guide-01)
+
+[商品を見る](https://sugi-drug.com/products/4573583379123)
 
 [DRIP TUNE アドバンスド 発酵セラム(30mL)](https://sugi-drug.com/products/4573583379123)  
 価格：3,938円（税込、送料別）(2026/12/3時点)  

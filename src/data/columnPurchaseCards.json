@@ -189,5 +189,2952 @@
         }
       ]
     }
+  },
+  "anessa-5-types-comparison": {
+    "/images/anessa-gel-nb.jpg#purchase=anessa-5-types-comparison-01": {
+      "id": "anessa-5-types-comparison-01",
+      "brand": "アネッサ",
+      "name": "ジェル NB",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/anessa-gel-nb.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GFL5YFTX?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F406689%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,496",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/anessa-brightening-na.jpg#purchase=anessa-5-types-comparison-02": {
+      "id": "anessa-5-types-comparison-02",
+      "brand": "アネッサ",
+      "name": "ブライトニング NA",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/anessa-brightening-na.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CST17MT5?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F406690%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,496",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/anessa-day-serum-n.jpg#purchase=anessa-5-types-comparison-03": {
+      "id": "anessa-5-types-comparison-03",
+      "brand": "アネッサ",
+      "name": "デイセラム N",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/anessa-day-serum-n.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DSPDHCWT?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/3a7a3323.623c5a77.3a7a3324.f3eeec80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2F20977%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,498",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/anessa-milk-na.jpg#purchase=anessa-5-types-comparison-04": {
+      "id": "anessa-5-types-comparison-04",
+      "brand": "アネッサ",
+      "name": "ミルク NA",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "60mL",
+          "detail": "60mL",
+          "image": "/images/anessa-milk-na.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4uFzEpj",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/501756bb.6fb19435.501756bc.77010797/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flilycosme%2F4909978147105-ra%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    },
+    "/images/anessa-brush-on-powder.jpg#purchase=anessa-5-types-comparison-05": {
+      "id": "anessa-5-types-comparison-05",
+      "brand": "アネッサ",
+      "name": "ブラッシュオン パウダー",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "本品",
+          "detail": "記事掲載商品",
+          "image": "/images/anessa-brush-on-powder.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/3RG6Vls",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F406691%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    }
+  },
+  "atcosme-2026-first-half-skincare": {
+    "/images/dprogram-lotion-ex.jpg#purchase=atcosme-2026-first-half-skincare-01": {
+      "id": "atcosme-2026-first-half-skincare-01",
+      "brand": "d プログラム",
+      "name": "モイストケア ローション EX",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "125mL",
+          "detail": "125mL",
+          "image": "/images/dprogram-lotion-ex.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4xIcGj8",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F406486%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥3,300",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/dprogram-emulsion-ex.jpg#purchase=atcosme-2026-first-half-skincare-02": {
+      "id": "atcosme-2026-first-half-skincare-02",
+      "brand": "d プログラム",
+      "name": "モイストケア エマルジョン EX",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "100mL",
+          "detail": "100mL",
+          "image": "/images/dprogram-emulsion-ex.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4vro2Xi",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/38a272c9.5c8c6af8.38a272ca.aab2cd1c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F23180-1%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥3,630",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/clinique-active-booster-serum.jpg#purchase=atcosme-2026-first-half-skincare-03": {
+      "id": "atcosme-2026-first-half-skincare-03",
+      "brand": "クリニーク",
+      "name": "イーブン ベター アクティブ ブースター セラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/clinique-active-booster-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4vlrwdJ",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/55222c30.6b14881d.55222c31.d6487f0d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fclinique%2Febabs30%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥7,810",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/kansosan-night-pack.jpg#purchase=atcosme-2026-first-half-skincare-04": {
+      "id": "atcosme-2026-first-half-skincare-04",
+      "brand": "乾燥さん",
+      "name": "薬用ナイトケアパック",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "70g",
+          "detail": "70g",
+          "image": "/images/kansosan-night-pack.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/3Qgut09",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/44cf2d74.19a7b4ca.44cf2d75.48f39d55/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbcl-official%2F1175311150-01432%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/kiehls-r-cream-ufc.jpg#purchase=atcosme-2026-first-half-skincare-05": {
+      "id": "atcosme-2026-first-half-skincare-05",
+      "brand": "キールズ",
+      "name": "Rクリーム UFC",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "14mL",
+          "detail": "14mL・28mL・50mL展開（購入先で容量確認）",
+          "image": "/images/kiehls-r-cream-ufc.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/43Rm0nb",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/4bbbd1e5.39fda973.4bbbd1e6.3b16108a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiehls%2Fww0356kie-1%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D"
+        }
+      ]
+    },
+    "/images/onebykose-linkless-w.jpg#purchase=atcosme-2026-first-half-skincare-06": {
+      "id": "atcosme-2026-first-half-skincare-06",
+      "brand": "ONE BY KOSÉ",
+      "name": "ザ リンクレス W",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "18g",
+          "detail": "18g",
+          "image": "/images/onebykose-linkless-w.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4w8MxIR",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/3a7a3323.623c5a77.3a7a3324.f3eeec80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2F61327%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥6,380",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "bescos20-dry-skin-drugstore": {
+    "/images/IMG_1499.jpg#purchase=bescos20-dry-skin-drugstore-01": {
+      "id": "bescos20-dry-skin-drugstore-01",
+      "brand": "ビオレ",
+      "name": "The クレンズ オイルメイク落とし",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "190mL",
+          "detail": "190mL",
+          "image": "/images/IMG_1499.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0BTXW857P/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10156442%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,408",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1495.jpg#purchase=bescos20-dry-skin-drugstore-02": {
+      "id": "bescos20-dry-skin-drugstore-02",
+      "brand": "ビオレ",
+      "name": "おうちdeエステ ジェル洗顔 肌やわらかモイスト",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180g",
+          "detail": "180g",
+          "image": "/images/IMG_1495.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4901301463906%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥988",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1485.jpg#purchase=bescos20-dry-skin-drugstore-03": {
+      "id": "bescos20-dry-skin-drugstore-03",
+      "brand": "肌ラボ",
+      "name": "極潤 ヒアルロン泡洗顔",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/IMG_1485.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FLWG9JZB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241199556%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥660",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1060.jpg#purchase=bescos20-dry-skin-drugstore-04": {
+      "id": "bescos20-dry-skin-drugstore-04",
+      "brand": "カルテHD",
+      "name": "モイスチュア フェイス&ボディスプレー",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "ミニ 60g",
+          "detail": "60g・ミニサイズ",
+          "image": "/images/IMG_1060.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D25DTLMJ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572605%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥990",
+          "official": "https://carte-beauty.com/site/g/gPHSP/",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "通常 150g",
+          "detail": "150g・通常サイズ",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-carte-official.jpg",
+          "imageCredit": "出典：カルテHD公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0D25MVJKH/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572599%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,980",
+          "official": "https://carte-beauty.com/site/g/gPHSQ/",
+          "priceLabel": "メーカー公式通販（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1059.jpg#purchase=bescos20-dry-skin-drugstore-05": {
+      "id": "bescos20-dry-skin-drugstore-05",
+      "brand": "アクアレーベル",
+      "name": "トリートメントローション（モイストスムース）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/IMG_1059.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusurinofukutaro%2F10181419%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1056.jpg#purchase=bescos20-dry-skin-drugstore-06": {
+      "id": "bescos20-dry-skin-drugstore-06",
+      "brand": "ちふれ",
+      "name": "美白化粧水 TA",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 180mL",
+          "detail": "180mL・本体",
+          "image": "/images/IMG_1056.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,100",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2984/",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "詰替 150mL",
+          "detail": "150mL・詰替用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-chifure-refill.jpg",
+          "imageCredit": "出典：ちふれ公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0C847HY9Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4974972298511%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2985/"
+        }
+      ]
+    },
+    "/images/IMG_2788.jpg#purchase=bescos20-dry-skin-drugstore-07": {
+      "id": "bescos20-dry-skin-drugstore-07",
+      "brand": "メラノCC",
+      "name": "薬用しみ集中対策美容液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "20mL",
+          "detail": "20mL",
+          "image": "/images/IMG_2788.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B00ITAP8P0/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00uneja.fhlem457.g00uneja.fhlenea1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaityannomise%2Fmerano8583%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaityannomise%2Fi%2F10003190%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,210",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1487.jpg#purchase=bescos20-dry-skin-drugstore-08": {
+      "id": "bescos20-dry-skin-drugstore-08",
+      "brand": "ケアセラ",
+      "name": "AP 高保湿先行バリア乳液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "130mL",
+          "detail": "130mL",
+          "image": "/images/IMG_1487.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D9YDRN1Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00px3sa.fhleme7b.g00px3sa.fhlen7d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenergy%2Fal-4987241195206-ha%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenergy%2Fi%2F10092002%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,870",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1121.jpg#purchase=bescos20-dry-skin-drugstore-09": {
+      "id": "bescos20-dry-skin-drugstore-09",
+      "brand": "肌ラボ",
+      "name": "白潤プレミアム 薬用浸透美白乳液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "140mL",
+          "detail": "140mL",
+          "image": "/images/IMG_1121.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B08WS9L34F/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qvyfa.fhlembc3.g00qvyfa.fhlen102/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4987241168507%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10072268%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,100",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_1401.jpg#purchase=bescos20-dry-skin-drugstore-10": {
+      "id": "bescos20-dry-skin-drugstore-10",
+      "brand": "イハダ",
+      "name": "薬用クリアバーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "18g",
+          "detail": "18g",
+          "image": "/images/IMG_1401.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CW1KY997/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00u1ixa.fhlemba8.g00u1ixa.fhlena26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaikisone%2Fihada04167%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaikisone%2Fi%2F10010228%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/kansosan-night-pack.jpg#purchase=bescos20-dry-skin-drugstore-11": {
+      "id": "bescos20-dry-skin-drugstore-11",
+      "brand": "乾燥さん",
+      "name": "薬用ナイトケアパック",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "70g",
+          "detail": "70g",
+          "image": "/images/kansosan-night-pack.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FS1FGQWZ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusurino-wakaba%2Fj4515061014324%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "brightening-serum-by-ingredient": {
+    "/images/products/transino-melanosignal-essence.jpg#purchase=brightening-serum-by-ingredient-01": {
+      "id": "brightening-serum-by-ingredient-01",
+      "brand": "トランシーノ",
+      "name": "薬用メラノシグナルエッセンス",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "30g",
+          "detail": "30g",
+          "image": "/images/products/transino-melanosignal-essence.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fehac%2F4987107635396%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.daiichisankyo-hc.co.jp/products/details/transino_essence-melano/",
+          "reference": "¥4,950",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0BSFN79MV/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "50g",
+          "detail": "50g",
+          "image": "/images/products/transino-melanosignal-essence.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0BSFPCHRT/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.daiichisankyo-hc.co.jp/products/details/transino_essence-melano/"
+        }
+      ]
+    },
+    "/images/products/hadabisei-turningcare-brightening-essence.jpg#purchase=brightening-serum-by-ingredient-02": {
+      "id": "brightening-serum-by-ingredient-02",
+      "brand": "肌美精",
+      "name": "ターニングケア美白 薬用美白美容液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/products/hadabisei-turningcare-brightening-essence.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4901417622440%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,348",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B07ND57TWQ/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/products/chifure-brightening-essence-vc-ar.jpg#purchase=brightening-serum-by-ingredient-03": {
+      "id": "brightening-serum-by-ingredient-03",
+      "brand": "ちふれ",
+      "name": "美白美容液 VC&AR",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/products/chifure-brightening-essence-vc-ar.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4974972298115%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2981/",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0C84D5XLG/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "詰替 30mL",
+          "detail": "詰替 30mL",
+          "image": "/images/products/chifure-brightening-essence-vc-ar.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0C847NLTJ/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2981/"
+        }
+      ]
+    },
+    "/images/IMG_2787.jpg#purchase=brightening-serum-by-ingredient-04": {
+      "id": "brightening-serum-by-ingredient-04",
+      "brand": "メラノCC",
+      "name": "薬用しみ 集中対策 プレミアム美容液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "20mL",
+          "detail": "20mL",
+          "image": "/images/IMG_2787.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0BCVS9ZV5/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241168583%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+          "reference": "¥1,628",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/nameraka-wrinkle-serum-white.jpg#purchase=brightening-serum-by-ingredient-05": {
+      "id": "brightening-serum-by-ingredient-05",
+      "brand": "なめらか本舗",
+      "name": "薬用リンクル美容液 ホワイト",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50mL",
+          "detail": "50mL",
+          "image": "/images/products/nameraka-wrinkle-serum-white.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D9XNQ9BZ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4964596702556%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://noevirgroup.jp/sana/g/g70255",
+          "reference": "¥1,540",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/haku-melanofocus-iv.jpg#purchase=brightening-serum-by-ingredient-06": {
+      "id": "brightening-serum-by-ingredient-06",
+      "brand": "HAKU",
+      "name": "メラノフォーカスIV",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "45g",
+          "detail": "45g",
+          "image": "/images/products/haku-melanofocus-iv.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978224479%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html",
+          "reference": "¥11,000",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0DRP7V4PJ/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "レフィル 45g",
+          "detail": "レフィル 45g",
+          "image": "/images/products/haku-melanofocus-iv.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DRP8K9T3/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978224486%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "本体＋6g",
+          "detail": "本体＋6g",
+          "image": "/images/products/haku-melanofocus-iv.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0F4D25XBW/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html"
+        }
+      ]
+    },
+    "/images/products/sofina-ip-wrinkle-mousse-serum.jpg#purchase=brightening-serum-by-ingredient-07": {
+      "id": "brightening-serum-by-ingredient-07",
+      "brand": "ソフィーナ iP",
+      "name": "薬用シワ改善 泡セラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "90g",
+          "detail": "90g",
+          "image": "/images/products/sofina-ip-wrinkle-mousse-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fc-urban%2F4901301416483%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301416483/",
+          "amazon": "https://www.amazon.co.jp/dp/B0CVRYM4QW/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥6,380",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "caresera-senkou-nyueki": {
+    "/images/products/carecera-ap-senkou-milk.jpg#purchase=caresera-senkou-nyueki-01": {
+      "id": "caresera-senkou-nyueki-01",
+      "brand": "ケアセラ",
+      "name": "AP 高保湿先行バリア乳液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "130mL",
+          "detail": "130mL",
+          "image": "/images/products/carecera-ap-senkou-milk.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D9YDRN1Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00px3sa.fhleme7b.g00px3sa.fhlen7d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenergy%2Fal-4987241195206-ha%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenergy%2Fi%2F10092002%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,870",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/chifure-ta-lotion.jpg#purchase=caresera-senkou-nyueki-02": {
+      "id": "caresera-senkou-nyueki-02",
+      "brand": "ちふれ",
+      "name": "美白化粧水 TA",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 180mL",
+          "detail": "180mL・本体",
+          "image": "/images/products/chifure-ta-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,100",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2984/",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "詰替 150mL",
+          "detail": "150mL・詰替用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-chifure-refill.jpg",
+          "imageCredit": "出典：ちふれ公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0C847HY9Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4974972298511%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2985/"
+        }
+      ]
+    },
+    "/images/products/aqualabel-treatment-milk-brightening.jpg#purchase=caresera-senkou-nyueki-03": {
+      "id": "caresera-senkou-nyueki-03",
+      "brand": "アクアレーベル",
+      "name": "トリートメントミルク（ブライトニング）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "130mL",
+          "detail": "130mL",
+          "image": "/images/products/aqualabel-treatment-milk-brightening.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CSSVT9QR/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978180317%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10036014%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/elixir-liftmoist-lotion-ba.jpg#purchase=caresera-senkou-nyueki-04": {
+      "id": "caresera-senkou-nyueki-04",
+      "brand": "エリクシール",
+      "name": "リフトモイスト ローション ba",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/elixir-liftmoist-lotion-ba.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FFSL4KJZ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F22714%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,410",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/nameraka-wrinkle-emulsion-white.jpg#purchase=caresera-senkou-nyueki-05": {
+      "id": "caresera-senkou-nyueki-05",
+      "brand": "なめらか本舗",
+      "name": "薬用リンクル乳液 ホワイト",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "150mL",
+          "detail": "150mL",
+          "image": "/images/products/nameraka-wrinkle-emulsion-white.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CB88DK2Y/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4964596701894%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,210",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/ihada-yakuyo-uruoi-lotion.jpg#purchase=caresera-senkou-nyueki-06": {
+      "id": "caresera-senkou-nyueki-06",
+      "brand": "イハダ",
+      "name": "薬用ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/ihada-yakuyo-uruoi-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GFCT37C2/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978261238%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/carte-hd-moisture-emulsion.jpg#purchase=caresera-senkou-nyueki-07": {
+      "id": "caresera-senkou-nyueki-07",
+      "brand": "カルテHD",
+      "name": "モイスチュア エマルジョン",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/products/carte-hd-moisture-emulsion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D25QJ67V/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qvyfa.fhlembc3.g00qvyfa.fhlen102/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710560053%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10108676%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥2,090",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "ceramide-care-meihin": {
+    "/images/products/minon-aminomoist-wash-whip.jpg#purchase=ceramide-care-meihin-01": {
+      "id": "ceramide-care-meihin-01",
+      "brand": "ミノン",
+      "name": "アミノモイスト ジェントルウォッシュ ホイップ",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "150mL",
+          "detail": "150mL",
+          "image": "/images/products/minon-aminomoist-wash-whip.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B00SAS14UO/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987107670236%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-foam-gel-wash.jpg#purchase=ceramide-care-meihin-02": {
+      "id": "ceramide-care-meihin-02",
+      "brand": "キュレル",
+      "name": "潤浸保湿 泡ジェル洗顔料",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "200mL",
+          "detail": "200mL",
+          "image": "/images/products/curel-foam-gel-wash.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FNBQYXTB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301458964%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,090",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/tvert-nano-emulsion-deep.jpg#purchase=ceramide-care-meihin-03": {
+      "id": "ceramide-care-meihin-03",
+      "brand": "トゥヴェール",
+      "name": "ナノエマルジョン ディープ",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "60mL",
+          "detail": "60mL",
+          "image": "/images/products/tvert-nano-emulsion-deep.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0B8Z51S5F/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00uhwla.fhlem8a1.g00uhwla.fhlen28b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbungen-shop%2Ftout-sk-4582389241930%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbungen-shop%2Fi%2F10003389%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,610",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/tvert-ceramide-milk.jpg#purchase=ceramide-care-meihin-04": {
+      "id": "ceramide-care-meihin-04",
+      "brand": "トゥヴェール",
+      "name": "セラミドミルク",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/tvert-ceramide-milk.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B098Q7ZZGJ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F284%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,980",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/tvert-barrier-shot-cream.jpg#purchase=ceramide-care-meihin-05": {
+      "id": "ceramide-care-meihin-05",
+      "brand": "トゥヴェール",
+      "name": "バリアショットクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "80g",
+          "detail": "80g",
+          "image": "/images/products/tvert-barrier-shot-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0HCBRGPP5/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F400%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,190",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-face-cream.jpg#purchase=ceramide-care-meihin-06": {
+      "id": "ceramide-care-meihin-06",
+      "brand": "キュレル",
+      "name": "潤浸保湿 フェイスクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/curel-face-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B001JF0MRG/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qob6a.fhlemd8c.g00qob6a.fhlen214/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fladydrug%2F4901301236210%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fladydrug%2Fi%2F10004740%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥2,970",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/aestura-atobarrier365-cream.jpg#purchase=ceramide-care-meihin-07": {
+      "id": "ceramide-care-meihin-07",
+      "brand": "AESTURA",
+      "name": "アトバリア365 クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "80mL",
+          "detail": "80mL",
+          "image": "/images/products/aestura-atobarrier365-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B09YDCCJBJ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00tkm5a.fhlem122.g00tkm5a.fhlenc82/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflytoyou%2F1121057809%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fflytoyou%2Fi%2F10001453%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,300",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/minon-moistcharge-cream.jpg#purchase=ceramide-care-meihin-08": {
+      "id": "ceramide-care-meihin-08",
+      "brand": "ミノン",
+      "name": "アミノモイスト モイストチャージ クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/minon-moistcharge-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CCRCPWCP/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q8dea.fhlem1bc.g00q8dea.fhlenc10/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsuzakka-plus1%2F4987107670533%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseikatsuzakka-plus1%2Fi%2F10163685%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥2,530",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/sofina-basic-turbo-lotion.jpg#purchase=ceramide-care-meihin-09": {
+      "id": "ceramide-care-meihin-09",
+      "brand": "SOFINA BASIC+",
+      "name": "うるおいターボ化粧水",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/products/sofina-basic-turbo-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6W2Y5ZR/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10185949%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,430",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "レフィル 150mL",
+          "detail": "レフィル 150mL",
+          "image": "/images/products/sofina-basic-turbo-lotion.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6W8H9NX/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認"
+        },
+        {
+          "label": "BIG 320mL",
+          "detail": "BIG 320mL",
+          "image": "/images/products/sofina-basic-turbo-lotion.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6WDJX8C/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認"
+        }
+      ]
+    },
+    "/images/products/sofina-ip-goldentime-cream.jpg#purchase=ceramide-care-meihin-10": {
+      "id": "ceramide-care-meihin-10",
+      "brand": "ソフィーナ iP",
+      "name": "ゴールデンタイムリペア 深夜浸透クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "55g",
+          "detail": "55g",
+          "image": "/images/products/sofina-ip-goldentime-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DH4Q5YHM/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qawwa.fhlem690.g00qawwa.fhlen929/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmecomonline%2F1000195083%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmecomonline%2Fi%2F10163835%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,190",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/onekose-serum-shield.jpg#purchase=ceramide-care-meihin-11": {
+      "id": "ceramide-care-meihin-11",
+      "brand": "ONE BY KOSÉ",
+      "name": "セラム シールド",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/onekose-serum-shield.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0C6LSY9SF/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ujwta.fhlemaf2.g00ujwta.fhlen6b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeavenue%2F4971710565065-free%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmeavenue%2Fi%2F10000922%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥5,940",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/ineuly-grow-serum.jpg#purchase=ceramide-care-meihin-12": {
+      "id": "ceramide-care-meihin-12",
+      "brand": "ineuly",
+      "name": "グロウセラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50g",
+          "detail": "50g",
+          "image": "/images/products/ineuly-grow-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.ineuly-product.com/view/item/000000000002",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff373869-utazu%2F58030944%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥6,820",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "curel-face-cream-three-comparison": {
+    "/images/products/curel-moisture-official.jpg#purchase=curel-face-cream-three-comparison-01": {
+      "id": "curel-face-cream-three-comparison-01",
+      "brand": "キュレル",
+      "name": "潤浸保湿 フェイスクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/curel-moisture-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa002256000016%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "amazon": "https://www.amazon.co.jp/dp/B001JF0MRG/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥2,970",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-brightening-official.jpg#purchase=curel-face-cream-three-comparison-02": {
+      "id": "curel-face-cream-three-comparison-02",
+      "brand": "キュレル",
+      "name": "シミ・ソバカス予防ケア フェイスクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/curel-brightening-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa001256000575%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301238818/",
+          "reference": "¥3,080",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B00260UKYS/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/products/curel-aging-official.jpg#purchase=curel-face-cream-three-comparison-03": {
+      "id": "curel-face-cream-three-comparison-03",
+      "brand": "キュレル",
+      "name": "エイジングケアシリーズ フェイスクリーム（とてもしっとり）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/curel-aging-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnitirakuya%2F4901301334534%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334534/",
+          "reference": "¥3,080",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0759HJDJX/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    }
+  },
+  "drugstore-lotion-under-2000-8": {
+    "/images/products/chifure-ta-lotion.jpg#purchase=drugstore-lotion-under-2000-8-01": {
+      "id": "drugstore-lotion-under-2000-8-01",
+      "brand": "ちふれ",
+      "name": "美白化粧水 TA",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 180mL",
+          "detail": "180mL・本体",
+          "image": "/images/products/chifure-ta-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,100",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2984/",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "詰替 150mL",
+          "detail": "150mL・詰替用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-chifure-refill.jpg",
+          "imageCredit": "出典：ちふれ公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0C847HY9Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4974972298511%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2985/"
+        }
+      ]
+    },
+    "/images/products/sofina-basic-turbo-lotion.jpg#purchase=drugstore-lotion-under-2000-8-02": {
+      "id": "drugstore-lotion-under-2000-8-02",
+      "brand": "SOFINA BASIC+",
+      "name": "うるおいターボ化粧水",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/products/sofina-basic-turbo-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10185949%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,430",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6W2Y5ZR/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "レフィル 150mL",
+          "detail": "レフィル 150mL",
+          "image": "/images/products/sofina-basic-turbo-lotion.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6W8H9NX/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認"
+        },
+        {
+          "label": "BIG 320mL",
+          "detail": "BIG 320mL",
+          "image": "/images/products/sofina-basic-turbo-lotion.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6WDJX8C/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認"
+        }
+      ]
+    },
+    "/images/products/ihada-yakuyo-uruoi-lotion.jpg#purchase=drugstore-lotion-under-2000-8-03": {
+      "id": "drugstore-lotion-under-2000-8-03",
+      "brand": "イハダ",
+      "name": "薬用うるおいローション（しっとり）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/ihada-yakuyo-uruoi-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978261238%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0GFCT37C2/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/products/hadalabo-gokujun-hari-lotion.jpg#purchase=drugstore-lotion-under-2000-8-04": {
+      "id": "drugstore-lotion-under-2000-8-04",
+      "brand": "肌ラボ",
+      "name": "極潤 薬用ハリ化粧水",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 170mL",
+          "detail": "170mL・本体",
+          "image": "/images/products/hadalabo-gokujun-hari-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,221",
+          "official": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujun-aging/171255.html",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "詰替 170mL",
+          "detail": "170mL・つめかえ用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-hadalabo-refill.jpg",
+          "imageCredit": "出典：ロート製薬公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6HR8FZK/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4987241171262%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://jp.rohto.com/hadalabo/aging-lotion/"
+        },
+        {
+          "label": "詰替 2個セット",
+          "detail": "170mL×2個＋サシェット",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-hadalabo-refill.jpg",
+          "imageCredit": "詰替2個のイメージ（サシェットは購入先で確認）",
+          "amazon": "https://www.amazon.co.jp/dp/B0C657NXHD/ref=nosim?tag=yyy0410mmm-22",
+          "official": "https://jp.rohto.com/hadalabo/aging-lotion/",
+          "quantity": 2
+        }
+      ]
+    },
+    "/images/products/aqualabel-treatment-lotion-moist-smooth.jpg#purchase=drugstore-lotion-under-2000-8-05": {
+      "id": "drugstore-lotion-under-2000-8-05",
+      "brand": "アクアレーベル",
+      "name": "トリートメントローション（モイストスムース）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/aqualabel-treatment-lotion-moist-smooth.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusurinofukutaro%2F10181419%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    },
+    "/images/products/aqualabel-treatment-lotion-brightening.jpg#purchase=drugstore-lotion-under-2000-8-06": {
+      "id": "drugstore-lotion-under-2000-8-06",
+      "brand": "アクアレーベル",
+      "name": "トリートメントローション（ブライトニング）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/aqualabel-treatment-lotion-brightening.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CSSWS9TP/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978180119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11254126%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥1,430",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/melano-cc-lotion-current.jpg#purchase=drugstore-lotion-under-2000-8-07": {
+      "id": "drugstore-lotion-under-2000-8-07",
+      "brand": "メラノCC",
+      "name": "薬用しみ対策 美白化粧水",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/melano-cc-lotion-current.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FDQCZJ8G/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241198900%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11351027%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥990",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/urutank-uruoi-nyuekisui.jpg#purchase=drugstore-lotion-under-2000-8-08": {
+      "id": "drugstore-lotion-under-2000-8-08",
+      "brand": "ウルタンク",
+      "name": "うるおい乳液水",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "250mL",
+          "detail": "250mL",
+          "image": "/images/products/urutank-uruoi-nyuekisui.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710645446%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0HC234K1F/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    }
+  },
+  "dry-skin-cleansing-7": {
+    "/images/dry-skin-cleansing-7-01.jpg#purchase=dry-skin-cleansing-7-01": {
+      "id": "dry-skin-cleansing-7-01",
+      "brand": "ジョンソン",
+      "name": "ベビーオイル 無香料",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "300mL・おまけ付",
+          "detail": "300mL・おまけ付",
+          "image": "/images/dry-skin-cleansing-7-01.jpg#square=149,343,640,960,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df595.2b7ebe0c.280df596.b4c8bd3c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fladydrug%2F4901730075404%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.johnsonsbaby.jp/oil/johnsons-baby-oil-unscented",
+          "reference": "¥900",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B07HKS5SH7/ref=nosim?tag=yyy0410mmm-22",
+          "note": "Amazon掲載品は付属品付き"
+        }
+      ]
+    },
+    "/images/dry-skin-cleansing-7-02.jpg#purchase=dry-skin-cleansing-7-02": {
+      "id": "dry-skin-cleansing-7-02",
+      "brand": "ビフェスタ",
+      "name": "ミセラーアイメイクアップリムーバー",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "145mL",
+          "detail": "145mL",
+          "image": "/images/dry-skin-cleansing-7-02.jpg#square=105,305,700,960,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/2c9b55ec.133d6de7.2c9b55ed.4f4923fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4902806314946%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.mandom.co.jp/products/detail.html?id=013131",
+          "reference": "¥836",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/dry-skin-cleansing-7-03.jpg#purchase=dry-skin-cleansing-7-03": {
+      "id": "dry-skin-cleansing-7-03",
+      "brand": "ミノン",
+      "name": "アミノモイスト エッセンス クレンジングオイル",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL・サンプル付",
+          "detail": "120mL・サンプル付",
+          "image": "/images/dry-skin-cleansing-7-03.jpg#square=157,333,580,960,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4987107677228%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.daiichisankyo-hc.co.jp/content/000142176.pdf",
+          "reference": "¥1,870",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0H62HC1ND/ref=nosim?tag=yyy0410mmm-22",
+          "note": "Amazon掲載品は付属品付き"
+        }
+      ]
+    },
+    "/images/dry-skin-cleansing-7-04.jpg#purchase=dry-skin-cleansing-7-04": {
+      "id": "dry-skin-cleansing-7-04",
+      "brand": "オルビス",
+      "name": "ザ クレンジング オイル",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/dry-skin-cleansing-7-04.jpg#square=139,322,620,960,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/373d6002.128cad32.373d6003.401ff5a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forbis-shop%2Fo0087%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://corp.orbis.co.jp/wp-content/uploads/2025/05/20250515_cleansingoil.pdf",
+          "reference": "¥2,200",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0F785ZK2M/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "詰替 110mL",
+          "detail": "詰替 110mL",
+          "image": "/images/dry-skin-cleansing-7-04.jpg#square=139,322,620,960,1280",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0F76TLP2H/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://corp.orbis.co.jp/wp-content/uploads/2025/05/20250515_cleansingoil.pdf"
+        }
+      ]
+    },
+    "/images/dry-skin-cleansing-7-05.jpg#purchase=dry-skin-cleansing-7-05": {
+      "id": "dry-skin-cleansing-7-05",
+      "brand": "ビオレ",
+      "name": "ザ クレンズ オイルミストメイク落とし",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/dry-skin-cleansing-7-05.jpg#square=184,316,580,960,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301447876%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao.com/jp/newsroom/news/release/2025/20250303-001/",
+          "reference": "¥1,790",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0DTYCF1KX/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/dry-skin-cleansing-7-06.jpg#purchase=dry-skin-cleansing-7-06": {
+      "id": "dry-skin-cleansing-7-06",
+      "brand": "ファンケル",
+      "name": "マイルドクレンジング オイル",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/dry-skin-cleansing-7-06.jpg#square=158,296,590,960,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4908049688790%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.fancl.jp/news/20250095/pdf/20251204_maiukre.pdf",
+          "reference": "¥1,980",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0GK5RBK1W/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/dry-skin-cleansing-7-07.jpg#purchase=dry-skin-cleansing-7-07": {
+      "id": "dry-skin-cleansing-7-07",
+      "brand": "カルテHD",
+      "name": "モイスチュア クレンジング オイルジェル",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "130g",
+          "detail": "130g",
+          "image": "/images/dry-skin-cleansing-7-07.jpg#square=0,0,1280,1280,1280",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/27dc5d25.20fbf0c3.27dc5d26.b63ce9f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10153357%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://carte-beauty.com/site/g/gPHCL/",
+          "reference": "¥1,320",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0BN4ZZJGF/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    }
+  },
+  "elixir-day-care-revolution-comparison": {
+    "/images/elixir-ba.jpg#purchase=elixir-day-care-revolution-comparison-01": {
+      "id": "elixir-day-care-revolution-comparison-01",
+      "brand": "エリクシール",
+      "name": "デーケアレボリューション ba",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "35mL",
+          "detail": "35mL",
+          "image": "/images/elixir-ba.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/3PRnnPk",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978207649%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,410",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/elixir-brightening.jpg#purchase=elixir-day-care-revolution-comparison-02": {
+      "id": "elixir-day-care-revolution-comparison-02",
+      "brand": "エリクシール",
+      "name": "デーケアレボリューション ブライトニング ba",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "35mL",
+          "detail": "35mL",
+          "image": "/images/elixir-brightening.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/43AsiqZ",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978207656%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,740",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/elixir-toneup-pink.jpg#purchase=elixir-day-care-revolution-comparison-03": {
+      "id": "elixir-day-care-revolution-comparison-03",
+      "brand": "エリクシール",
+      "name": "デーケアレボリューション トーンアップ ピンク",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "35g",
+          "detail": "35g",
+          "image": "/images/elixir-toneup-pink.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4a3xpnh",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978195939%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,410",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/elixir-toneup-beige.jpg#purchase=elixir-day-care-revolution-comparison-04": {
+      "id": "elixir-day-care-revolution-comparison-04",
+      "brand": "エリクシール",
+      "name": "デーケアレボリューション トーンアップ ベージュ",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "35g",
+          "detail": "35g",
+          "image": "/images/elixir-toneup-beige.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4ve0QLv",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978265755%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,740",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "eyecream-7-by-concern": {
+    "/images/products/elixir-retinopower-wrinkle-cream-ba.jpg#purchase=eyecream-7-by-concern-01": {
+      "id": "eyecream-7-by-concern-01",
+      "brand": "エリクシール",
+      "name": "シュペリエル レチノパワー リンクルクリーム ba",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "15g",
+          "detail": "15g",
+          "image": "/images/products/elixir-retinopower-wrinkle-cream-ba.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FJXTTPPZ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978214906%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥6,600",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "L 22g",
+          "detail": "L 22g",
+          "image": "/images/products/elixir-retinopower-wrinkle-cream-ba.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FJXTTPPZ/ref=nosim?tag=yyy0410mmm-22",
+          "note": "楽天では22gを選択",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F406683%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "S＋Vクリーム5g",
+          "detail": "S＋Vクリーム5g",
+          "image": "/images/products/elixir-retinopower-wrinkle-cream-ba.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GCM62HFM/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認"
+        }
+      ]
+    },
+    "/images/products/tvert-retinoshot-01.jpg#purchase=eyecream-7-by-concern-02": {
+      "id": "eyecream-7-by-concern-02",
+      "brand": "トゥヴェール",
+      "name": "レチノショット 0.1",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30g",
+          "detail": "30g",
+          "image": "/images/products/tvert-retinoshot-01.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B09RQVN1VL/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F350%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,980",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/riceforce-wrinkle-ball-serum.jpg#purchase=eyecream-7-by-concern-03": {
+      "id": "eyecream-7-by-concern-03",
+      "brand": "ライスフォース",
+      "name": "リンクルボールセラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "17g",
+          "detail": "17g",
+          "image": "/images/products/riceforce-wrinkle-ball-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D31B5CZ3/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Friceforce%2Fr0516%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥8,800",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-moistrepair-eyecream.jpg#purchase=eyecream-7-by-concern-04": {
+      "id": "eyecream-7-by-concern-04",
+      "brand": "キュレル",
+      "name": "潤浸保湿 モイストリペア アイクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "25g",
+          "detail": "25g",
+          "image": "/images/products/curel-moistrepair-eyecream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B08KTKGKHT/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00tiz0a.fhlemf8f.g00tiz0a.fhlenedd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanaxhanadrug%2F4901301382528%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanaxhanadrug%2Fi%2F10025241%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,080",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/astalift-serum-wrinkle-repair-am.jpg#purchase=eyecream-7-by-concern-05": {
+      "id": "eyecream-7-by-concern-05",
+      "brand": "アスタリフト",
+      "name": "ザ セラム リンクルリペア 朝用",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "5g",
+          "detail": "5g",
+          "image": "/images/products/astalift-serum-wrinkle-repair-am.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0B8812RGB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujifilm-h%2F16726591%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥4,697",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/lrp-mela-b3-eye-cream.jpg#purchase=eyecream-7-by-concern-06": {
+      "id": "eyecream-7-by-concern-06",
+      "brand": "ラ ロッシュ ポゼ",
+      "name": "メラ B3 アイクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "15mL",
+          "detail": "15mL",
+          "image": "/images/products/lrp-mela-b3-eye-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GZVK25XS/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2F3337875941433%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥6,380",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/chifure-brightening-cream-ta-na.jpg#purchase=eyecream-7-by-concern-07": {
+      "id": "eyecream-7-by-concern-07",
+      "brand": "ちふれ",
+      "name": "薬用 美白クリーム TA＆NA",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "20g",
+          "detail": "20g",
+          "image": "/images/products/chifure-brightening-cream-ta-na.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GH1T3ZLZ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4974972810911%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,090",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "facewash-7-not-too-clean": {
+    "/images/products/lagom-gel-to-water-cleanser.jpg#purchase=facewash-7-not-too-clean-01": {
+      "id": "facewash-7-not-too-clean-01",
+      "brand": "LAGOM",
+      "name": "ジェルトゥウォーター クレンザー",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "220mL",
+          "detail": "220mL",
+          "image": "/images/products/lagom-gel-to-water-cleanser.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GKNQZD7Y/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flagom-store%2Flg10115%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,310",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/hadalabo-gokujun-foaming-wash.jpg#purchase=facewash-7-not-too-clean-02": {
+      "id": "facewash-7-not-too-clean-02",
+      "brand": "肌ラボ",
+      "name": "極潤ヒアルロン泡洗顔",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/products/hadalabo-gokujun-foaming-wash.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FLWG9JZB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241199556%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥660",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/minon-aminomoist-wash-whip.jpg#purchase=facewash-7-not-too-clean-03": {
+      "id": "facewash-7-not-too-clean-03",
+      "brand": "ミノン",
+      "name": "アミノモイスト ジェントルウォッシュ ホイップ",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "150mL",
+          "detail": "150mL",
+          "image": "/images/products/minon-aminomoist-wash-whip.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B00SAS14UO/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpupuhima%2Fh4987107670236%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/fancl-yawahada-milk-wash.jpg#purchase=facewash-7-not-too-clean-04": {
+      "id": "facewash-7-not-too-clean-04",
+      "brand": "ファンケル",
+      "name": "やわ肌ミルク洗顔",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/products/fancl-yawahada-milk-wash.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DFVNCFHS/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2Fmilkwash%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-foam-gel-wash.jpg#purchase=facewash-7-not-too-clean-05": {
+      "id": "facewash-7-not-too-clean-05",
+      "brand": "キュレル",
+      "name": "潤浸保湿 泡ジェル洗顔料",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "200g",
+          "detail": "200g",
+          "image": "/images/products/curel-foam-gel-wash.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FNBQYXTB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301458964%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,090",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/sofina-ip-micro-mousse-wash.jpg#purchase=facewash-7-not-too-clean-06": {
+      "id": "facewash-7-not-too-clean-06",
+      "brand": "ソフィーナ iP",
+      "name": "マイクロ泡セラム洗顔料",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "160g",
+          "detail": "160g",
+          "image": "/images/products/sofina-ip-micro-mousse-wash.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GRTXH13T/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301463968%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,520",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/biore-theface-deepmoist.jpg#purchase=facewash-7-not-too-clean-07": {
+      "id": "facewash-7-not-too-clean-07",
+      "brand": "ビオレ",
+      "name": "ザ フェイス 泡洗顔料 ディープモイスト",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "200mL",
+          "detail": "200mL",
+          "image": "/images/products/biore-theface-deepmoist.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B09R9XTJ97/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenkoex%2F1159-4901301408372%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥800",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/ineuly-skincare-wash.jpg#purchase=facewash-7-not-too-clean-08": {
+      "id": "facewash-7-not-too-clean-08",
+      "brand": "イニューリィ",
+      "name": "スキンケアウォッシュ",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "100g",
+          "detail": "100g",
+          "image": "/images/products/ineuly-skincare-wash.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.ineuly-product.com/view/item/000000000001",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff373869-utazu%2F58030943%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,640",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "ihada-kansosan-night-pack-comparison": {
+    "/images/products/ihada-night-official.jpg#purchase=ihada-kansosan-night-pack-comparison-01": {
+      "id": "ihada-kansosan-night-pack-comparison-01",
+      "brand": "イハダ",
+      "name": "薬用ナイトパック",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "70g",
+          "detail": "70g",
+          "image": "/images/products/ihada-night-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978204761%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11241719%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "official": "https://www.shiseido.co.jp/ihada/products/skincare-night-balm.html",
+          "amazon": "https://www.amazon.co.jp/dp/B0CW1KVTKV/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥1,980",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/kansosan-night-official.jpg#purchase=ihada-kansosan-night-pack-comparison-02": {
+      "id": "ihada-kansosan-night-pack-comparison-02",
+      "brand": "乾燥さん",
+      "name": "薬用ナイトケアパック",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "70g",
+          "detail": "70g",
+          "image": "/images/products/kansosan-night-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/44cf2d74.19a7b4ca.44cf2d75.48f39d55/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbcl-official%2F1175311150-01432%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "official": "https://www.bcl-brand.jp/shop/g/g01432",
+          "amazon": "https://amzn.to/3Qgut09",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "melano-cc-lotion-essence-order": {
+    "/images/products/melano-cc-lotion-current.jpg#purchase=melano-cc-lotion-essence-order-01": {
+      "id": "melano-cc-lotion-essence-order-01",
+      "brand": "メラノCC",
+      "name": "薬用しみ対策 美白化粧水",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/melano-cc-lotion-current.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/3RQ5u4c",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241198900%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥990",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/IMG_2787.jpg#purchase=melano-cc-lotion-essence-order-02": {
+      "id": "melano-cc-lotion-essence-order-02",
+      "brand": "メラノCC",
+      "name": "薬用しみ 集中対策 プレミアム美容液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "20mL",
+          "detail": "20mL",
+          "image": "/images/IMG_2787.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0BCVS9ZV5?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241168583%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,628",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "midprice-drugstore-lotion-10": {
+    "/images/products/midprice-drugstore-lotion-10-01-official.png#purchase=midprice-drugstore-lotion-10-01": {
+      "id": "midprice-drugstore-lotion-10-01",
+      "brand": "ONE BY KOSÉ",
+      "name": "セラムヴェール ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-01-official.png",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710599923%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10048195%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUSG/",
+          "amazon": "https://www.amazon.co.jp/dp/B0FBVBXMYK/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,300",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-02-official.png#purchase=midprice-drugstore-lotion-10-02": {
+      "id": "midprice-drugstore-lotion-10-02",
+      "brand": "ONE BY KOSÉ",
+      "name": "ザ リンクレス ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-02-official.png",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710643978%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUUA/",
+          "amazon": "https://www.amazon.co.jp/dp/B0H3K8TPHG/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,960",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-03-official.jpg#purchase=midprice-drugstore-lotion-10-03": {
+      "id": "midprice-drugstore-lotion-10-03",
+      "brand": "エリクシール",
+      "name": "リフトモイスト ローション ba",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-03-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F22714%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/sw/omiseplus/auth/SWFG072050.seam?shohin_pl_c_cd=H75002",
+          "amazon": "https://www.amazon.co.jp/dp/B0FFSL4KJZ/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,410",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-04-official.jpg#purchase=midprice-drugstore-lotion-10-04": {
+      "id": "midprice-drugstore-lotion-10-04",
+      "brand": "エリクシール",
+      "name": "ブライトニング ローション ca",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "しっとり 170mL",
+          "detail": "しっとり 170mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-04-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/omiseplus/auth/SWFG072050.seam?shohin_pl_c_cd=H89902",
+          "reference": "¥3,740",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0GC32QYJX/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsyouwa%2Fsew0051-rich%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "みずみずしい 170mL",
+          "detail": "みずみずしい 170mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-04-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GC4D2RCP/ref=nosim?tag=yyy0410mmm-22",
+          "note": "楽天ではみずみずしいタイプを選択",
+          "official": "https://www.shiseido.co.jp/sw/omiseplus/auth/SWFG072050.seam?shohin_pl_c_cd=H89902",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F406686%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-05-official.jpg#purchase=midprice-drugstore-lotion-10-05": {
+      "id": "midprice-drugstore-lotion-10-05",
+      "brand": "エリクシール",
+      "name": "リフトモイスト ローション マスク級高保湿 ca",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-05-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/omiseplus/auth/SWFG072050.seam?shohin_pl_c_cd=J10502",
+          "reference": "¥3,630",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0HJCV61L3/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978281892%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "詰替 150mL",
+          "detail": "詰替 150mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-05-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0HJCD9YQN/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/omiseplus/auth/SWFG072050.seam?shohin_pl_c_cd=J10502",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F29907-1%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-06-official.webp#purchase=midprice-drugstore-lotion-10-06": {
+      "id": "midprice-drugstore-lotion-10-06",
+      "brand": "ソフィーナ iP",
+      "name": "角層トリートメント 基礎化粧液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-06-official.webp",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301422941%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10033789%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301422941/",
+          "amazon": "https://www.amazon.co.jp/dp/B0CGXDVN78/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥2,640",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-07-official.jpg#purchase=midprice-drugstore-lotion-10-07": {
+      "id": "midprice-drugstore-lotion-10-07",
+      "brand": "ソフィーナ iP",
+      "name": "薬用 角層トリートメント 深層化粧液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-07-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301472762%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301472762/",
+          "amazon": "https://www.amazon.co.jp/dp/B0HGFCJS85/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,520",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-08-official.jpg#purchase=midprice-drugstore-lotion-10-08": {
+      "id": "midprice-drugstore-lotion-10-08",
+      "brand": "オルビスユー",
+      "name": "ドット エッセンスローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-08-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00txe1a.fhlem3ea.g00txe1a.fhlend85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forbis-shop%2Fo0099%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Forbis-shop%2Fi%2F10000872%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "official": "https://www.orbis.co.jp/small/11010752/",
+          "amazon": "https://www.amazon.co.jp/dp/B0CDZNH4GV/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,630",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-09-official.jpg#purchase=midprice-drugstore-lotion-10-09": {
+      "id": "midprice-drugstore-lotion-10-09",
+      "brand": "d プログラム",
+      "name": "バイタライジング＆クリア ローション EX",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "125mL",
+          "detail": "125mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-09-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ss0ea.fhlem7ea.g00ss0ea.fhlen774/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F23148-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsuya-cosme%2Fi%2F10009932%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "official": "https://www.shiseido.co.jp/sw/omiseplus/auth/SWFG072050.seam?shohin_pl_c_cd=H81102",
+          "amazon": "https://www.amazon.co.jp/dp/B07V52BLJ6/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥4,180",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-drugstore-lotion-10-10-official.webp#purchase=midprice-drugstore-lotion-10-10": {
+      "id": "midprice-drugstore-lotion-10-10",
+      "brand": "ラ ロッシュ ポゼ",
+      "name": "エファクラ オイル＆ポア コレクト ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "150mL",
+          "detail": "150mL",
+          "image": "/images/products/midprice-drugstore-lotion-10-10-official.webp",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.laroche-posay.jp/product/skincare/lotion/effaclar-oil-and-pores-correct-lotion/LRPJP-EFF-020.html",
+          "reference": "¥4,290",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0GZ6LF87M/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2F6941594586454%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    }
+  },
+  "midprice-skincare-brand-guide": {
+    "/images/products/midprice-skincare-brand-guide-obagi-c10-official.jpg#purchase=midprice-skincare-brand-guide-01": {
+      "id": "midprice-skincare-brand-guide-01",
+      "brand": "オバジ",
+      "name": "C10セラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "12mL",
+          "detail": "12mL",
+          "image": "/images/products/midprice-skincare-brand-guide-obagi-c10-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shop.rohto.co.jp/category/skincare/obagi/obagi-c/199938.html",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241199938%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11410028%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥4,400",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0GCCF24T1/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-obagi-c25-official.jpg#purchase=midprice-skincare-brand-guide-02": {
+      "id": "midprice-skincare-brand-guide-02",
+      "brand": "オバジ",
+      "name": "C25セラム ネオ",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "12mL",
+          "detail": "12mL",
+          "image": "/images/products/midprice-skincare-brand-guide-obagi-c25-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shop.rohto.co.jp/category/skincare/obagi/obagi-c/199891.html",
+          "amazon": "https://www.amazon.co.jp/dp/B0GCCN779M/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4987241199891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10054568%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥11,000",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-haku-serum-official.jpg#purchase=midprice-skincare-brand-guide-03": {
+      "id": "midprice-skincare-brand-guide-03",
+      "brand": "HAKU",
+      "name": "メラノフォーカス IV",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "45g",
+          "detail": "45g",
+          "image": "/images/products/midprice-skincare-brand-guide-haku-serum-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html?sweb_shohin_cd=4909978224479",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978224479%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥11,000",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0DRP7V4PJ/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "レフィル 45g",
+          "detail": "レフィル 45g",
+          "image": "/images/products/midprice-skincare-brand-guide-haku-serum-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DRP8K9T3/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html?sweb_shohin_cd=4909978224479",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978224486%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "本体＋6g",
+          "detail": "本体＋6g",
+          "image": "/images/products/midprice-skincare-brand-guide-haku-serum-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0F4D25XBW/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html?sweb_shohin_cd=4909978224479"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-haku-night-official.jpg#purchase=midprice-skincare-brand-guide-04": {
+      "id": "midprice-skincare-brand-guide-04",
+      "brand": "HAKU",
+      "name": "薬用 美白ナイトクリームマスク",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "75g",
+          "detail": "75g",
+          "image": "/images/products/midprice-skincare-brand-guide-haku-night-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J02001.html",
+          "amazon": "https://www.amazon.co.jp/dp/B0H4T6MCG4/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282035%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥9,350",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-haku-uv-official.jpg#purchase=midprice-skincare-brand-guide-05": {
+      "id": "midprice-skincare-brand-guide-05",
+      "brand": "HAKU",
+      "name": "デイブライトニングUV",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "45mL",
+          "detail": "45mL",
+          "image": "/images/products/midprice-skincare-brand-guide-haku-uv-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H20701.html?online_shohin_ctlg_kbn=1&shohin_pl_c_cd=H20701",
+          "reference": "¥5,280",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0CV7S3RTF/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978188276%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "45mL＋美容液6g",
+          "detail": "45mL＋美容液6g",
+          "image": "/images/products/midprice-skincare-brand-guide-haku-uv-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0D8HRKRKW/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H20701.html?online_shohin_ctlg_kbn=1&shohin_pl_c_cd=H20701"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-lrp-peel-official.jpg#purchase=midprice-skincare-brand-guide-06": {
+      "id": "midprice-skincare-brand-guide-06",
+      "brand": "ラ ロッシュ ポゼ",
+      "name": "エファクラ ピールケア セラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/products/midprice-skincare-brand-guide-lrp-peel-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.laroche-posay.jp/product/skincare/serum/effaclar-peelcare-serum/3337875735698.html",
+          "amazon": "https://www.amazon.co.jp/dp/B09SX9DN4T?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00348%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥5,390",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-lrp-cica-official.jpg#purchase=midprice-skincare-brand-guide-07": {
+      "id": "midprice-skincare-brand-guide-07",
+      "brand": "ラ ロッシュ ポゼ",
+      "name": "シカプラスト リペアクリーム B5+",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40mL",
+          "detail": "40mL",
+          "image": "/images/products/midprice-skincare-brand-guide-lrp-cica-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.laroche-posay.jp/product/skincare/moisturizer/cicaplast-baume-b5/LRPJP-CIC-001.html?dwvar_LRPJP-CIC-001_size=40mL",
+          "reference": "¥3,190",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00360%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "amazon": "https://www.amazon.co.jp/dp/B0CSS3MC3J/ref=nosim?tag=yyy0410mmm-22"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-elixir-lotion-official.jpg#purchase=midprice-skincare-brand-guide-08": {
+      "id": "midprice-skincare-brand-guide-08",
+      "brand": "エリクシール",
+      "name": "リフトモイスト ローション マスク級高保湿 ca",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "170mL",
+          "detail": "170mL",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-lotion-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J10502.html?sweb_shohin_cd=4909978281892",
+          "reference": "¥3,630",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0HJCV61L3/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978281892%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "詰替 150mL",
+          "detail": "詰替 150mL",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-lotion-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0HJCD9YQN/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J10502.html?sweb_shohin_cd=4909978281892",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F29907-1%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-elixir-milk-official.jpg#purchase=midprice-skincare-brand-guide-09": {
+      "id": "midprice-skincare-brand-guide-09",
+      "brand": "エリクシール",
+      "name": "ブライトニング エマルジョン しっとりタイプ ca",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "130mL",
+          "detail": "130mL",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-milk-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/elixir/promotion/brightening-lotion-emulsion/",
+          "reference": "¥4,400",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0GC2WYBQG/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fehac%2F4909978229788%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "レフィル 110mL",
+          "detail": "レフィル 110mL",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-milk-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GC47MV36/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/elixir/promotion/brightening-lotion-emulsion/",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4909978230210%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "130mL＋化粧水18mL",
+          "detail": "130mL＋化粧水18mL",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-milk-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GJD3QRS3/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/elixir/promotion/brightening-lotion-emulsion/"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-elixir-retinol-official.jpg#purchase=midprice-skincare-brand-guide-10": {
+      "id": "midprice-skincare-brand-guide-10",
+      "brand": "エリクシール",
+      "name": "レチノパワー リンクルクリーム ba S",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "S 15g",
+          "detail": "S 15g",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-retinol-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H76903.html",
+          "reference": "¥6,600",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0FJXSZTSY/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978214906%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "L 22g",
+          "detail": "L 22g",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-retinol-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FJXTTPPZ/ref=nosim?tag=yyy0410mmm-22",
+          "note": "楽天では22gを選択",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H76903.html",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F406683%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+        },
+        {
+          "label": "S＋Vクリーム5g",
+          "detail": "S＋Vクリーム5g",
+          "image": "/images/products/midprice-skincare-brand-guide-elixir-retinol-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GCM62HFM/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/H76903.html"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-sofina-foam-official.jpg#purchase=midprice-skincare-brand-guide-11": {
+      "id": "midprice-skincare-brand-guide-11",
+      "brand": "ソフィーナ iP",
+      "name": "薬用 シワ改善 泡セラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "90g",
+          "detail": "90g",
+          "image": "/images/products/midprice-skincare-brand-guide-sofina-foam-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301416483/",
+          "amazon": "https://www.amazon.co.jp/dp/B0CVRYM4QW/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301416483%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11268536%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥6,380",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-sofina-toning-official.jpg#purchase=midprice-skincare-brand-guide-12": {
+      "id": "midprice-skincare-brand-guide-12",
+      "brand": "ソフィーナ iP",
+      "name": "薬用 角層トーニングセラム",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/products/midprice-skincare-brand-guide-sofina-toning-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301460264/",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301460264%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11360658%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥6,600",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "amazon": "https://www.amazon.co.jp/dp/B0FRZ3RQ9F/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "レフィル",
+          "detail": "レフィル",
+          "image": "/images/products/midprice-skincare-brand-guide-sofina-toning-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GK6Y3M9H/ref=nosim?tag=yyy0410mmm-22",
+          "note": "形態・セット内容は販売ページで確認",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301460264/"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-sofina-cream-official.jpg#purchase=midprice-skincare-brand-guide-13": {
+      "id": "midprice-skincare-brand-guide-13",
+      "brand": "ソフィーナ iP",
+      "name": "ゴールデンタイムリペア 深夜浸透クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "55g",
+          "detail": "55g",
+          "image": "/images/products/midprice-skincare-brand-guide-sofina-cream-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301446466/",
+          "amazon": "https://www.amazon.co.jp/dp/B0DH4Q5YHM/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qawwa.fhlem690.g00qawwa.fhlen929/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmecomonline%2F1000195083%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmecomonline%2Fi%2F10163835%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,190",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-kose-peel-official.jpg#purchase=midprice-skincare-brand-guide-14": {
+      "id": "midprice-skincare-brand-guide-14",
+      "brand": "ONE BY KOSÉ",
+      "name": "クリアピール セラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/products/midprice-skincare-brand-guide-kose-peel-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUPD/",
+          "amazon": "https://www.amazon.co.jp/dp/B0CX5CVDKZ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00uh2za.fhlem212.g00uh2za.fhlend83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautyeveryday%2F4971710576641%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeautyeveryday%2Fi%2F10000414%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥4,070",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-kose-lotion-official.jpg#purchase=midprice-skincare-brand-guide-15": {
+      "id": "midprice-skincare-brand-guide-15",
+      "brand": "ONE BY KOSÉ",
+      "name": "セラムヴェール ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/midprice-skincare-brand-guide-kose-lotion-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUSG/",
+          "amazon": "https://www.amazon.co.jp/dp/B0FBVBXMYK/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710599923%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10048195%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,300",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg#purchase=midprice-skincare-brand-guide-16": {
+      "id": "midprice-skincare-brand-guide-16",
+      "brand": "ONE BY KOSÉ",
+      "name": "メラノショット P",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 40mL",
+          "detail": "40mL・本体",
+          "image": "/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMSYC/",
+          "reference": "¥6,270",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710622164%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "amazon": "https://www.amazon.co.jp/dp/B0FZYPSY1Z/ref=nosim?tag=yyy0410mmm-22"
+        },
+        {
+          "label": "付けかえ 40mL",
+          "detail": "付けかえ 40mL",
+          "image": "/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FZYCC1M9/ref=nosim?tag=yyy0410mmm-22",
+          "note": "セット・形態は販売ページで確認"
+        },
+        {
+          "label": "付けかえ 65mL",
+          "detail": "付けかえ 65mL",
+          "image": "/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FZYJG63K/ref=nosim?tag=yyy0410mmm-22",
+          "note": "セット・形態は販売ページで確認"
+        },
+        {
+          "label": "限定キット 40mL",
+          "detail": "限定キット 40mL",
+          "image": "/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg",
+          "imageCredit": "画像：本体の参考画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GN26V5F7/ref=nosim?tag=yyy0410mmm-22",
+          "note": "セット・形態は販売ページで確認"
+        }
+      ]
+    }
+  },
+  "new-creams-2026-7": {
+    "/images/products/aqualabel-gelcream-ex-golden.jpg#purchase=new-creams-2026-7-01": {
+      "id": "new-creams-2026-7-01",
+      "brand": "アクアレーベル",
+      "name": "スペシャルジェルクリーム EX（ゴールデンリペア）",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 90g",
+          "detail": "90g・本体",
+          "image": "/images/products/aqualabel-gelcream-ex-golden.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,958",
+          "official": "https://www.shiseido.co.jp/aqua/gelcream/goldenrepair/",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "詰替 81g",
+          "detail": "81g・つめかえ用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-gold-refill.jpg",
+          "imageCredit": "出典：資生堂公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0HD6WQLGB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978282660%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,705",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J07401.html"
+        },
+        {
+          "label": "増量 108g",
+          "detail": "108g・数量限定の増量版",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-gold-large.jpg",
+          "imageCredit": "出典：資生堂公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0HM6KYBXJ/ref=nosim?tag=yyy0410mmm-22",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J13501.html"
+        }
+      ]
+    },
+    "/images/products/carte-hd-moisture-gel.jpg#purchase=new-creams-2026-7-02": {
+      "id": "new-creams-2026-7-02",
+      "brand": "カルテHD",
+      "name": "リンクル＆ホワイトケア モイスチュアゲル",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "100g",
+          "detail": "100g",
+          "image": "/images/products/carte-hd-moisture-gel.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6JDZCK8/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710645170%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,520",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/dprogram-skinrepair-cream-ex.jpg#purchase=new-creams-2026-7-03": {
+      "id": "new-creams-2026-7-03",
+      "brand": "d プログラム",
+      "name": "スキンリペアクリーム EX",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "45g",
+          "detail": "45g",
+          "image": "/images/products/dprogram-skinrepair-cream-ex.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0HJCP7T8T/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4514254232491%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,960",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/haku-nightcreammask.jpg#purchase=new-creams-2026-7-04": {
+      "id": "new-creams-2026-7-04",
+      "brand": "HAKU",
+      "name": "薬用 美白ナイトクリームマスク",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "75g",
+          "detail": "75g",
+          "image": "/images/products/haku-nightcreammask.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H4T6MCG4/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282035%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥9,350",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/dew-tantan-wrinkle.jpg#purchase=new-creams-2026-7-05": {
+      "id": "new-creams-2026-7-05",
+      "brand": "DEW",
+      "name": "タンタンリンクルクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "55g",
+          "detail": "55g",
+          "image": "/images/products/dew-tantan-wrinkle.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H5TV7CGJ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F407162%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥7,480",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/elixir-total-v-firming-ca.jpg#purchase=new-creams-2026-7-06": {
+      "id": "new-creams-2026-7-06",
+      "brand": "エリクシール",
+      "name": "トータルV ファーミングクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50g",
+          "detail": "50g",
+          "image": "/images/products/elixir-total-v-firming-ca.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CHMQCJZY/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978164355%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥11,000",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/est-genoluxe-cream.jpg#purchase=new-creams-2026-7-07": {
+      "id": "new-creams-2026-7-07",
+      "brand": "est",
+      "name": "ジェノリュクス クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50g",
+          "detail": "50g",
+          "image": "/images/products/est-genoluxe-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H97ZF58J/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fest-official%2Fe0078%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥14,300",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "retinol-types-guide": {
+    "/images/products/drip-tune-advanced-fermented-serum.jpg#purchase=retinol-types-guide-01": {
+      "id": "retinol-types-guide-01",
+      "brand": "DRIP TUNE",
+      "name": "アドバンスド 発酵セラム(30mL)",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "本品",
+          "detail": "30mL",
+          "image": "/images/products/drip-tune-advanced-fermented-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://sugi-drug.com/products/4573583379123"
+        }
+      ]
+    }
+  },
+  "ricepower-no11-guide": {
+    "/images/products/raiz-repair-inner-moisture-lotion.jpg#purchase=ricepower-no11-guide-01": {
+      "id": "ricepower-no11-guide-01",
+      "brand": "ライース リペア",
+      "name": "インナーモイスチュアローション No.11",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "120mL",
+          "detail": "120mL",
+          "image": "/images/products/raiz-repair-inner-moisture-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B079DP3VTS/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricepowershop%2F0120000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥8,800",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/raiz-repair-concentration-dw.jpg#purchase=ricepower-no11-guide-02": {
+      "id": "ricepower-no11-guide-02",
+      "brand": "ライース リペア",
+      "name": "コンセントレーションD＋／W＋",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "D＋",
+          "detail": "D＋ 30mL",
+          "image": "/images/products/raiz-repair-concentration-dw.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B079HVTBNP?tag=yyy0410mmm-22",
+          "reference": "¥15,400",
+          "priceLabel": "記事掲載時の価格（税込）"
+        },
+        {
+          "label": "W＋",
+          "detail": "W＋ 30mL",
+          "image": "/images/products/raiz-repair-concentration-dw.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0BYYP365Z?tag=yyy0410mmm-22",
+          "reference": "¥15,400",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/atopismile-forte-barrier-tuning-serum.jpg#purchase=ricepower-no11-guide-03": {
+      "id": "ricepower-no11-guide-03",
+      "brand": "アトピスマイルフォルテ",
+      "name": "バリアチューニングセラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50g",
+          "detail": "50g",
+          "image": "/images/products/atopismile-forte-barrier-tuning-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0F6CNLL2N/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricepowershop%2F2300000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥5,500",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/ineuly-grow-serum.jpg#purchase=ricepower-no11-guide-04": {
+      "id": "ricepower-no11-guide-04",
+      "brand": "イニューリィ",
+      "name": "グロウセラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50g",
+          "detail": "50g",
+          "image": "/images/products/ineuly-grow-serum.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "official": "https://www.ineuly-product.com/view/item/000000000002",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff373869-utazu%2F58030944%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥6,820",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/onekose-serum-shield.jpg#purchase=ricepower-no11-guide-05": {
+      "id": "ricepower-no11-guide-05",
+      "brand": "ONE BY KOSÉ",
+      "name": "セラム シールド",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/onekose-serum-shield.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00ujwta.fhlemaf2.g00ujwta.fhlen6b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeavenue%2F4971710565065-free%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmeavenue%2Fi%2F10000922%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "amazon": "https://www.amazon.co.jp/dp/B0C6LSY9SF/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥5,940",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/infinity-moisture-concentrate-repair.jpg#purchase=ricepower-no11-guide-06": {
+      "id": "ricepower-no11-guide-06",
+      "brand": "INFINITY",
+      "name": "ザ モイスチュア コンセントレート リペア",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "50mL",
+          "detail": "50mL",
+          "image": "/images/products/infinity-moisture-concentrate-repair.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4971710643565%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥9,570",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "sensitive-skin-uv-comparison": {
+    "/images/ihada-uv-milk.jpg#purchase=sensitive-skin-uv-comparison-01": {
+      "id": "sensitive-skin-uv-comparison-01",
+      "brand": "イハダ",
+      "name": "UVミルク",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/ihada-uv-milk.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CSSSWY6N?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/38a272c9.5c8c6af8.38a272ca.aab2cd1c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya-cosme%2F20130-1%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/ihada/products/toneup-uv.html",
+          "reference": "¥1,980",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/minon-brightup-uv.jpg#purchase=sensitive-skin-uv-comparison-02": {
+      "id": "sensitive-skin-uv-comparison-02",
+      "brand": "ミノン",
+      "name": "ブライトアップベース UV",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "25g",
+          "detail": "25g",
+          "image": "/images/minon-brightup-uv.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B00SAS1BAW?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/3fb86734.538a2c33.3fb86735.cfa52df5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetdrug%2F4987107670588-01%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.daiichisankyo-hc.co.jp/site_minon-aminomoist/products/ub.html",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/carte-hd-toneup-uv.jpg#purchase=sensitive-skin-uv-comparison-03": {
+      "id": "sensitive-skin-uv-comparison-03",
+      "brand": "カルテHD",
+      "name": "トーンアップ UV乳液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "35mL",
+          "detail": "35mL",
+          "image": "/images/carte-hd-toneup-uv.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://amzn.to/4vdljQE",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/27dc5d25.20fbf0c3.27dc5d26.b63ce9f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10184099%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://carte-beauty.com/site/p/phua_2604.aspx",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/curel-skinrepair-uv.jpg#purchase=sensitive-skin-uv-comparison-04": {
+      "id": "sensitive-skin-uv-comparison-04",
+      "brand": "キュレル",
+      "name": "スキンリペアUVセラム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "60g",
+          "detail": "60g",
+          "image": "/images/curel-skinrepair-uv.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0GBVJ7G3P?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301462602%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301462602/",
+          "reference": "¥2,200",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/lrp-uvidea-rose.jpg#purchase=sensitive-skin-uv-comparison-05": {
+      "id": "sensitive-skin-uv-comparison-05",
+      "brand": "ラ ロッシュ ポゼ",
+      "name": "UVイデア XL ローズ+",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/lrp-uvidea-rose.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DSPT68YH?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/2c9a00a7.f232a766.2c9a00a9.aade2bc7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00332ropenkit%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.laroche-posay.jp/product/uv/toneup/uvidea-xl-protection-tone-up/LRPJP-UVI-004.html",
+          "reference": "¥3,960",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "winter-dry-skin-routine": {
+    "/images/products/curel-bathtime-barrier-cream.jpg#purchase=winter-dry-skin-routine-01": {
+      "id": "winter-dry-skin-routine-01",
+      "brand": "キュレル",
+      "name": "バスタイム モイストバリアクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "310g",
+          "detail": "310g",
+          "image": "/images/products/curel-bathtime-barrier-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0B9JPMDB8/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301405340%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥1,980",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/dprogram-moisture-lotion-ex.webp#purchase=winter-dry-skin-routine-02": {
+      "id": "winter-dry-skin-routine-02",
+      "brand": "d プログラム",
+      "name": "モイストケア ローション EX",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "125mL",
+          "detail": "125mL",
+          "image": "/images/products/dprogram-moisture-lotion-ex.webp",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0FQTWJ7WD/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdrugkirin%2F4514254231470%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥3,300",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/sofina-ip-goldentime-cream.jpg#purchase=winter-dry-skin-routine-03": {
+      "id": "winter-dry-skin-routine-03",
+      "brand": "ソフィーナ iP",
+      "name": "深夜浸透クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "55g",
+          "detail": "55g",
+          "image": "/images/products/sofina-ip-goldentime-cream.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0DH4Q5YHM/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301446466%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥3,190",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/ihada-clear-balm.webp#purchase=winter-dry-skin-routine-04": {
+      "id": "winter-dry-skin-routine-04",
+      "brand": "イハダ",
+      "name": "薬用クリアバーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "18g",
+          "detail": "18g",
+          "image": "/images/products/ihada-clear-balm.webp",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0CW1KY997/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaikisone%2Fihada04167%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥1,760",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-moisture-balm.jpg#purchase=winter-dry-skin-routine-05": {
+      "id": "winter-dry-skin-routine-05",
+      "brand": "キュレル",
+      "name": "モイスチャーバーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "70g",
+          "detail": "70g",
+          "image": "/images/products/curel-moisture-balm.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B07GR182MK/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301349583%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥1,980",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/dprogram-allerbarrier-mist-n.webp#purchase=winter-dry-skin-routine-06": {
+      "id": "winter-dry-skin-routine-06",
+      "brand": "d プログラム",
+      "name": "アレルバリア ミスト N",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "57mL",
+          "detail": "57mL",
+          "image": "/images/products/dprogram-allerbarrier-mist-n.webp",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B08P7GKBG9/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4514254101803%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
+  },
+  "wrinkle-lotion-sofina-ip-vs-onebykose": {
+    "/images/products/sofina-ip-shinsou-lotion.jpg#purchase=wrinkle-lotion-sofina-ip-vs-onebykose-01": {
+      "id": "wrinkle-lotion-sofina-ip-vs-onebykose-01",
+      "brand": "ソフィーナ iP",
+      "name": "薬用 角層トリートメント 深層化粧液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "160mL",
+          "detail": "160mL",
+          "image": "/images/products/sofina-ip-shinsou-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0HGFCJS85/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301472762%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,520",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/onekose-wrinkless-lotion.jpg#purchase=wrinkle-lotion-sofina-ip-vs-onebykose-02": {
+      "id": "wrinkle-lotion-sofina-ip-vs-onebykose-02",
+      "brand": "ONE BY KOSÉ",
+      "name": "ザ リンクレス ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/onekose-wrinkless-lotion.jpg",
+          "imageCredit": "画像：記事掲載の商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B0H3K8TPHG/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710643978%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥3,960",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
   }
 }

@@ -82,7 +82,7 @@ endCta: products
 
 > ★ 注意：塗った直後の肌はすべりやすくなります。足の裏には塗らず、塗ってすぐに拭き取らないでください。
 
-![キュレル バスタイム モイストバリアクリーム](/images/products/curel-bathtime-barrier-cream.jpg)
+![キュレル バスタイム モイストバリアクリーム](/images/products/curel-bathtime-barrier-cream.jpg#purchase=winter-dry-skin-routine-01)
 
 🛒 キュレル バスタイム モイストバリアクリーム 310g ¥1,980  
 [Amazon](https://www.amazon.co.jp/dp/B0B9JPMDB8/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301405340%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
@@ -108,7 +108,7 @@ endCta: products
 
 > ★ 使い方：公式の目安は500円硬貨大です。乾燥する部分だけ、少し重ねます。
 
-![dプログラム モイストケア ローション EX](/images/products/dprogram-moisture-lotion-ex.webp)
+![dプログラム モイストケア ローション EX](/images/products/dprogram-moisture-lotion-ex.webp#purchase=winter-dry-skin-routine-02)
 
 🛒 dプログラム モイストケア ローション EX 125mL ¥3,300  
 [Amazon](https://www.amazon.co.jp/dp/B0FQTWJ7WD/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdrugkirin%2F4514254231470%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
@@ -131,7 +131,7 @@ endCta: products
 > ・朝起きたときに、頬や口元がつっぱる方  
 > ・夜のクリームの重たさが苦手な方
 
-![ソフィーナ iP 深夜浸透クリーム](/images/products/sofina-ip-goldentime-cream.jpg)
+![ソフィーナ iP 深夜浸透クリーム](/images/products/sofina-ip-goldentime-cream.jpg#purchase=winter-dry-skin-routine-03)
 
 🛒 ソフィーナ iP 深夜浸透クリーム 55g ¥3,190  
 [Amazon](https://www.amazon.co.jp/dp/B0DH4Q5YHM/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301446466%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
@@ -158,7 +158,7 @@ endCta: products
 
 ※メラニンの生成を抑え、シミ・そばかすを防ぐ
 
-![イハダ 薬用クリアバーム](/images/products/ihada-clear-balm.webp)
+![イハダ 薬用クリアバーム](/images/products/ihada-clear-balm.webp#purchase=winter-dry-skin-routine-04)
 
 🛒 イハダ 薬用クリアバーム 18g ¥1,760  
 [Amazon](https://www.amazon.co.jp/dp/B0CW1KY997/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaikisone%2Fihada04167%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
@@ -182,7 +182,7 @@ endCta: products
 > ・かかと、ひじ、ひざのカサつきが気になる方  
 > ・濃厚さと伸びのよさを両方求める方
 
-![キュレル モイスチャーバーム](/images/products/curel-moisture-balm.jpg)
+![キュレル モイスチャーバーム](/images/products/curel-moisture-balm.jpg#purchase=winter-dry-skin-routine-05)
 
 🛒 キュレル モイスチャーバーム 70g ¥1,980  
 [Amazon](https://www.amazon.co.jp/dp/B07GR182MK/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301349583%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)
@@ -205,7 +205,7 @@ endCta: products
 > ・暖房の効いた部屋で、夕方に肌が乾く方  
 > ・冬から春の花粉の時期まで長く使いたい方
 
-![dプログラム アレルバリア ミスト N](/images/products/dprogram-allerbarrier-mist-n.webp)
+![dプログラム アレルバリア ミスト N](/images/products/dprogram-allerbarrier-mist-n.webp#purchase=winter-dry-skin-routine-06)
 
 🛒 dプログラム アレルバリア ミスト N 57mL ¥1,650  
 [Amazon](https://www.amazon.co.jp/dp/B08P7GKBG9/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4514254101803%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D)

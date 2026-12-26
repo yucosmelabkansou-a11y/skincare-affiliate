@@ -43,7 +43,7 @@ endCta: none
 
 ## ① ONE BY KOSÉ セラムヴェール ローション｜乾燥してカサつく肌に
 
-![ONE BY KOSÉ セラムヴェール ローション・本品](/images/products/midprice-drugstore-lotion-10-01-official.png)
+![ONE BY KOSÉ セラムヴェール ローション](/images/products/midprice-drugstore-lotion-10-01-official.png#purchase=midprice-drugstore-lotion-10-01)
 
 180mL／3,300円（税込）・化粧品
 
@@ -55,7 +55,7 @@ endCta: none
 
 ## ② ONE BY KOSÉ ザ リンクレス ローション｜シワ改善と保湿を一緒に
 
-![ONE BY KOSÉ ザ リンクレス ローション・本品](/images/products/midprice-drugstore-lotion-10-02-official.png)
+![ONE BY KOSÉ ザ リンクレス ローション](/images/products/midprice-drugstore-lotion-10-02-official.png#purchase=midprice-drugstore-lotion-10-02)
 
 180mL／3,960円（税込）・医薬部外品
 
@@ -69,7 +69,7 @@ endCta: none
 
 ## ③ エリクシール リフトモイスト ローション ba｜ハリとうるおいを整えたい
 
-![エリクシール リフトモイスト ローション ba・本品](/images/products/midprice-drugstore-lotion-10-03-official.jpg)
+![エリクシール リフトモイスト ローション ba](/images/products/midprice-drugstore-lotion-10-03-official.jpg#purchase=midprice-drugstore-lotion-10-03)
 
 170mL／3,410円（税込参考小売価格）・医薬部外品
 
@@ -81,7 +81,7 @@ endCta: none
 
 ## ④ エリクシール ブライトニング ローション ca｜美白ケアもハリも
 
-![エリクシール ブライトニング ローション ca・本品](/images/products/midprice-drugstore-lotion-10-04-official.jpg)
+![エリクシール ブライトニング ローション ca](/images/products/midprice-drugstore-lotion-10-04-official.jpg#purchase=midprice-drugstore-lotion-10-04)
 
 170mL／3,740円（税込参考小売価格）・医薬部外品
 
@@ -93,7 +93,7 @@ endCta: none
 
 ## ⑤ エリクシール リフトモイスト ローション マスク級高保湿 ca｜夜の濃密保湿
 
-![エリクシール リフトモイスト ローション マスク級高保湿 ca・本品](/images/products/midprice-drugstore-lotion-10-05-official.jpg)
+![エリクシール リフトモイスト ローション マスク級高保湿 ca](/images/products/midprice-drugstore-lotion-10-05-official.jpg#purchase=midprice-drugstore-lotion-10-05)
 
 170mL／3,630円（税込参考小売価格）・医薬部外品
 
@@ -105,7 +105,7 @@ endCta: none
 
 ## ⑥ ソフィーナ iP 角層トリートメント 基礎化粧液｜保湿を重視するなら
 
-![ソフィーナ iP 角層トリートメント 基礎化粧液・本品](/images/products/midprice-drugstore-lotion-10-06-official.webp)
+![ソフィーナ iP 角層トリートメント 基礎化粧液](/images/products/midprice-drugstore-lotion-10-06-official.webp#purchase=midprice-drugstore-lotion-10-06)
 
 160mL／2,640円（税込・販売店価格）・化粧品
 
@@ -119,7 +119,7 @@ endCta: none
 
 ## ⑦ ソフィーナ iP 薬用 角層トリートメント 深層化粧液｜シワ改善も乾燥対策も
 
-![ソフィーナ iP 薬用 角層トリートメント 深層化粧液・本品](/images/products/midprice-drugstore-lotion-10-07-official.jpg)
+![ソフィーナ iP 薬用 角層トリートメント 深層化粧液](/images/products/midprice-drugstore-lotion-10-07-official.jpg#purchase=midprice-drugstore-lotion-10-07)
 
 160mL／3,520円（税込・販売店価格）・医薬部外品
 
@@ -133,7 +133,7 @@ endCta: none
 
 ## ⑧ オルビスユー ドット エッセンスローション｜軽めの美白・ハリケア
 
-![オルビスユー ドット エッセンスローション・本品](/images/products/midprice-drugstore-lotion-10-08-official.jpg)
+![オルビスユー ドット エッセンスローション](/images/products/midprice-drugstore-lotion-10-08-official.jpg#purchase=midprice-drugstore-lotion-10-08)
 
 180mL／3,630円（税込）・医薬部外品
 
@@ -145,7 +145,7 @@ endCta: none
 
 ## ⑨ d プログラム バイタライジング＆クリア ローション EX｜敏感肌のハリ・シミ予防
 
-![d プログラム バイタライジング＆クリア ローション EX・本品](/images/products/midprice-drugstore-lotion-10-09-official.jpg)
+![d プログラム バイタライジング＆クリア ローション EX](/images/products/midprice-drugstore-lotion-10-09-official.jpg#purchase=midprice-drugstore-lotion-10-09)
 
 125mL／4,180円（税込参考小売価格）・医薬部外品
 
@@ -157,7 +157,7 @@ endCta: none
 
 ## ⑩ ラ ロッシュ ポゼ エファクラ オイル＆ポア コレクト ローション｜皮脂やテカリが気になるなら
 
-![ラ ロッシュ ポゼ エファクラ オイル＆ポア コレクト ローション・本品](/images/products/midprice-drugstore-lotion-10-10-official.webp)
+![ラ ロッシュ ポゼ エファクラ オイル＆ポア コレクト ローション](/images/products/midprice-drugstore-lotion-10-10-official.webp#purchase=midprice-drugstore-lotion-10-10)
 
 150mL／4,290円（税込）・化粧品
 

@@ -74,7 +74,9 @@ endCta: products
 
 ---
 
-## ![アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア）](/images/products/aqualabel-gelcream-ex-golden.jpg) 1. アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア）
+## 1. アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア）
+
+![アクアレーベル スペシャルジェルクリーム EX（ゴールデンリペア）](/images/products/aqualabel-gelcream-ex-golden.jpg#purchase=new-creams-2026-7-01)
 
 | 項目 | 内容 |
 |---|---|
@@ -112,7 +114,9 @@ endCta: products
 
 ---
 
-## ![カルテHD リンクル＆ホワイトケア モイスチュアゲル](/images/products/carte-hd-moisture-gel.jpg) 2. カルテHD リンクル＆ホワイトケア モイスチュアゲル
+## 2. カルテHD リンクル＆ホワイトケア モイスチュアゲル
+
+![カルテHD リンクル＆ホワイトケア モイスチュアゲル](/images/products/carte-hd-moisture-gel.jpg#purchase=new-creams-2026-7-02)
 
 | 項目 | 内容 |
 |---|---|
@@ -148,7 +152,9 @@ endCta: products
 
 ---
 
-## ![d プログラム スキンリペアクリーム EX](/images/products/dprogram-skinrepair-cream-ex.jpg) 3. d プログラム スキンリペアクリーム EX
+## 3. d プログラム スキンリペアクリーム EX
+
+![d プログラム スキンリペアクリーム EX](/images/products/dprogram-skinrepair-cream-ex.jpg#purchase=new-creams-2026-7-03)
 
 | 項目 | 内容 |
 |---|---|
@@ -185,7 +191,9 @@ endCta: products
 
 ---
 
-## ![HAKU 薬用 美白ナイトクリームマスク](/images/products/haku-nightcreammask.jpg) 4. HAKU 薬用 美白ナイトクリームマスク
+## 4. HAKU 薬用 美白ナイトクリームマスク
+
+![HAKU 薬用 美白ナイトクリームマスク](/images/products/haku-nightcreammask.jpg#purchase=new-creams-2026-7-04)
 
 | 項目 | 内容 |
 |---|---|
@@ -217,7 +225,9 @@ endCta: products
 
 ---
 
-## ![DEW タンタンリンクルクリーム](/images/products/dew-tantan-wrinkle.jpg) 5. DEW タンタンリンクルクリーム
+## 5. DEW タンタンリンクルクリーム
+
+![DEW タンタンリンクルクリーム](/images/products/dew-tantan-wrinkle.jpg#purchase=new-creams-2026-7-05)
 
 | 項目 | 内容 |
 |---|---|
@@ -251,7 +261,9 @@ endCta: products
 
 ---
 
-## ![エリクシール トータルV ファーミングクリーム](/images/products/elixir-total-v-firming-ca.jpg) 6. エリクシール トータルV ファーミングクリーム
+## 6. エリクシール トータルV ファーミングクリーム
+
+![エリクシール トータルV ファーミングクリーム](/images/products/elixir-total-v-firming-ca.jpg#purchase=new-creams-2026-7-06)
 
 | 項目 | 内容 |
 |---|---|
@@ -285,7 +297,9 @@ endCta: products
 
 ---
 
-## ![est ジェノリュクス クリーム](/images/products/est-genoluxe-cream.jpg) 7. est ジェノリュクス クリーム
+## 7. est ジェノリュクス クリーム
+
+![est ジェノリュクス クリーム](/images/products/est-genoluxe-cream.jpg#purchase=new-creams-2026-7-07)
 
 | 項目 | 内容 |
 |---|---|

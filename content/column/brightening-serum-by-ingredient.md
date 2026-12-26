@@ -77,9 +77,21 @@ endCta: products
 | ナイアシンアミド | ![なめらか本舗 薬用リンクル美容液 ホワイト（医薬部外品）](/images/products/nameraka-wrinkle-serum-white.jpg) なめらか本舗 薬用リンクル美容液 ホワイト（医薬部外品） | 50mL | 税込1,540円（メーカー希望小売価格） | 有効成分ナイアシンアミド配合で、シミ予防とシワ改善を同時にケア。豆乳発酵液配合でしっとりとした使い心地。 | [Amazon](https://www.amazon.co.jp/dp/B0D9XNQ9BZ/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4964596702556%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [メーカー公式](https://noevirgroup.jp/sana/g/g70255) |
 | 4MSK | ![HAKU メラノフォーカスIV（医薬部外品）](/images/products/haku-melanofocus-iv.jpg) HAKU メラノフォーカスIV（医薬部外品） | 45g | 11,000円 | 4MSKとm-トラネキサム酸の2種の美白有効成分に加え、グリチルリチン酸ジカリウムを配合。本気でシミ予防に取り組みたい方向けの名品。 | [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978224479%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [メーカー公式](https://www.shiseido.co.jp/sw/onlinestore/products/H59402.html) |
 
+![トランシーノ 薬用メラノシグナルエッセンス（医薬部外品）](/images/products/transino-melanosignal-essence.jpg#purchase=brightening-serum-by-ingredient-01)
+
+![肌美精 ターニングケア美白 薬用美白美容液（医薬部外品）](/images/products/hadabisei-turningcare-brightening-essence.jpg#purchase=brightening-serum-by-ingredient-02)
+
+![ちふれ 美白美容液 VC&AR（医薬部外品）](/images/products/chifure-brightening-essence-vc-ar.jpg#purchase=brightening-serum-by-ingredient-03)
+
+![メラノCC 薬用しみ 集中対策 プレミアム美容液（医薬部外品）](/images/IMG_2787.jpg#purchase=brightening-serum-by-ingredient-04)
+
+![なめらか本舗 薬用リンクル美容液 ホワイト（医薬部外品）](/images/products/nameraka-wrinkle-serum-white.jpg#purchase=brightening-serum-by-ingredient-05)
+
+![HAKU メラノフォーカスIV（医薬部外品）](/images/products/haku-melanofocus-iv.jpg#purchase=brightening-serum-by-ingredient-06)
+
 ### 参考：ソフィーナ iP 薬用シワ改善 泡セラム（医薬部外品）（美白美容液ではなくシワ改善用）
 
-![ソフィーナ iP 薬用シワ改善 泡セラム（医薬部外品）](/images/products/sofina-ip-wrinkle-mousse-serum.jpg)
+![ソフィーナ iP 薬用シワ改善 泡セラム（医薬部外品）](/images/products/sofina-ip-wrinkle-mousse-serum.jpg#purchase=brightening-serum-by-ingredient-07)
 
 90g・オープン価格（実売目安：本体90g 6,380円）。炭酸の泡で出てくる美容液。有効成分ナイアシンアミド配合で、顔全体に密着してうるおいとハリを与える。主たる位置づけはシワ改善の美容液。
 

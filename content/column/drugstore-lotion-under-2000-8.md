@@ -54,7 +54,9 @@ endCta: products
 - **肌荒れを繰り返す**：肌あれ防止有効成分（グリチルリチン酸ジカリウム、アラントインなど）入りの医薬部外品が候補
 - **使用感の好み**：さらさら／しっとりのテクスチャ、香料・エタノールの有無は毎日使うほど差が出ます
 
-## ![ちふれ 美白化粧水 TA](/images/products/chifure-ta-lotion.jpg) ① ちふれ 美白化粧水 TA｜シミ予防と肌あれ予防を1,100円で
+## ① ちふれ 美白化粧水 TA｜シミ予防と肌あれ予防を1,100円で
+
+![ちふれ 美白化粧水 TA](/images/products/chifure-ta-lotion.jpg#purchase=drugstore-lotion-under-2000-8-01)
 
 > 美白有効成分トラネキサム酸を配合した、ちふれの医薬部外品化粧水。
 
@@ -83,9 +85,11 @@ endCta: products
 > ★ 注意：「美白」はメラニンの生成を抑え、シミ・ソバカスを防ぐことです。できてしまったシミへの効果をうたうものではありません。
 
 🛒 ちふれ 美白化粧水 TA 180mL 1,100円
-[![ちふれ 美白化粧水 TA](/images/products/chifure-ta-lotion.jpg)](https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22) [Amazon](https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10032791%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
+[Amazon](https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10032791%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
 
-## ![ソフィーナ BASIC+ うるおいターボ化粧水](/images/products/sofina-basic-turbo-lotion.jpg) ② ソフィーナ BASIC+ うるおいターボ化粧水｜空気中の水分を取り込む発想
+## ② ソフィーナ BASIC+ うるおいターボ化粧水｜空気中の水分を取り込む発想
+
+![ソフィーナ BASIC+ うるおいターボ化粧水](/images/products/sofina-basic-turbo-lotion.jpg#purchase=drugstore-lotion-under-2000-8-02)
 
 > 花王の皮膚科学から生まれた、角層細胞レベルに着目した保湿化粧水。
 
@@ -114,9 +118,11 @@ endCta: products
 > ★ 注意：価格はノープリントプライスです。購入時は販売店の表示を確認してください。
 
 🛒 ソフィーナ BASIC+ うるおいターボ化粧水 160mL 参考1,430円
-[![ソフィーナ BASIC+ うるおいターボ化粧水](/images/products/sofina-basic-turbo-lotion.jpg)](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10185949%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10185949%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10185949%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
-## ![イハダ 薬用うるおいローション（しっとり）](/images/products/ihada-yakuyo-uruoi-lotion.jpg) ③ イハダ 薬用うるおいローション（しっとり）｜肌荒れ・乾燥の繰り返しに
+## ③ イハダ 薬用うるおいローション（しっとり）｜肌荒れ・乾燥の繰り返しに
+
+![イハダ 薬用うるおいローション（しっとり）](/images/products/ihada-yakuyo-uruoi-lotion.jpg#purchase=drugstore-lotion-under-2000-8-03)
 
 > 高精製ワセリン配合。繰り返す肌荒れ、乾燥を防ぐ敏感肌設計の薬用化粧水。
 
@@ -143,9 +149,11 @@ endCta: products
 > ★ 注意：アレルギーテスト済み・ノンコメドジェニックテスト済みですが、すべての方にアレルギーやニキビが起きないわけではありません。投稿で紹介された化粧水は、現行品では「薬用うるおいローション」の名称で販売されています。
 
 🛒 イハダ 薬用うるおいローション（しっとり） 180mL 1,650円
-[![イハダ 薬用うるおいローション（しっとり）](/images/products/ihada-yakuyo-uruoi-lotion.jpg)](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978261238%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978261238%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978261238%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
-## ![肌ラボ 極潤 薬用ハリ化粧水](/images/products/hadalabo-gokujun-hari-lotion.jpg) ④ 肌ラボ 極潤 薬用ハリ化粧水｜ナイアシンアミドでシワ改善とシミ予防
+## ④ 肌ラボ 極潤 薬用ハリ化粧水｜ナイアシンアミドでシワ改善とシミ予防
+
+![肌ラボ 極潤 薬用ハリ化粧水](/images/products/hadalabo-gokujun-hari-lotion.jpg#purchase=drugstore-lotion-under-2000-8-04)
 
 > ロート製薬の極潤エイジングケアライン。有効成分ナイアシンアミド配合の薬用化粧水。
 
@@ -173,9 +181,11 @@ endCta: products
 > ★ 注意：「シミ対策」はメラニンの生成を抑え、シミ・そばかすを防ぐことです。オープン価格のため、価格は販売店で確認してください。
 
 🛒 肌ラボ 極潤 薬用ハリ化粧水 170mL オープン価格（ロート公式通販 1,221円・税込）
-[![肌ラボ 極潤 薬用ハリ化粧水](/images/products/hadalabo-gokujun-hari-lotion.jpg)](https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22) [Amazon](https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[Amazon](https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
-## ![アクアレーベル トリートメントローション（モイストスムース）](/images/products/aqualabel-treatment-lotion-moist-smooth.jpg) ⑤ アクアレーベル トリートメントローション（モイストスムース）｜大人の毛穴とキメに
+## ⑤ アクアレーベル トリートメントローション（モイストスムース）｜大人の毛穴とキメに
+
+![アクアレーベル トリートメントローション（モイストスムース）](/images/products/aqualabel-treatment-lotion-moist-smooth.jpg#purchase=drugstore-lotion-under-2000-8-05)
 
 > グリシルグリシン配合の高保湿毛穴ケア化粧水。資生堂の取扱企業限定ライン。
 
@@ -203,9 +213,11 @@ endCta: products
 > ★ 注意：ウエルシアグループ・ツルハグループの取扱企業限定販売のため、販売店が限られます。「美白」はメラニンの生成を抑え、シミ・ソバカスを防ぐことです。
 
 🛒 アクアレーベル トリートメントローション（モイストスムース） 170mL オープン価格
-[![アクアレーベル トリートメントローション（モイストスムース）](/images/products/aqualabel-treatment-lotion-moist-smooth.jpg)](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusurinofukutaro%2F10181419%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusurinofukutaro%2F10181419%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusurinofukutaro%2F10181419%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
-## ![アクアレーベル トリートメントローション（ブライトニング）](/images/products/aqualabel-treatment-lotion-brightening.jpg) ⑥ アクアレーベル トリートメントローション（ブライトニング）｜4MSKでシミ予防
+## ⑥ アクアレーベル トリートメントローション（ブライトニング）｜4MSKでシミ予防
+
+![アクアレーベル トリートメントローション（ブライトニング）](/images/products/aqualabel-treatment-lotion-brightening.jpg#purchase=drugstore-lotion-under-2000-8-06)
 
 > 美白有効成分4MSK配合の、美容液級をうたう美白化粧水。
 
@@ -233,9 +245,11 @@ endCta: products
 > ★ 注意：エタノールと香料が含まれます。アルコールや香りが苦手な方は、②③⑤のような無香料・アルコールフリーのタイプも比べてください。
 
 🛒 アクアレーベル トリートメントローション（ブライトニング） 170mL 参考1,430円
-[![アクアレーベル トリートメントローション（ブライトニング）](/images/products/aqualabel-treatment-lotion-brightening.jpg)](https://www.amazon.co.jp/dp/B0CSSWS9TP/ref=nosim?tag=yyy0410mmm-22) [Amazon](https://www.amazon.co.jp/dp/B0CSSWS9TP/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978180119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11254126%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
+[Amazon](https://www.amazon.co.jp/dp/B0CSSWS9TP/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978180119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11254126%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
 
-## ![メラノCC 薬用しみ対策 美白化粧水](/images/products/melano-cc-lotion-current.jpg) ⑦ メラノCC 薬用しみ対策 美白化粧水｜持続型ビタミンC誘導体
+## ⑦ メラノCC 薬用しみ対策 美白化粧水｜持続型ビタミンC誘導体
+
+![メラノCC 薬用しみ対策 美白化粧水](/images/products/melano-cc-lotion-current.jpg#purchase=drugstore-lotion-under-2000-8-07)
 
 > ビタミンC誘導体を含む3つの有効成分を配合した薬用美白化粧水。
 
@@ -262,9 +276,11 @@ endCta: products
 > ★ 注意：「美白」はメラニンの生成を抑え、しみ・そばかすを防ぐことです。「毛穴悩み」は、うるおいによって毛穴を目立たなくさせることを指します。オープン価格のため、価格は販売店で確認してください。
 
 🛒 メラノCC 薬用しみ対策 美白化粧水 170mL オープン価格（ロート公式通販 990円・税込）
-[![メラノCC 薬用しみ対策 美白化粧水](/images/products/melano-cc-lotion-current.jpg)](https://www.amazon.co.jp/dp/B0FDQCZJ8G/ref=nosim?tag=yyy0410mmm-22) [Amazon](https://www.amazon.co.jp/dp/B0FDQCZJ8G/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241198900%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11351027%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
+[Amazon](https://www.amazon.co.jp/dp/B0FDQCZJ8G/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00r136a.fhlemc18.g00r136a.fhlenc1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241198900%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11351027%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
 
-## ![ウルタンク うるおい乳液水](/images/products/urutank-uruoi-nyuekisui.jpg) ⑧ ウルタンク うるおい乳液水｜化粧水と乳液を1本に
+## ⑧ ウルタンク うるおい乳液水｜化粧水と乳液を1本に
+
+![ウルタンク うるおい乳液水](/images/products/urutank-uruoi-nyuekisui.jpg#purchase=drugstore-lotion-under-2000-8-08)
 
 > コーセーコスメポートの新ブランド「ウルタンク」。ナノオイルカプセル配合の3in1化粧液。
 
@@ -291,7 +307,7 @@ endCta: products
 > ★ 注意：全成分にはエタノールと香料が含まれます。アルコールで刺激を感じやすい方は、少量から試してください。本品は医薬部外品ではないため、有効成分による効能表示はありません。
 
 🛒 ウルタンク うるおい乳液水 250mL 1,650円
-[![ウルタンク うるおい乳液水](/images/products/urutank-uruoi-nyuekisui.jpg)](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710645446%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710645446%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4971710645446%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
 ## 仕組みを復習するときは、「何で選ぶか」で見る
 

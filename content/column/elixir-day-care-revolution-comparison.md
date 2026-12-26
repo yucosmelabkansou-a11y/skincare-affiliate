@@ -50,6 +50,8 @@ endCta: products
 
 ## ① デーケアレボリューション ba｜うるおい・ハリの最高峰
 
+![エリクシール デーケアレボリューション ba](/images/elixir-ba.jpg#purchase=elixir-day-care-revolution-comparison-01)
+
 > コクのある乳液で、うるおいとハリをいちばん満たしてくれる定番。
 
 | 項目 | 内容 |
@@ -75,6 +77,8 @@ endCta: products
 [Amazon](https://amzn.to/3PRnnPk) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978207649%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
 ## ② ブライトニング ba｜美白×エイジングのいいとこ取り
+
+![エリクシール デーケアレボリューション ブライトニング ba](/images/elixir-brightening.jpg#purchase=elixir-day-care-revolution-comparison-02)
 
 > シミ予防と黄くすみケアで、塗るたび透明感のある肌に導く。
 
@@ -102,6 +106,8 @@ endCta: products
 
 ## ③ トーンアップ ピンク｜血色感とくすみ飛ばし
 
+![エリクシール デーケアレボリューション トーンアップ ピンク](/images/elixir-toneup-pink.jpg#purchase=elixir-day-care-revolution-comparison-03)
+
 > ピンクの血色感で、青白いくすみをパッと健康的に。下地代わりに使える1本。
 
 | 項目 | 内容 |
@@ -127,6 +133,8 @@ endCta: products
 [Amazon](https://amzn.to/4a3xpnh) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/280df31e.cc217036.280df31f.ad07d749/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978195939%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
 ## ④ トーンアップ ベージュ（NEW）｜シミ・影を1本でカバー
+
+![エリクシール デーケアレボリューション トーンアップ ベージュ](/images/elixir-toneup-beige.jpg#purchase=elixir-day-care-revolution-comparison-04)
 
 > 薄膜なのにシミ・色ムラ・影を色でカバーして、立体的なハリ感印象に。
 

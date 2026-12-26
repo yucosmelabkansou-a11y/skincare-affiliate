@@ -17,6 +17,9 @@
   display:block; height:100%; width:100%; object-fit:contain; border:0; margin:0; padding:0;
 }
 .prose-yun .column-purchase-card .column-purchase-photos.is-pair img {width:50%;}
+.prose-yun .column-purchase-card .square-product-photo {position:relative;display:block;width:100%;aspect-ratio:1;overflow:hidden;}
+.prose-yun .column-purchase-card .square-product-photo img {position:absolute;width:var(--photo-width);height:var(--photo-height);left:var(--photo-left);top:var(--photo-top);max-width:none;object-fit:fill;}
+.column-purchase-stores a:only-child {grid-column:1/-1;}
 .column-purchase-credit {color:var(--ink-mute);font-size:10px;text-align:center;margin-top:4px;line-height:1.4;}
 .column-purchase-brand {color:var(--ink-mute);font-size:10px;letter-spacing:.10em;}
 .column-purchase-name {font-size:16px;line-height:1.5;font-weight:600;margin:4px 0 6px;letter-spacing:.02em;}

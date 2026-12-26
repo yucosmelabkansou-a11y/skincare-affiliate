@@ -71,7 +71,9 @@ endCta: products
 
 ---
 
-## ![ソフィーナ iP 薬用 角層トリートメント 深層化粧液](/images/products/sofina-ip-shinsou-lotion.jpg) 商品1：ソフィーナ iP 薬用 角層トリートメント 深層化粧液
+## 商品1：ソフィーナ iP 薬用 角層トリートメント 深層化粧液
+
+![ソフィーナ iP 薬用 角層トリートメント 深層化粧液](/images/products/sofina-ip-shinsou-lotion.jpg#purchase=wrinkle-lotion-sofina-ip-vs-onebykose-01)
 
 ### スペック
 
@@ -118,7 +120,9 @@ endCta: products
 
 ---
 
-## ![ONE BY KOSÉ ザ リンクレス ローション](/images/products/onekose-wrinkless-lotion.jpg) 商品2：ONE BY KOSÉ ザ リンクレス ローション
+## 商品2：ONE BY KOSÉ ザ リンクレス ローション
+
+![ONE BY KOSÉ ザ リンクレス ローション](/images/products/onekose-wrinkless-lotion.jpg#purchase=wrinkle-lotion-sofina-ip-vs-onebykose-02)
 
 ### スペック
 

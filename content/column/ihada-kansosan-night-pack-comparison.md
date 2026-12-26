@@ -30,7 +30,7 @@ endCta: products
 
 ## ① イハダ 薬用ナイトパック｜乾燥・肌荒れを防ぐ
 
-![イハダ 薬用ナイトパック](/images/products/ihada-night-official.jpg)
+![イハダ 薬用ナイトパック](/images/products/ihada-night-official.jpg#purchase=ihada-kansosan-night-pack-comparison-01)
 
 > 肌荒れが気になるときの、お守り夜ケア。
 
@@ -48,7 +48,7 @@ endCta: products
 
 ## ② 乾燥さん 薬用ナイトケアパック｜美白と保湿を両方したい
 
-![乾燥さん 薬用ナイトケアパック](/images/products/kansosan-night-official.jpg)
+![乾燥さん 薬用ナイトケアパック](/images/products/kansosan-night-official.jpg#purchase=ihada-kansosan-night-pack-comparison-02)
 
 > 乾燥を防ぎながら、シミ予防も取り入れたい夜に。
 

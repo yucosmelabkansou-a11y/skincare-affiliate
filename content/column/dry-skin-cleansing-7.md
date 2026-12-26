@@ -46,7 +46,7 @@ endCta: products
 
 ## ① ジョンソン ベビーオイル 無香料｜私が長く続けている吸い取るケア
 
-![ジョンソン ベビーオイル 無香料の撮影写真](/images/dry-skin-cleansing-7-01.jpg#square=149,343,640,960,1280)
+![ジョンソン ベビーオイルの商品画像](/images/dry-skin-cleansing-7-01.jpg#purchase=dry-skin-cleansing-7-01)
 
 > 保湿オイルを使った落とすケア。洗い流すクレンジングとは手順が異なります。
 
@@ -83,7 +83,7 @@ endCta: products
 
 ## ② ビフェスタ ミセラーアイメイクアップリムーバー｜濃い目元・口元に
 
-![ビフェスタ ミセラーアイメイクアップリムーバーの撮影写真](/images/dry-skin-cleansing-7-02.jpg#square=105,305,700,960,1280)
+![ビフェスタの商品画像](/images/dry-skin-cleansing-7-02.jpg#purchase=dry-skin-cleansing-7-02)
 
 > 落ちにくいポイントメイクは、先になじませてやさしくオフ。
 
@@ -115,7 +115,7 @@ endCta: products
 
 ## ③ ミノン アミノモイスト エッセンス クレンジングオイル｜厚みのある洗い心地
 
-![ミノン アミノモイスト エッセンス クレンジングオイルの撮影写真](/images/dry-skin-cleansing-7-03.jpg#square=157,333,580,960,1280)
+![ミノンの商品画像](/images/dry-skin-cleansing-7-03.jpg#purchase=dry-skin-cleansing-7-03)
 
 > ベースメイクを落としながら、肌あたりも大切にしたい日に。
 
@@ -148,7 +148,7 @@ endCta: products
 
 ## ④ オルビス ザ クレンジング オイル｜メイクのなじみやすさとすすぎやすさ
 
-![オルビス ザ クレンジング オイルの撮影写真](/images/dry-skin-cleansing-7-04.jpg#square=139,322,620,960,1280)
+![オルビスの商品画像](/images/dry-skin-cleansing-7-04.jpg#purchase=dry-skin-cleansing-7-04)
 
 > しっかりメイクの日も、毛穴汚れまでさっぱり落としたい方へ。
 
@@ -183,7 +183,7 @@ endCta: products
 
 ## ⑤ ビオレ ザ クレンズ オイルミストメイク落とし｜手順を減らしたい日に
 
-![ビオレ ザ クレンズ オイルミストメイク落としの撮影写真](/images/dry-skin-cleansing-7-05.jpg#square=184,316,580,960,1280)
+![ビオレの商品画像](/images/dry-skin-cleansing-7-05.jpg#purchase=dry-skin-cleansing-7-05)
 
 > 顔全体に吹きかけて洗い流す。旅行でも重宝しているミストタイプ。
 
@@ -218,7 +218,7 @@ endCta: products
 
 ## ⑥ ファンケル マイルドクレンジング オイル｜うるおいを守る洗浄設計に注目
 
-![ファンケル マイルドクレンジング オイルの撮影写真](/images/dry-skin-cleansing-7-06.jpg#square=158,296,590,960,1280)
+![ファンケルの商品画像](/images/dry-skin-cleansing-7-06.jpg#purchase=dry-skin-cleansing-7-06)
 
 > メイクを落とす力と、洗い上がりのしっとり感を両立したい方へ。
 
@@ -249,7 +249,7 @@ endCta: products
 
 ## ⑦ カルテHD モイスチュア クレンジング オイルジェル｜もっちりしたジェルが好きな方に
 
-![カルテHD モイスチュア クレンジング オイルジェルの撮影写真](/images/dry-skin-cleansing-7-07.jpg#square=0,0,1280,1280,1280)
+![カルテHDの商品画像](/images/dry-skin-cleansing-7-07.jpg#purchase=dry-skin-cleansing-7-07)
 
 > 私は日焼け止めだけの日によく選ぶ、厚みのあるオイルジェル。
 

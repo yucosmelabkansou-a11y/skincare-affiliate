@@ -34,7 +34,7 @@ endCta: none
 
 ## ① 潤浸保湿 フェイスクリーム｜迷ったら水色
 
-![キュレル 潤浸保湿 フェイスクリーム](/images/products/curel-moisture-official.jpg)
+![キュレル 潤浸保湿 フェイスクリーム](/images/products/curel-moisture-official.jpg#purchase=curel-face-cream-three-comparison-01)
 
 40g／2,970円（税込・公式掲載価格）・医薬部外品
 
@@ -44,7 +44,7 @@ endCta: none
 
 ## ② シミ・ソバカス予防ケア フェイスクリーム｜朝も軽く使えてシミ予防
 
-![キュレル シミ・ソバカス予防ケア フェイスクリーム](/images/products/curel-brightening-official.jpg)
+![キュレル シミ・ソバカス予防ケア フェイスクリーム](/images/products/curel-brightening-official.jpg#purchase=curel-face-cream-three-comparison-02)
 
 40g／3,080円（税込・公式掲載価格）・医薬部外品
 
@@ -54,7 +54,7 @@ endCta: none
 
 ## ③ エイジングケアシリーズ フェイスクリーム｜乾燥が気になる夜に
 
-![キュレル エイジングケアシリーズ フェイスクリーム（とてもしっとり）](/images/products/curel-aging-official.jpg)
+![キュレル エイジングケアシリーズ フェイスクリーム（とてもしっとり）](/images/products/curel-aging-official.jpg#purchase=curel-face-cream-three-comparison-03)
 
 40g／3,080円（税込・公式掲載価格）・医薬部外品
 

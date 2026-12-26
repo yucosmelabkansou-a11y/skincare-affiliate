@@ -62,7 +62,7 @@ endCta: none
 
 ## ① オバジ C10セラム｜毛穴・乾燥によるくすみ
 
-![オバジ C10セラム・本品](/images/products/midprice-skincare-brand-guide-obagi-c10-official.jpg)
+![オバジ C10セラム](/images/products/midprice-skincare-brand-guide-obagi-c10-official.jpg#purchase=midprice-skincare-brand-guide-01)
 
 12mL／4,400円（税込）・化粧品
 
@@ -74,7 +74,7 @@ endCta: none
 
 ## ② オバジ C25セラム ネオ｜毛穴・キメ・ハリ
 
-![オバジ C25セラム ネオ・本品](/images/products/midprice-skincare-brand-guide-obagi-c25-official.jpg)
+![オバジ C25セラム ネオ](/images/products/midprice-skincare-brand-guide-obagi-c25-official.jpg#purchase=midprice-skincare-brand-guide-02)
 
 12mL／11,000円（税込）・化粧品
 
@@ -84,7 +84,7 @@ endCta: none
 
 ## ③ HAKU メラノフォーカス IV｜シミ・そばかす予防
 
-![HAKU メラノフォーカス IV・本品](/images/products/midprice-skincare-brand-guide-haku-serum-official.jpg)
+![HAKU メラノフォーカス IV](/images/products/midprice-skincare-brand-guide-haku-serum-official.jpg#purchase=midprice-skincare-brand-guide-03)
 
 45g／11,000円（税込）・医薬部外品
 
@@ -94,7 +94,7 @@ endCta: none
 
 ## ④ HAKU 薬用 美白ナイトクリームマスク｜夜のシミ予防・保湿
 
-![HAKU 薬用 美白ナイトクリームマスク・本品](/images/products/midprice-skincare-brand-guide-haku-night-official.jpg)
+![HAKU 薬用 美白ナイトクリームマスク](/images/products/midprice-skincare-brand-guide-haku-night-official.jpg#purchase=midprice-skincare-brand-guide-04)
 
 75g／9,350円（税込）・医薬部外品
 
@@ -104,7 +104,7 @@ endCta: none
 
 ## ⑤ HAKU デイブライトニングUV｜日中のシミ予防・UV対策
 
-![HAKU デイブライトニングUV・本品](/images/products/midprice-skincare-brand-guide-haku-uv-official.jpg)
+![HAKU デイブライトニングUV](/images/products/midprice-skincare-brand-guide-haku-uv-official.jpg#purchase=midprice-skincare-brand-guide-05)
 
 45mL／5,280円（税込）・医薬部外品
 
@@ -114,7 +114,7 @@ endCta: none
 
 ## ⑥ ラ ロッシュ ポゼ エファクラ ピールケア セラム｜古い角質によるざらつき
 
-![ラ ロッシュ ポゼ エファクラ ピールケア セラム・本品](/images/products/midprice-skincare-brand-guide-lrp-peel-official.jpg)
+![ラ ロッシュ ポゼ エファクラ ピールケア セラム](/images/products/midprice-skincare-brand-guide-lrp-peel-official.jpg#purchase=midprice-skincare-brand-guide-06)
 
 30mL／5,390円（税込）・化粧品
 
@@ -124,7 +124,7 @@ endCta: none
 
 ## ⑦ ラ ロッシュ ポゼ シカプラスト リペアクリーム B5+｜乾燥・肌を保護したいとき
 
-![ラ ロッシュ ポゼ シカプラスト リペアクリーム B5+・本品](/images/products/midprice-skincare-brand-guide-lrp-cica-official.jpg)
+![ラ ロッシュ ポゼ シカプラスト リペアクリーム B5+](/images/products/midprice-skincare-brand-guide-lrp-cica-official.jpg#purchase=midprice-skincare-brand-guide-07)
 
 40mL／3,190円（税込）・化粧品
 
@@ -138,7 +138,7 @@ endCta: none
 
 ## ⑧ エリクシール リフトモイスト ローション マスク級高保湿 ca｜ハリ・濃密保湿
 
-![エリクシール リフトモイスト ローション マスク級高保湿 ca・本品](/images/products/midprice-skincare-brand-guide-elixir-lotion-official.jpg)
+![エリクシール リフトモイスト ローション マスク級高保湿 ca](/images/products/midprice-skincare-brand-guide-elixir-lotion-official.jpg#purchase=midprice-skincare-brand-guide-08)
 
 170mL／3,630円（税込）・医薬部外品
 
@@ -150,7 +150,7 @@ endCta: none
 
 ## ⑨ エリクシール ブライトニング エマルジョン しっとりタイプ ca｜シミ予防・ハリ・保湿
 
-![エリクシール ブライトニング エマルジョン しっとりタイプ ca・本品](/images/products/midprice-skincare-brand-guide-elixir-milk-official.jpg)
+![エリクシール ブライトニング エマルジョン しっとりタイプ ca](/images/products/midprice-skincare-brand-guide-elixir-milk-official.jpg#purchase=midprice-skincare-brand-guide-09)
 
 130mL／4,400円（税込）・医薬部外品
 
@@ -160,7 +160,7 @@ endCta: none
 
 ## ⑩ エリクシール レチノパワー リンクルクリーム ba S｜目元・口元などのシワ改善
 
-![エリクシール レチノパワー リンクルクリーム ba S・本品](/images/products/midprice-skincare-brand-guide-elixir-retinol-official.jpg)
+![エリクシール レチノパワー リンクルクリーム ba S](/images/products/midprice-skincare-brand-guide-elixir-retinol-official.jpg#purchase=midprice-skincare-brand-guide-10)
 
 15g／6,600円（税込）・医薬部外品
 
@@ -174,7 +174,7 @@ endCta: none
 
 ## ⑪ ソフィーナ iP 薬用 シワ改善 泡セラム｜洗顔後のシワ改善ケア
 
-![ソフィーナ iP 薬用 シワ改善 泡セラム・本品](/images/products/midprice-skincare-brand-guide-sofina-foam-official.jpg)
+![ソフィーナ iP 薬用 シワ改善 泡セラム](/images/products/midprice-skincare-brand-guide-sofina-foam-official.jpg#purchase=midprice-skincare-brand-guide-11)
 
 90g／6,380円（税込）・医薬部外品
 
@@ -184,7 +184,7 @@ endCta: none
 
 ## ⑫ ソフィーナ iP 薬用 角層トーニングセラム｜シミ予防・肌あれ予防・乾燥くすみ
 
-![ソフィーナ iP 薬用 角層トーニングセラム・本品](/images/products/midprice-skincare-brand-guide-sofina-toning-official.jpg)
+![ソフィーナ iP 薬用 角層トーニングセラム](/images/products/midprice-skincare-brand-guide-sofina-toning-official.jpg#purchase=midprice-skincare-brand-guide-12)
 
 30mL／6,600円（税込）・医薬部外品
 
@@ -194,7 +194,7 @@ endCta: none
 
 ## ⑬ ソフィーナ iP ゴールデンタイムリペア 深夜浸透クリーム｜夜の集中保湿
 
-![ソフィーナ iP ゴールデンタイムリペア 深夜浸透クリーム・本品](/images/products/midprice-skincare-brand-guide-sofina-cream-official.jpg)
+![ソフィーナ iP ゴールデンタイムリペア 深夜浸透クリーム](/images/products/midprice-skincare-brand-guide-sofina-cream-official.jpg#purchase=midprice-skincare-brand-guide-13)
 
 55g／3,190円（税込）・化粧品
 
@@ -210,7 +210,7 @@ endCta: none
 
 ## ⑭ ONE BY KOSÉ クリアピール セラム｜古い角質・角栓によるざらつき
 
-![ONE BY KOSÉ クリアピール セラム・本品](/images/products/midprice-skincare-brand-guide-kose-peel-official.jpg)
+![ONE BY KOSÉ クリアピール セラム](/images/products/midprice-skincare-brand-guide-kose-peel-official.jpg#purchase=midprice-skincare-brand-guide-14)
 
 120mL／4,070円（税込）・化粧品
 
@@ -220,7 +220,7 @@ endCta: none
 
 ## ⑮ ONE BY KOSÉ セラムヴェール ローション｜角層の水分不足・乾燥
 
-![ONE BY KOSÉ セラムヴェール ローション・本品](/images/products/midprice-skincare-brand-guide-kose-lotion-official.jpg)
+![ONE BY KOSÉ セラムヴェール ローション](/images/products/midprice-skincare-brand-guide-kose-lotion-official.jpg#purchase=midprice-skincare-brand-guide-15)
 
 180mL／3,300円（税込）・化粧品
 
@@ -230,7 +230,7 @@ endCta: none
 
 ## ⑯ ONE BY KOSÉ メラノショット P｜シミ予防
 
-![ONE BY KOSÉ メラノショット P・本品](/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg)
+![ONE BY KOSÉ メラノショット P](/images/products/midprice-skincare-brand-guide-kose-melano-official.jpg#purchase=midprice-skincare-brand-guide-16)
 
 40mL／6,270円（税込）・医薬部外品
 
