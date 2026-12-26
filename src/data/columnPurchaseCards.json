@@ -1,0 +1,193 @@
+{
+  "aqualabel-golden-gel-lotion-combinations": {
+    "/images/products/aqualabel-gelcream-ex-golden.jpg": {
+      "id": "aqualabel-golden",
+      "brand": "AQUALABEL / アクアレーベル",
+      "name": "スペシャルジェルクリーム EX（ゴールデンリペア）",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 90g",
+          "detail": "90g・本体",
+          "image": "/images/products/aqualabel-gelcream-ex-golden.jpg",
+          "imageCredit": "出典：資生堂公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,958",
+          "official": "https://www.shiseido.co.jp/aqua/gelcream/goldenrepair/"
+        },
+        {
+          "label": "詰替 81g",
+          "detail": "81g・つめかえ用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-gold-refill.jpg",
+          "imageCredit": "出典：資生堂公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0HD6WQLGB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4909978282660%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,705",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J07401.html"
+        },
+        {
+          "label": "増量 108g",
+          "detail": "108g・数量限定の増量版",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-gold-large.jpg",
+          "imageCredit": "出典：資生堂公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0HM6KYBXJ/ref=nosim?tag=yyy0410mmm-22",
+          "official": "https://www.shiseido.co.jp/sw/onlinestore/products/J13501.html"
+        }
+      ]
+    },
+    "/images/products/chifure-ta-lotion.jpg": {
+      "id": "chifure-ta",
+      "brand": "ちふれ",
+      "name": "美白化粧水 TA",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 180mL",
+          "detail": "180mL・本体",
+          "image": "/images/products/chifure-ta-lotion.jpg",
+          "imageCredit": "出典：ちふれ公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,100",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2984/"
+        },
+        {
+          "label": "詰替 150mL",
+          "detail": "150mL・詰替用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-chifure-refill.jpg",
+          "imageCredit": "出典：ちふれ公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0C847HY9Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4974972298511%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://onlineshop.chifure-group.jp/shop/g/g2985/"
+        }
+      ]
+    },
+    "/images/products/aqualabel-golden-gel-lotion-combinations-hadalabo-official.jpg": {
+      "id": "hadalabo-hari",
+      "brand": "肌ラボ",
+      "name": "極潤 薬用ハリ化粧水",
+      "axis": "容量・セット",
+      "variants": [
+        {
+          "label": "本体 170mL",
+          "detail": "170mL・本体",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-hadalabo-official.jpg",
+          "imageCredit": "出典：ロート製薬公式",
+          "amazon": "https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,221",
+          "official": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujun-aging/171255.html",
+          "priceLabel": "ロート公式通販（税込）"
+        },
+        {
+          "label": "詰替 170mL",
+          "detail": "170mL・つめかえ用",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-hadalabo-refill.jpg",
+          "imageCredit": "出典：ロート製薬公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0H6HR8FZK/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4987241171262%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://jp.rohto.com/hadalabo/aging-lotion/"
+        },
+        {
+          "label": "詰替 2個セット",
+          "detail": "170mL×2個＋サシェット",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-hadalabo-refill.jpg",
+          "imageCredit": "詰替2個のイメージ（サシェットは購入先で確認）",
+          "amazon": "https://www.amazon.co.jp/dp/B0C657NXHD/ref=nosim?tag=yyy0410mmm-22",
+          "official": "https://jp.rohto.com/hadalabo/aging-lotion/",
+          "quantity": 2
+        }
+      ]
+    },
+    "/images/products/aqualabel-golden-gel-lotion-combinations-tvert-official.jpg": {
+      "id": "tvert-ga-moist",
+      "brand": "トゥヴェール",
+      "name": "バランシングGAローション モイスト",
+      "axis": "セット",
+      "variants": [
+        {
+          "label": "単品 100mL",
+          "detail": "モイスト・100mL",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-tvert-official.jpg",
+          "imageCredit": "出典：トゥヴェール公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0FJXD8J5D/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F352%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,100",
+          "official": "https://www.tvert.jp/shop/products/90",
+          "note": "楽天はモイストを選択",
+          "priceLabel": "メーカー公式通販（税込）"
+        },
+        {
+          "label": "2本セット",
+          "detail": "モイスト・100mL×2本",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-tvert-official.jpg",
+          "imageCredit": "同じ商品の2本セットのイメージ",
+          "amazon": "https://www.amazon.co.jp/dp/B0FM3ZNWLC/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F418%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.tvert.jp/shop/products/90",
+          "note": "楽天はモイスト2本を選択",
+          "quantity": 2
+        }
+      ]
+    },
+    "/images/products/aqualabel-golden-gel-lotion-combinations-carte-official.jpg": {
+      "id": "carte-hd-spray",
+      "brand": "カルテHD",
+      "name": "モイスチュア フェイス＆ボディスプレー",
+      "axis": "容量",
+      "variants": [
+        {
+          "label": "通常 150g",
+          "detail": "150g・通常サイズ",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-carte-official.jpg",
+          "imageCredit": "出典：カルテHD公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0D25MVJKH/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572599%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,980",
+          "official": "https://carte-beauty.com/site/g/gPHSQ/",
+          "priceLabel": "メーカー公式通販（税込）"
+        },
+        {
+          "label": "ミニ 60g",
+          "detail": "60g・ミニサイズ",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-carte-mini.jpg",
+          "imageCredit": "出典：カルテHD公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0D25DTLMJ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572605%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥990",
+          "official": "https://carte-beauty.com/site/g/gPHSP/",
+          "priceLabel": "メーカー公式通販（税込）"
+        }
+      ]
+    },
+    "/images/products/aqualabel-golden-gel-lotion-combinations-curel-official.jpg": {
+      "id": "curel-lotion-iii",
+      "brand": "キュレル",
+      "name": "潤浸保湿 化粧水 III とてもしっとり",
+      "axis": "容量・形態",
+      "variants": [
+        {
+          "label": "本体 150mL",
+          "detail": "III とてもしっとり・150mL",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-curel-official.jpg",
+          "imageCredit": "出典：花王公式",
+          "amazon": "https://www.amazon.co.jp/dp/B001JF7Z2Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4901301236180%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥2,090",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+          "priceLabel": "花王公式通販（税込）"
+        },
+        {
+          "label": "詰替 130mL",
+          "detail": "III とてもしっとり・130mL",
+          "image": "/images/products/aqualabel-golden-gel-lotion-combinations-curel-refill.jpg",
+          "imageCredit": "出典：花王公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0B53KY42L/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkusuriaoki-r%2F4901301411273%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301411273/"
+        }
+      ]
+    }
+  }
+}

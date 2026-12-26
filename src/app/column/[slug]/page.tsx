@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import ReactMarkdown, { type Components } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
+import ColumnPurchaseCard, { type ColumnPurchaseData } from '@/components/ColumnPurchaseCard'
+import columnPurchaseData from '@/data/columnPurchaseCards.json'
 
 // 横スクロール可能なテーブルラッパー（スマホでセル列がズレるのを防ぐ）
 const mdComponents: Components = {
@@ -60,6 +62,30 @@ const mdComponents: Components = {
     </div>
   ),
 }
+
+// Opt-in per article and exact product image; comparison tables, illustrations,
+// and all other articles retain their original Markdown rendering.
+function componentsForColumn(slug: string): Components {
+  const cards = (columnPurchaseData as unknown as Record<string, Record<string, ColumnPurchaseData>>)[slug]
+  if (!cards) return mdComponents
+  return {
+    ...mdComponents,
+    p: ({ node, children, ...props }) => {
+      const content = node?.children
+      const only = content?.length === 1 ? content[0] : undefined
+      if (only?.type === 'element' && only.tagName === 'img') {
+        const source = only.properties.src
+        const product = typeof source === 'string' ? cards[source] : undefined
+        if (product) return <ColumnPurchaseCard product={product} />
+      }
+      // Current pilot article has a purchase card for every product section.
+      // Keep source Markdown links for link QA, but don't print them twice.
+      if (slug === 'aqualabel-golden-gel-lotion-combinations' && content?.[0]?.type === 'text' && content[0].value.startsWith('🛒 購入先：')) return null
+      const isDisclosure = only?.type === 'text' && only.value === '本記事はアフィリエイト広告を掲載しています。'
+      return <p {...props} className={isDisclosure ? 'affiliate-disclosure' : undefined}>{children}</p>
+    },
+  }
+}
 import { getAllSlugs, getArticle, getAllArticles, resolveCta, splitBodyAtMiddleH2 } from '@/lib/articles'
 import ArticleCTA from '@/components/ArticleCTA'
 import ArticleAuthor from '@/components/ArticleAuthor'
@@ -108,6 +134,7 @@ export default async function ColumnPage({ params }: Props) {
   const { slug } = await params
   const a = getArticle('column', slug)
   if (!a) notFound()
+  const articleComponents = componentsForColumn(slug)
 
   // 関連記事（同タグ最大3本、自分以外）
   const related = getAllArticles('column')
@@ -280,14 +307,14 @@ export default async function ColumnPage({ params }: Props) {
             className="px-6 pb-4 prose-yun"
             style={{ fontFamily: 'var(--font-jp)', color: 'var(--ink)' }}
           >
-            <ReactMarkdown remarkPlugins={[remarkGfm]} components={mdComponents}>{split.before}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={articleComponents}>{split.before}</ReactMarkdown>
           </article>
           <ArticleCTA variant="mid" target={cta.mid} />
           <article
             className="px-6 pb-8 prose-yun"
             style={{ fontFamily: 'var(--font-jp)', color: 'var(--ink)' }}
           >
-            <ReactMarkdown remarkPlugins={[remarkGfm]} components={mdComponents}>{split.after}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={articleComponents}>{split.after}</ReactMarkdown>
           </article>
         </>
       ) : (
@@ -295,7 +322,7 @@ export default async function ColumnPage({ params }: Props) {
           className="px-6 pb-8 prose-yun"
           style={{ fontFamily: 'var(--font-jp)', color: 'var(--ink)' }}
         >
-          <ReactMarkdown remarkPlugins={[remarkGfm]} components={mdComponents}>{a.body}</ReactMarkdown>
+          <ReactMarkdown remarkPlugins={[remarkGfm]} components={articleComponents}>{a.body}</ReactMarkdown>
         </article>
       )}
 

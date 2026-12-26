@@ -15,17 +15,17 @@ endCta: none
 
 シミ予防もしたいのか、シワ改善を取り入れたいのか、乾燥して毛穴が気になるのか。先に目的を決めてから化粧水を選ぶと、同じ保湿アイテムをいくつも重ねる必要もなくなります。
 
-金ジェル本体（90g・参考小売価格1,958円）：[資生堂公式](https://www.shiseido.co.jp/aqua/gelcream/goldenrepair/) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+金ジェル本体（90g・参考小売価格1,958円）：[資生堂公式](https://www.shiseido.co.jp/aqua/gelcream/goldenrepair/) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22)
 
 ## まず結論｜肌悩み別の化粧水5選
 
 | 悩み | 金ジェルに合わせる化粧水 | 追加できるケア | 容量・価格（税込） | 購入先 |
 |---|---|---|---|---|
-| シミ予防・肌荒れ | ちふれ 美白化粧水 TA | トラネキサム酸（美白・肌あれ防止有効成分） | 180mL・1,100円 | [公式](https://onlineshop.chifure-group.jp/shop/g/g2984/) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10032791%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1) |
-| シワ改善・シミ予防 | 肌ラボ 極潤 薬用ハリ化粧水 | ナイアシンアミド（有効成分） | 170mL・1,221円（公式通販） | [公式](https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujun-aging/171255.html) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
-| 乾燥による毛穴の目立ち・キメ | トゥヴェール バランシングGAローション モイスト | グリシルグリシン6%、アゼライン酸誘導体 | 100mL・2,100円 | [公式](https://www.tvert.jp/shop/products/90) ／ [楽天（モイストを選択）](https://hb.afl.rakuten.co.jp/ichiba/2c9f7caa.f2f3298f.2c9f7cab.d225e2f2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F352%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) |
-| 忙しい朝・手軽な全身保湿 | カルテHD モイスチュア フェイス＆ボディスプレー | ヘパリン類似物質、グリチルリチン酸ジカリウム（有効成分） | 60g・990円／150g・1,980円 | [公式](https://carte-beauty.com/site/g/gPHSQ/) ／ [楽天（60g）](https://hb.afl.rakuten.co.jp/hgc/g00qvyfa.fhlembc3.g00qvyfa.fhlen102/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572605%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10115400%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1) |
-| 乾燥で肌荒れしやすい | キュレル 潤浸保湿 化粧水 III とてもしっとり | アラントイン（有効成分）、セラミド機能成分 | 150mL・2,090円 | [公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/) ／ [楽天](https://item.rakuten.co.jp/matsukiyo/4901301236180/) |
+| シミ予防・肌荒れ | ちふれ 美白化粧水 TA | トラネキサム酸（美白・肌あれ防止有効成分） | 180mL・1,100円 | [公式](https://onlineshop.chifure-group.jp/shop/g/g2984/) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22) |
+| シワ改善・シミ予防 | 肌ラボ 極潤 薬用ハリ化粧水 | ナイアシンアミド（有効成分） | 170mL・1,221円（公式通販） | [公式](https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujun-aging/171255.html) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22) |
+| 乾燥による毛穴の目立ち・キメ | トゥヴェール バランシングGAローション モイスト | グリシルグリシン6%、アゼライン酸誘導体 | 100mL・2,100円 | [公式](https://www.tvert.jp/shop/products/90) ／ [楽天（モイストを選択）](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F352%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0FJXD8J5D/ref=nosim?tag=yyy0410mmm-22) |
+| 忙しい朝・手軽な全身保湿 | カルテHD モイスチュア フェイス＆ボディスプレー | ヘパリン類似物質、グリチルリチン酸ジカリウム（有効成分） | 60g・990円／150g・1,980円 | [公式](https://carte-beauty.com/site/g/gPHSQ/) ／ [楽天（150g）](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572599%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon（150g）](https://www.amazon.co.jp/dp/B0D25MVJKH/ref=nosim?tag=yyy0410mmm-22) |
+| 乾燥で肌荒れしやすい | キュレル 潤浸保湿 化粧水 III とてもしっとり | アラントイン（有効成分）、セラミド機能成分 | 150mL・2,090円 | [公式](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4901301236180%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B001JF7Z2Q/ref=nosim?tag=yyy0410mmm-22) |
 
 ※美白はメラニンの生成を抑え、シミ・そばかすを防ぐこと。毛穴の目立ちは乾燥によるもの。すべて併用する必要はありません。価格は2026年12月27日確認の公式掲載価格・参考小売価格（税込）。販売店により変動します。
 
@@ -47,7 +47,7 @@ endCta: none
 
 [資生堂公式商品情報](https://www.shiseido.co.jp/aqua/gelcream/goldenrepair/)
 
-🛒 購入先：[楽天（90g）](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+🛒 購入先：[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0HD78J1GH/ref=nosim?tag=yyy0410mmm-22)
 
 ## ② ちふれ 美白化粧水 TA｜シミ予防も肌荒れ予防もしたい
 
@@ -59,7 +59,7 @@ endCta: none
 
 [ちふれ公式商品情報](https://www.chifure.co.jp/products/skinlotion/2984/)
 
-🛒 購入先：[楽天（180mL）](https://hb.afl.rakuten.co.jp/hgc/g00ufaua.fhlem24c.g00ufaua.fhlenb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10032791%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
+🛒 購入先：[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4974972298412%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0C844QHTB/ref=nosim?tag=yyy0410mmm-22)
 
 ## ③ 肌ラボ 極潤 薬用ハリ化粧水｜シワ改善とシミ予防を1本で
 
@@ -71,7 +71,7 @@ endCta: none
 
 [ロート製薬公式商品情報](https://jp.rohto.com/hadalabo/aging-lotion/)
 
-🛒 購入先：[楽天（170mL）](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+🛒 購入先：[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987241171255%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B09C7LPC7M/ref=nosim?tag=yyy0410mmm-22)
 
 ## ④ トゥヴェール バランシングGAローション モイスト｜乾燥による毛穴の目立ち・キメをケア
 
@@ -85,7 +85,7 @@ endCta: none
 
 [トゥヴェール公式商品情報](https://www.tvert.jp/shop/products/90)
 
-🛒 購入先：[楽天（モイストを選択）](https://hb.afl.rakuten.co.jp/ichiba/2c9f7caa.f2f3298f.2c9f7cab.d225e2f2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F352%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
+🛒 購入先：[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F352%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0FJXD8J5D/ref=nosim?tag=yyy0410mmm-22)
 
 ## ⑤ カルテHD モイスチュア フェイス＆ボディスプレー｜朝の時短保湿に
 
@@ -99,7 +99,7 @@ endCta: none
 
 [カルテHD公式商品情報](https://carte-beauty.com/site/p/phspy_2402.aspx)
 
-🛒 購入先：[公式（150g）](https://carte-beauty.com/site/g/gPHSQ/) ／ [楽天（60g）](https://hb.afl.rakuten.co.jp/hgc/g00qvyfa.fhlembc3.g00qvyfa.fhlen102/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572605%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10115400%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
+🛒 購入先：[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710572599%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B0D25MVJKH/ref=nosim?tag=yyy0410mmm-22)
 
 ## ⑥ キュレル 潤浸保湿 化粧水 III とてもしっとり｜乾燥と肌荒れに
 
@@ -113,7 +113,7 @@ endCta: none
 
 [花王公式商品情報](https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/)
 
-🛒 購入先：[楽天（150mL）](https://item.rakuten.co.jp/matsukiyo/4901301236180/)
+🛒 購入先：[楽天](https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4901301236180%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9) ／ [Amazon](https://www.amazon.co.jp/dp/B001JF7Z2Q/ref=nosim?tag=yyy0410mmm-22)
 
 ## 組み合わせ方と使う順番
 
