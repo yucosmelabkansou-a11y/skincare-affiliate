@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740">
+<rect width="1200" height="740" rx="24" fill="#fffaf7"/>
+<g font-family="sans-serif" fill="#473c3a">
+<text x="600" y="70" text-anchor="middle" font-size="46" font-weight="bold">朝・夜でクリームを選ぶ基準</text>
+<rect x="55" y="118" width="520" height="270" rx="24" fill="#ffedd3" stroke="#e6c99d" stroke-width="3"/>
+<rect x="625" y="118" width="520" height="270" rx="24" fill="#e9e5f3" stroke="#c6bdd9" stroke-width="3"/>
+<text x="315" y="178" text-anchor="middle" font-size="42" font-weight="bold">朝</text><text x="885" y="178" text-anchor="middle" font-size="42" font-weight="bold">夜</text>
+<text x="315" y="236" text-anchor="middle" font-size="34">肌なじみ・時短</text><text x="315" y="288" text-anchor="middle" font-size="30">UVと重ねやすい感触</text><text x="315" y="339" text-anchor="middle" font-size="28">朝用UVは使用量を守る</text>
+<text x="885" y="236" text-anchor="middle" font-size="34">乾燥・肌悩み</text><text x="885" y="288" text-anchor="middle" font-size="30">水分と油分を守る</text><text x="885" y="339" text-anchor="middle" font-size="28">乾燥しやすい部分に重ねる</text>
+<rect x="55" y="420" width="1090" height="228" rx="24" fill="white" stroke="#d6c7c1" stroke-width="3"/>
+<text x="600" y="464" text-anchor="middle" font-size="32" font-weight="bold">保湿は、水分を補う × 蒸発を抑える</text>
+<rect x="112" y="493" width="976" height="34" rx="16" fill="#ecd2b6"/>
+<g fill="#dce5ef" stroke="#c5d4e6" stroke-width="2"><rect x="112" y="533" width="235" height="31" rx="12"/><rect x="359" y="533" width="235" height="31" rx="12"/><rect x="606" y="533" width="235" height="31" rx="12"/><rect x="853" y="533" width="235" height="31" rx="12"/></g>
+<text x="600" y="608" text-anchor="middle" font-size="29">保湿成分と油性成分の膜で角層のうるおいを守る</text>
+<text x="1120" y="701" text-anchor="end" font-size="24">選び方の模式図（ゆん作成・製品の効果比較ではありません）</text>
+</g></svg>
