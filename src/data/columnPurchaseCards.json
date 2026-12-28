@@ -3305,5 +3305,83 @@
         }
       ]
     }
+  },
+  "milk-cream-layering-guide": {
+    "/images/products/milk-cream-layering-guide-01.jpg#purchase=milk-cream-layering-guide-01": {
+      "id": "milk-cream-layering-guide-01",
+      "brand": "ケアセラ",
+      "name": "AP 高保湿先行バリア乳液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "130mL",
+          "detail": "130mL",
+          "image": "/images/products/milk-cream-layering-guide-01.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "amazon": "https://www.amazon.co.jp/dp/B0D9YDRN1Q/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/2c9b55ec.133d6de7.2c9b55ed.4f4923fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4987241195206%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥1,870",
+          "priceLabel": "参考価格（税込）",
+          "official": "https://www.shop.rohto.co.jp/category/skincare/carecera/195206.html"
+        }
+      ]
+    },
+    "/images/products/milk-cream-layering-guide-02.jpg#purchase=milk-cream-layering-guide-02": {
+      "brand": "トゥヴェール",
+      "name": "ナノエマルジョン",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "60mL",
+          "detail": "60mL",
+          "amazon": "https://www.amazon.co.jp/dp/B01LX1FX5B/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00uhwla.fhlem8a1.g00uhwla.fhlen28b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbungen-shop%2Ftout-sk-4582389240063%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbungen-shop%2Fi%2F10003347%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,610",
+          "image": "/images/products/milk-cream-layering-guide-02.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "official": "https://www.tvert.jp/shop/products/tvt004-2207tv0355",
+          "priceLabel": "公式通販価格（税込）"
+        }
+      ],
+      "id": "milk-cream-layering-guide-02"
+    },
+    "/images/products/milk-cream-layering-guide-03.jpg#purchase=milk-cream-layering-guide-03": {
+      "id": "milk-cream-layering-guide-03",
+      "brand": "ソフィーナ iP",
+      "name": "ゴールデンタイムリペア 深夜浸透クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "55g",
+          "detail": "55g",
+          "image": "/images/products/milk-cream-layering-guide-03.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301446466/",
+          "amazon": "https://www.amazon.co.jp/dp/B0DH4Q5YHM/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qawwa.fhlem690.g00qawwa.fhlen929/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmecomonline%2F1000195083%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmecomonline%2Fi%2F10163835%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,190",
+          "priceLabel": "公式通販価格（税込）"
+        }
+      ]
+    },
+    "/images/products/milk-cream-layering-guide-04.jpg#purchase=milk-cream-layering-guide-04": {
+      "id": "milk-cream-layering-guide-04",
+      "brand": "AESTURA",
+      "name": "アトバリア365 クリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "80mL",
+          "detail": "80mL",
+          "image": "/images/products/milk-cream-layering-guide-04.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "amazon": "https://www.amazon.co.jp/dp/B09YDCCJBJ/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00tkm5a.fhlem122.g00tkm5a.fhlenc82/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflytoyou%2F1121057809%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fflytoyou%2Fi%2F10001453%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1",
+          "reference": "¥3,300",
+          "priceLabel": "参考価格（税込）",
+          "official": "https://jp.aestura.com/products/atobarrier365-cream"
+        }
+      ]
+    }
   }
 }

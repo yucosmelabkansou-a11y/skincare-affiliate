@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">保湿の2つの役割</title><desc id="desc">肌にうるおいを与えることと水分蒸発を抑えることを示した模式図。</desc>
+<rect width="1000" height="460" rx="20" fill="#faf7f3"/>
+<g font-family="'Hiragino Sans','Noto Sans JP',sans-serif" text-anchor="middle" fill="#4b3d39"><text x="500" y="55" font-size="30" font-weight="700">保湿で大切な2つの役割</text>
+<rect x="35" y="91" width="450" height="330" rx="18" fill="#fff"/><rect x="515" y="91" width="450" height="330" rx="18" fill="#fff"/>
+<text x="260" y="135" font-size="24" font-weight="700">うるおいを与える</text><text x="740" y="135" font-size="24" font-weight="700">水分を逃がしにくくする</text>
+<g fill="#efd6ce"><rect x="75" y="242" width="370" height="91" rx="8"/><rect x="555" y="242" width="370" height="91" rx="8"/></g>
+<g fill="#d7e8eb" stroke="#6b98aa" stroke-width="3"><path d="M195 168 Q205 181 205 194 A12 12 0 0 1 181 194 Q181 184 195 168Z"/><path d="M260 165 Q275 184 275 198 A15 15 0 0 1 245 198 Q245 184 260 165Z"/><path d="M325 168 Q339 184 339 194 A12 12 0 0 1 315 194 Q315 181 325 168Z"/></g>
+<g stroke="#6b98aa" stroke-width="4" fill="none" stroke-linecap="round"><path d="M195 211 V233 l-7 -8 m7 8 7 -8"/><path d="M260 216 V233 l-7 -8 m7 8 7 -8"/><path d="M325 211 V233 l-7 -8 m7 8 7 -8"/></g>
+<rect x="555" y="228" width="370" height="14" rx="7" fill="#e5bd78"/><g stroke="#6b98aa" stroke-width="4" fill="none" stroke-linecap="round"><path d="M660 290 V255 l-8 8 m8 -8 8 8"/><path d="M740 290 V255 l-8 8 m8 -8 8 8"/><path d="M820 290 V255 l-8 8 m8 -8 8 8"/></g>
+<g fill="#6b98aa"><circle cx="135" cy="278" r="8"/><circle cx="215" cy="305" r="8"/><circle cx="305" cy="278" r="8"/><circle cx="375" cy="305" r="8"/></g>
+<text x="260" y="371" font-size="20">保湿成分などで角層に水分を補う</text><text x="740" y="371" font-size="20">油性成分などで水分蒸発を抑える</text>
+<text x="500" y="446" font-size="15" fill="#796b65">考え方を示す模式図。乳液・クリームの効果は処方によって異なります。</text></g></svg>
