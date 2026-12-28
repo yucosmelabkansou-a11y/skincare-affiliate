@@ -66,7 +66,7 @@ endCta: products
 | 特徴成分（すべて保湿成分） | 8種の天然型セラミド、ペプチドCP、グリチルリチン酸2K、ワセリン |
 | その他 | 低刺激性、弱酸性、無香料、パラベンフリー、アルコール（エタノール）フリー、敏感肌の方の協力によるパッチテスト済み、アレルギーテスト済み（すべての方にアレルギー・刺激が起こらないわけではありません） |
 
-[Amazon](https://www.amazon.co.jp/dp/B0D9YDRN1Q/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/hgc/g00px3sa.fhleme7b.g00px3sa.fhlen7d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenergy%2Fal-4987241195206-ha%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenergy%2Fi%2F10092002%2F&rafcid=wsc_i_is_ee1229f7-691f-4a67-9e6c-9d1f5819b2d1)
+[Amazon](https://www.amazon.co.jp/dp/B0D9YDRN1Q/ref=nosim?tag=yyy0410mmm-22) ／ [楽天](https://hb.afl.rakuten.co.jp/ichiba/2c9b55ec.133d6de7.2c9b55ed.4f4923fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4987241195206%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9)
 
 ### 仕組み
 
