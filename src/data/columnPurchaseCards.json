@@ -3383,5 +3383,83 @@
         }
       ]
     }
+  },
+  "onebykose-lotion-comparison": {
+    "/images/products/onebykose-lotion-comparison-01.jpg#purchase=onebykose-lotion-comparison-01": {
+      "id": "onebykose-lotion-comparison-01",
+      "brand": "ONE BY KOSÉ",
+      "name": "ザ リンクレス ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/onebykose-lotion-comparison-01.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4971710643978%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUUA/",
+          "amazon": "https://www.amazon.co.jp/dp/B0H3K8TPHG/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,960",
+          "priceLabel": "公式通販価格（税込）"
+        }
+      ]
+    },
+    "/images/products/onebykose-lotion-comparison-02.jpg#purchase=onebykose-lotion-comparison-02": {
+      "id": "onebykose-lotion-comparison-02",
+      "brand": "ONE BY KOSÉ",
+      "name": "セラムヴェール ローション",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "180mL",
+          "detail": "180mL",
+          "image": "/images/products/onebykose-lotion-comparison-02.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710599923%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUSG/",
+          "amazon": "https://www.amazon.co.jp/dp/B0FBVBXMYK/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥3,300",
+          "priceLabel": "公式通販価格（税込）"
+        }
+      ]
+    },
+    "/images/products/onebykose-lotion-comparison-03.jpg#purchase=onebykose-lotion-comparison-03": {
+      "id": "onebykose-lotion-comparison-03",
+      "brand": "ONE BY KOSÉ",
+      "name": "セラム シールド",
+      "axis": "商品",
+      "variants": [
+        {
+          "amazon": "https://www.amazon.co.jp/dp/B0C6LSY9SF/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmeavenue%2F4971710565065-free%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/onebykose-lotion-comparison-03.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "reference": "¥5,940",
+          "priceLabel": "公式通販価格（税込）",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUSC/"
+        }
+      ]
+    },
+    "/images/products/onebykose-lotion-comparison-04.jpg#purchase=onebykose-lotion-comparison-04": {
+      "brand": "ONE BY KOSÉ",
+      "name": "セラムヴェール ディープリペア",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "60mL",
+          "detail": "60mL",
+          "amazon": "https://www.amazon.co.jp/dp/B0D62W6S4H/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710577341%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "reference": "¥5,940",
+          "image": "/images/products/onebykose-lotion-comparison-04.jpg",
+          "imageCredit": "画像：メーカー公式",
+          "official": "https://maison.kose.co.jp/site/onebykose/g/gMUXA/",
+          "priceLabel": "公式通販価格（税込）"
+        }
+      ],
+      "id": "onebykose-lotion-comparison-04"
+    }
   }
 }

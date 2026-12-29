@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">2つの化粧水の処方イメージ</title><desc id="desc">ザ リンクレスはイオン化カプセル浸透技術、セラムヴェールはうるおいを角層にとどめる処方。</desc>
+<rect width="1000" height="460" rx="20" fill="#faf7f3"/>
+<g font-family="'Hiragino Sans','Noto Sans JP',sans-serif" text-anchor="middle" fill="#4b3d39"><text x="500" y="54" font-size="30" font-weight="700">2つの化粧水の保湿アプローチ</text>
+<rect x="35" y="90" width="450" height="330" rx="18" fill="#fff"/><rect x="515" y="90" width="450" height="330" rx="18" fill="#fff"/>
+<text x="260" y="132" fill="#925f65" font-size="24" font-weight="700">ザ リンクレス</text><text x="740" y="132" fill="#58718e" font-size="24" font-weight="700">セラムヴェール</text>
+<text x="260" y="166" font-size="21">イオン化カプセル浸透技術</text><text x="740" y="166" font-size="21">ディープハイドロテクノロジー</text>
+<g fill="#f1d9d3"><rect x="75" y="252" width="370" height="90" rx="8"/><rect x="555" y="252" width="370" height="90" rx="8"/></g>
+<g fill="#f8e5e9" stroke="#b67b85" stroke-width="3"><circle cx="160" cy="210" r="20"/><circle cx="260" cy="205" r="20"/><circle cx="360" cy="210" r="20"/></g>
+<g fill="#a25867" font-size="24" font-weight="700"><text x="160" y="218">+</text><text x="260" y="213">+</text><text x="360" y="218">+</text></g>
+<g stroke="#9d6975" stroke-width="3" fill="none"><path d="M160 233 V250 l-5 -6 m5 6 5 -6"/><path d="M260 228 V250 l-5 -6 m5 6 5 -6"/><path d="M360 233 V250 l-5 -6 m5 6 5 -6"/></g>
+<g font-size="20" fill="#806c64"><text x="160" y="277">−</text><text x="260" y="277">−</text><text x="360" y="277">−</text></g>
+<g fill="#70a6ba"><circle cx="620" cy="279" r="8"/><circle cx="685" cy="315" r="8"/><circle cx="740" cy="280" r="8"/><circle cx="800" cy="315" r="8"/><circle cx="860" cy="279" r="8"/></g>
+<g stroke="#9bbecb" stroke-width="5" stroke-linecap="round"><path d="M610 240h260" stroke-dasharray="18 10"/></g>
+<text x="260" y="385" font-size="21">うるおい成分を角層へ届ける</text><text x="740" y="385" font-size="21">角層にうるおいをとどめる</text>
+<text x="500" y="446" font-size="15" fill="#796b65">メーカー説明をもとにした模式図。比較試験結果ではありません。</text>
+</g></svg>
