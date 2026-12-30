@@ -3461,5 +3461,63 @@
       ],
       "id": "onebykose-lotion-comparison-04"
     }
+  },
+  "curel-moisturizing-cream-balm-comparison": {
+    "/images/products/curel-moisture-official.jpg#purchase=curel-moisturizing-cream-balm-comparison-01": {
+      "id": "curel-moisturizing-cream-balm-comparison-01",
+      "brand": "キュレル",
+      "name": "潤浸保湿 フェイスクリーム",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "40g",
+          "detail": "40g",
+          "image": "/images/products/curel-moisture-official.jpg",
+          "imageCredit": "画像：花王公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa002256000016%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "amazon": "https://www.amazon.co.jp/dp/B001JF0MRG/ref=nosim?tag=yyy0410mmm-22",
+          "reference": "¥2,970",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-body-cream-90g-official.jpg#purchase=curel-moisturizing-cream-balm-comparison-02": {
+      "id": "curel-moisturizing-cream-balm-comparison-02",
+      "brand": "キュレル",
+      "name": "クリーム（ジャー）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "90g",
+          "detail": "90g",
+          "image": "/images/products/curel-body-cream-90g-official.jpg",
+          "imageCredit": "画像：花王公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa001256000567%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301210708/",
+          "reference": "¥1,650",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-moisture-balm-70g-official.jpg#purchase=curel-moisturizing-cream-balm-comparison-03": {
+      "id": "curel-moisturizing-cream-balm-comparison-03",
+      "brand": "キュレル",
+      "name": "モイスチャーバーム（ジャー）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "70g",
+          "detail": "70g",
+          "image": "/images/products/curel-moisture-balm-70g-official.jpg",
+          "imageCredit": "画像：花王公式商品画像",
+          "amazon": "https://www.amazon.co.jp/dp/B07GR182MK/ref=nosim?tag=yyy0410mmm-22",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/37b19720.08bc207d.37b19721.21e05540/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301349583%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
+          "reference": "¥1,980",
+          "priceLabel": "記事掲載時の価格（税込）",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301349583/"
+        }
+      ]
+    }
   }
 }

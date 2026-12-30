@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" role="img" aria-labelledby="title desc">
+<title id="title">ラメラinオイル処方の概念図</title><desc id="desc">油相で囲まれた水相の内部に、層状に並ぶセラミド機能成分などを示す。</desc>
+<rect width="820" height="400" rx="18" fill="#faf6f2"/>
+<text x="410" y="47" text-anchor="middle" font-size="25" fill="#453b37" font-family="sans-serif">ラメラinオイル処方</text>
+<rect x="40" y="76" width="740" height="275" rx="18" fill="#f2d9bd" stroke="#cfa67f" stroke-width="2"/>
+<text x="66" y="110" font-size="20" fill="#775236" font-family="sans-serif">油相</text>
+<g fill="#dce9ee" stroke="#87aeba" stroke-width="3"><circle cx="250" cy="207" r="104"/><circle cx="552" cy="207" r="104"/></g>
+<g fill="none" stroke="#9a7770" stroke-width="8" stroke-linecap="round">
+<path d="M194 174 Q250 148 306 174 M194 196 Q250 170 306 196 M194 218 Q250 192 306 218 M194 240 Q250 214 306 240"/>
+<path d="M496 174 Q552 148 608 174 M496 196 Q552 170 608 196 M496 218 Q552 192 608 218 M496 240 Q552 214 608 240"/>
+</g>
+<text x="250" y="139" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#40636d">水相</text>
+<text x="552" y="139" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#40636d">水相</text>
+<text x="250" y="287" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#453b37">層状に並ぶ保湿成分</text>
+<text x="552" y="287" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#453b37">層状に並ぶ保湿成分</text>
+<text x="410" y="382" text-anchor="middle" font-size="15" fill="#665a55" font-family="sans-serif">油相で水相を包み、保湿感が続くように設計（イメージ）</text>
+</svg>
