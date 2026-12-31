@@ -3519,5 +3519,43 @@
         }
       ]
     }
+  },
+  "ihada-curel-oil-serum-comparison": {
+    "/images/products/ihada-reset-oil-official.webp#purchase=ihada-curel-oil-serum-comparison-01": {
+      "id": "ihada-curel-oil-serum-comparison-01",
+      "brand": "イハダ",
+      "name": "薬用リセットオイル",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/products/ihada-reset-oil-official.webp",
+          "imageCredit": "画像：資生堂公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978261337%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/ihada/products/reset-oil.html",
+          "reference": "¥2,420",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/curel-moisture-oil-serum-official.webp#purchase=ihada-curel-oil-serum-comparison-02": {
+      "id": "ihada-curel-oil-serum-comparison-02",
+      "brand": "キュレル",
+      "name": "潤浸保湿 定着保湿オイル美容液",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "30mL",
+          "detail": "30mL",
+          "image": "/images/products/curel-moisture-oil-serum-official.webp",
+          "imageCredit": "画像：花王公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4901301471338%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301471338/",
+          "reference": "¥4,950",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
   }
 }

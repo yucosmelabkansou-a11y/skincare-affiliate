@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">イハダとキュレルのオイル美容液のベースの違い</title>
+<desc id="desc">イハダは水溶性成分の中にワセリンを配合、キュレルは油性成分の中にセラミド機能カプセルを配合した処方を模式的に対比する。</desc>
+<rect width="1200" height="640" fill="#faf6f2" rx="20"/>
+<text x="600" y="58" font-size="34" fill="#403b38" font-family="sans-serif" text-anchor="middle" font-weight="bold">「オイル美容液」でも処方のベースが違う</text>
+<rect x="58" y="94" width="522" height="474" rx="26" fill="#fff" stroke="#c8b8ad" stroke-width="3"/>
+<rect x="620" y="94" width="522" height="474" rx="26" fill="#fff" stroke="#c8b8ad" stroke-width="3"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#403b38">
+<text x="319" y="155" font-size="33" font-weight="bold">イハダ</text><text x="881" y="155" font-size="33" font-weight="bold">キュレル</text>
+<text x="319" y="198" font-size="24">水系ベース</text><text x="881" y="198" font-size="24">オイルベース</text>
+</g>
+<rect x="112" y="227" width="414" height="210" rx="25" fill="#e0f1f5" stroke="#85b9c5" stroke-width="3"/>
+<g fill="#fff1d9" stroke="#b99b69" stroke-width="2">
+<circle cx="182" cy="290" r="23"/><circle cx="309" cy="365" r="25"/><circle cx="434" cy="276" r="20"/><circle cx="439" cy="386" r="26"/><circle cx="222" cy="390" r="19"/><circle cx="350" cy="276" r="18"/>
+</g>
+<rect x="674" y="227" width="414" height="210" rx="25" fill="#f8e7cd" stroke="#b99b69" stroke-width="3"/>
+<g fill="#fff" stroke="#7fa6aa" stroke-width="9">
+<circle cx="750" cy="292" r="22"/><circle cx="890" cy="378" r="26"/><circle cx="1009" cy="291" r="23"/><circle cx="997" cy="386" r="23"/><circle cx="824" cy="288" r="21"/><circle cx="760" cy="389" r="20"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" font-size="24" fill="#403b38">
+<text x="319" y="479">水・水溶性保湿成分</text><text x="319" y="519">＋ 高精製ワセリン</text>
+<text x="881" y="479">油性成分</text><text x="881" y="519">＋ セラミド機能カプセル</text>
+<text x="600" y="606" font-size="18" fill="#726b66">模式図・粒径や配合比率は表していません</text>
+</g>
+</svg>
