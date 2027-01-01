@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect width="1200" height="620" rx="20" fill="#fbf8f4"/>
+<text x="600" y="51" font-family="sans-serif" font-weight="bold" font-size="29" text-anchor="middle" fill="#453b37">ジェルクリーム3種の処方の違い</text>
+<g font-family="sans-serif" text-anchor="middle" fill="#453b37">
+<g transform="translate(20,85)">
+<rect width="373" height="468" rx="18" stroke="#b5c5e5" stroke-width="3" fill="#f2f6fc"/>
+<text x="186" y="40" font-size="25" font-weight="bold" fill="#39588e">青｜3段階でうるおいケア</text>
+<rect x="25" y="83" width="323" height="65" rx="12" fill="#dbe7fa"/><text x="186" y="124" font-size="22">① 角層をうるおいでほぐす</text>
+<path d="M186 151 V176 m-8 -9 8 9 8 -9" fill="none" stroke="#6886b8" stroke-width="4"/>
+<rect x="25" y="183" width="323" height="65" rx="12" fill="#dbe7fa"/><text x="186" y="224" font-size="22">② 角層まで美容成分が浸透</text>
+<path d="M186 251 V276 m-8 -9 8 9 8 -9" fill="none" stroke="#6886b8" stroke-width="4"/>
+<rect x="25" y="283" width="323" height="65" rx="12" fill="#dbe7fa"/><text x="186" y="324" font-size="22">③ 保水ベールで密封</text>
+<path d="M35 390 Q186 377 337 390" fill="none" stroke="#7797cd" stroke-width="9" stroke-linecap="round"/>
+<rect x="38" y="401" width="297" height="30" rx="12" fill="#e8beae"/><text x="186" y="454" font-size="18">トリプルエフェクト処方</text>
+</g>
+<g transform="translate(413,85)">
+<rect width="373" height="468" rx="18" stroke="#e5b4b0" stroke-width="3" fill="#fff5f4"/>
+<text x="186" y="40" font-size="25" font-weight="bold" fill="#a34d48">赤｜軽さと保湿の両立</text>
+<rect x="32" y="91" width="309" height="201" rx="22" fill="#dceef4"/>
+<g fill="#f5c78f" stroke="#b98178" stroke-width="5"><circle cx="107" cy="145" r="30"/><circle cx="241" cy="153" r="34"/><circle cx="174" cy="236" r="36"/></g>
+<text x="186" y="320" font-size="20">水系ジェル中の美容オイル</text>
+<text x="186" y="350" font-size="19">ソフトシェルで安定化</text>
+<path d="M35 390 Q186 377 337 390" fill="none" stroke="#de9c73" stroke-width="9" stroke-linecap="round"/>
+<rect x="38" y="401" width="297" height="30" rx="12" fill="#e8beae"/><text x="186" y="454" font-size="18">モイストスムース処方</text>
+</g>
+<g transform="translate(806,85)">
+<rect width="373" height="468" rx="18" stroke="#d9c28b" stroke-width="3" fill="#fffbef"/>
+<text x="186" y="40" font-size="25" font-weight="bold" fill="#997630">金｜オイル入りカプセル</text>
+<rect x="32" y="91" width="309" height="201" rx="22" fill="#e9f0ed"/>
+<g fill="#e7bb58" stroke="#b99143" stroke-width="6"><circle cx="110" cy="160" r="39"/><circle cx="235" cy="163" r="39"/><circle cx="175" cy="237" r="39"/></g>
+<text x="186" y="320" font-size="20">酢酸レチノールを含むオイル</text>
+<text x="186" y="350" font-size="19">肌上でカプセルが弾ける</text>
+<path d="M35 390 Q186 377 337 390" fill="none" stroke="#d4a453" stroke-width="13" stroke-linecap="round"/>
+<rect x="38" y="405" width="297" height="26" rx="12" fill="#e8beae"/><text x="186" y="454" font-size="18">レチノールオイルinカプセル</text>
+</g>
+<text x="600" y="589" font-size="18" fill="#76675f">資生堂公式の商品説明・開発資料を参考にした概念図（粒径・配合量は模式的）</text>
+</g></svg>

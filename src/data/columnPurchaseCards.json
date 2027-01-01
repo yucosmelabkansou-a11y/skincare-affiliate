@@ -3557,5 +3557,61 @@
         }
       ]
     }
+  },
+  "aqualabel-gel-cream-three-comparison": {
+    "/images/products/aqualabel-brightening-gel-official.webp#purchase=aqualabel-gel-cream-three-comparison-01": {
+      "id": "aqualabel-gel-cream-three-comparison-01",
+      "brand": "アクアレーベル",
+      "name": "スペシャルジェルクリーム EX（ブライトニング）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "90g",
+          "detail": "90g",
+          "image": "/images/products/aqualabel-brightening-gel-official.webp",
+          "imageCredit": "画像：資生堂公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978164485%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/aqua/gelcream/brightening/",
+          "reference": "¥1,782",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/aqualabel-moist_smooth-gel-official.webp#purchase=aqualabel-gel-cream-three-comparison-02": {
+      "id": "aqualabel-gel-cream-three-comparison-02",
+      "brand": "アクアレーベル",
+      "name": "スペシャルジェルクリーム EX（モイストスムース）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "90g",
+          "detail": "90g",
+          "image": "/images/products/aqualabel-moist_smooth-gel-official.webp",
+          "imageCredit": "画像：資生堂公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978263126%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/aqua/gelcream/moist_smooth/",
+          "reference": "¥1,958",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    },
+    "/images/products/aqualabel-goldenrepair-gel-official.webp#purchase=aqualabel-gel-cream-three-comparison-03": {
+      "id": "aqualabel-gel-cream-three-comparison-03",
+      "brand": "アクアレーベル",
+      "name": "スペシャルジェルクリーム EX（ゴールデンリペア）",
+      "axis": "商品",
+      "variants": [
+        {
+          "label": "90g",
+          "detail": "90g",
+          "image": "/images/products/aqualabel-goldenrepair-gel-official.webp",
+          "imageCredit": "画像：資生堂公式商品画像",
+          "rakuten": "https://hb.afl.rakuten.co.jp/ichiba/32b6c430.ea0d1e6a.32b6c431.75416e52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978282653%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          "official": "https://www.shiseido.co.jp/aqua/gelcream/goldenrepair/",
+          "reference": "¥1,958",
+          "priceLabel": "記事掲載時の価格（税込）"
+        }
+      ]
+    }
   }
 }
